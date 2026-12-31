@@ -95,17 +95,6 @@ public unsafe class CNWSObject : ICGameObject, global::System.IDisposable {
     return !Equals(left, right);
   }
 
-  public static CExoLocString m_sForGCC {
-    set {
-      NWNXLibPINVOKE.CNWSObject_m_sForGCC_set(CExoLocString.getCPtr(value));
-    } 
-    get {
-      global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSObject_m_sForGCC_get();
-      CExoLocString ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoLocString(cPtr, false);
-      return ret;
-    } 
-  }
-
   public ushort m_nGroupID {
     set {
       NWNXLibPINVOKE.CNWSObject_m_nGroupID_set(swigCPtr, value);
@@ -558,9 +547,6 @@ public unsafe class CNWSObject : ICGameObject, global::System.IDisposable {
   }
 
   public CNWSScriptVarTable m_ScriptVars {
-    set {
-      NWNXLibPINVOKE.CNWSObject_m_ScriptVars_set(swigCPtr, CNWSScriptVarTable.getCPtr(value));
-    } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSObject_m_ScriptVars_get(swigCPtr);
       CNWSScriptVarTable ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNWSScriptVarTable(cPtr, false);
@@ -1187,9 +1173,6 @@ public unsafe class CNWSObject : ICGameObject, global::System.IDisposable {
   }
 
   public CNWSUUID m_pUUID {
-    set {
-      NWNXLibPINVOKE.CNWSObject_m_pUUID_set(swigCPtr, CNWSUUID.getCPtr(value));
-    } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSObject_m_pUUID_get(swigCPtr);
       CNWSUUID ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNWSUUID(cPtr, false);
@@ -1197,16 +1180,47 @@ public unsafe class CNWSObject : ICGameObject, global::System.IDisposable {
     } 
   }
 
-  public CNWSObject(byte nObjectType, uint oidId, int bCharacterObject, int bAddObjectToArray) : this(NWNXLibPINVOKE.new_CNWSObject__SWIG_0(nObjectType, oidId, bCharacterObject, bAddObjectToArray), true) {
+  public static uint AI_TIME_SLICE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNWSObject_AI_TIME_SLICE_get();
+      return retVal;
+    }
+
   }
 
-  public CNWSObject(byte nObjectType, uint oidId, int bCharacterObject) : this(NWNXLibPINVOKE.new_CNWSObject__SWIG_1(nObjectType, oidId, bCharacterObject), true) {
+  public static uint ACTION_IN_PROGRESS {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNWSObject_ACTION_IN_PROGRESS_get();
+      return retVal;
+    }
+
   }
 
-  public CNWSObject(byte nObjectType, uint oidId) : this(NWNXLibPINVOKE.new_CNWSObject__SWIG_2(nObjectType, oidId), true) {
+  public static uint ACTION_COMPLETE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNWSObject_ACTION_COMPLETE_get();
+      return retVal;
+    }
+
   }
 
-  public CNWSObject(byte nObjectType) : this(NWNXLibPINVOKE.new_CNWSObject__SWIG_3(nObjectType), true) {
+  public static uint ACTION_FAILED {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNWSObject_ACTION_FAILED_get();
+      return retVal;
+    }
+
+  }
+
+  public static CExoLocString m_sForGCC {
+    set {
+      NWNXLibPINVOKE.CNWSObject_m_sForGCC_set(CExoLocString.getCPtr(value));
+    } 
+    get {
+      global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSObject_m_sForGCC_get();
+      CExoLocString ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoLocString(cPtr, false);
+      return ret;
+    } 
   }
 
   public virtual CNWSObject AsNWSObject() {
@@ -2190,6 +2204,51 @@ public unsafe class CNWSObject : ICGameObject, global::System.IDisposable {
     NWNXLibPINVOKE.CNWSObject_DestroyObjectSqlDatabase(swigCPtr);
   }
 
+  public void AddActionNodeParameter(CNWSObjectActionNode pNode, uint nParameterNumber, uint nParameterType, void* pParameter) {
+    NWNXLibPINVOKE.CNWSObject_AddActionNodeParameter(swigCPtr, CNWSObjectActionNode.getCPtr(pNode), nParameterNumber, nParameterType, (global::System.IntPtr)pParameter);
+  }
+
+  public void RunActions(uint nCalendarDay, uint nTimeOfDay, ulong nStartOfUpdate) {
+    NWNXLibPINVOKE.CNWSObject_RunActions(swigCPtr, nCalendarDay, nTimeOfDay, nStartOfUpdate);
+  }
+
+  public int TerminateAISliceAfterAction(uint nActionId) {
+    int retVal = NWNXLibPINVOKE.CNWSObject_TerminateAISliceAfterAction(swigCPtr, nActionId);
+    return retVal;
+  }
+
+  public void LoadActionQueue(CResGFF pRes, CResStruct pStruct) {
+    NWNXLibPINVOKE.CNWSObject_LoadActionQueue(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
+  }
+
+  public void SaveActionQueue(CResGFF pRes, CResStruct pStruct) {
+    NWNXLibPINVOKE.CNWSObject_SaveActionQueue(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
+  }
+
+  public void LoadVarTable(CResGFF pRes, CResStruct pStruct) {
+    NWNXLibPINVOKE.CNWSObject_LoadVarTable(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
+  }
+
+  public void SaveVarTable(CResGFF pRes, CResStruct pStruct) {
+    NWNXLibPINVOKE.CNWSObject_SaveVarTable(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
+  }
+
+  public void LoadEffectList(CResGFF pRes, CResStruct pStruct) {
+    NWNXLibPINVOKE.CNWSObject_LoadEffectList(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
+  }
+
+  public void SaveEffectList(CResGFF pRes, CResStruct pStruct) {
+    NWNXLibPINVOKE.CNWSObject_SaveEffectList(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
+  }
+
+  public void SaveListenData(CResGFF pRes, CResStruct pStruct) {
+    NWNXLibPINVOKE.CNWSObject_SaveListenData(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
+  }
+
+  public void LoadListenData(CResGFF pRes, CResStruct pStruct) {
+    NWNXLibPINVOKE.CNWSObject_LoadListenData(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
+  }
+
   public void SaveVisualTransform(CResGFF pRes, CResStruct pStruct) {
     NWNXLibPINVOKE.CNWSObject_SaveVisualTransform(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
   }
@@ -2236,100 +2295,6 @@ public unsafe class CNWSObject : ICGameObject, global::System.IDisposable {
 
   public void SaveSqliteDatabase(CResGFF pRes, CResStruct pStruct) {
     NWNXLibPINVOKE.CNWSObject_SaveSqliteDatabase(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
-  }
-
-  public int RunEventScript(int nScript, CExoString psOverrideScriptName) {
-    int retVal = NWNXLibPINVOKE.CNWSObject_RunEventScript__SWIG_0(swigCPtr, nScript, CExoString.getCPtr(psOverrideScriptName));
-    return retVal;
-  }
-
-  public int RunEventScript(int nScript) {
-    int retVal = NWNXLibPINVOKE.CNWSObject_RunEventScript__SWIG_1(swigCPtr, nScript);
-    return retVal;
-  }
-
-  public void SetVisualTransformData(ObjectVisualTransformData data) {
-    NWNXLibPINVOKE.CNWSObject_SetVisualTransformData(swigCPtr, ObjectVisualTransformData.getCPtr(data));
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-  }
-
-  public void SetMaterialShaderParamI(CExoString sMaterialName, CExoString sParamName, int nValue) {
-    NWNXLibPINVOKE.CNWSObject_SetMaterialShaderParamI(swigCPtr, CExoString.getCPtr(sMaterialName), CExoString.getCPtr(sParamName), nValue);
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-  }
-
-  public void SetMaterialShaderParamVec4(CExoString sMaterialName, CExoString sParamName, float fValue1, float fValue2, float fValue3, float fValue4) {
-    NWNXLibPINVOKE.CNWSObject_SetMaterialShaderParamVec4(swigCPtr, CExoString.getCPtr(sMaterialName), CExoString.getCPtr(sParamName), fValue1, fValue2, fValue3, fValue4);
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-  }
-
-  public void ResetMaterialShaderParams(CExoString sMaterialName, CExoString sParamName) {
-    NWNXLibPINVOKE.CNWSObject_ResetMaterialShaderParams__SWIG_0(swigCPtr, CExoString.getCPtr(sMaterialName), CExoString.getCPtr(sParamName));
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-  }
-
-  public void ResetMaterialShaderParams(CExoString sMaterialName) {
-    NWNXLibPINVOKE.CNWSObject_ResetMaterialShaderParams__SWIG_1(swigCPtr, CExoString.getCPtr(sMaterialName));
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-  }
-
-  public void ResetMaterialShaderParams() {
-    NWNXLibPINVOKE.CNWSObject_ResetMaterialShaderParams__SWIG_2(swigCPtr);
-  }
-
-  public void SetTextureReplace(CExoString sOld, CExoString sNew) {
-    NWNXLibPINVOKE.CNWSObject_SetTextureReplace(swigCPtr, CExoString.getCPtr(sOld), CExoString.getCPtr(sNew));
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-  }
-
-  public void SetAnimationReplace(CExoString sOld, CExoString sNew) {
-    NWNXLibPINVOKE.CNWSObject_SetAnimationReplace(swigCPtr, CExoString.getCPtr(sOld), CExoString.getCPtr(sNew));
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-  }
-
-  public void AddActionNodeParameter(CNWSObjectActionNode pNode, uint nParameterNumber, uint nParameterType, void* pParameter) {
-    NWNXLibPINVOKE.CNWSObject_AddActionNodeParameter(swigCPtr, CNWSObjectActionNode.getCPtr(pNode), nParameterNumber, nParameterType, (global::System.IntPtr)pParameter);
-  }
-
-  public void RunActions(uint nCalendarDay, uint nTimeOfDay, ulong nStartOfUpdate) {
-    NWNXLibPINVOKE.CNWSObject_RunActions(swigCPtr, nCalendarDay, nTimeOfDay, nStartOfUpdate);
-  }
-
-  public int TerminateAISliceAfterAction(uint nActionId) {
-    int retVal = NWNXLibPINVOKE.CNWSObject_TerminateAISliceAfterAction(swigCPtr, nActionId);
-    return retVal;
-  }
-
-  public void LoadActionQueue(CResGFF pRes, CResStruct pStruct) {
-    NWNXLibPINVOKE.CNWSObject_LoadActionQueue(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
-  }
-
-  public void SaveActionQueue(CResGFF pRes, CResStruct pStruct) {
-    NWNXLibPINVOKE.CNWSObject_SaveActionQueue(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
-  }
-
-  public void LoadVarTable(CResGFF pRes, CResStruct pStruct) {
-    NWNXLibPINVOKE.CNWSObject_LoadVarTable(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
-  }
-
-  public void SaveVarTable(CResGFF pRes, CResStruct pStruct) {
-    NWNXLibPINVOKE.CNWSObject_SaveVarTable(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
-  }
-
-  public void LoadEffectList(CResGFF pRes, CResStruct pStruct) {
-    NWNXLibPINVOKE.CNWSObject_LoadEffectList(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
-  }
-
-  public void SaveEffectList(CResGFF pRes, CResStruct pStruct) {
-    NWNXLibPINVOKE.CNWSObject_SaveEffectList(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
-  }
-
-  public void SaveListenData(CResGFF pRes, CResStruct pStruct) {
-    NWNXLibPINVOKE.CNWSObject_SaveListenData(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
-  }
-
-  public void LoadListenData(CResGFF pRes, CResStruct pStruct) {
-    NWNXLibPINVOKE.CNWSObject_LoadListenData(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
   }
 
   public ushort GetNewGroupID() {
@@ -2440,6 +2405,55 @@ public unsafe class CNWSObject : ICGameObject, global::System.IDisposable {
     return ret;
   }
 
+  public int RunEventScript(int nScript, CExoString psOverrideScriptName) {
+    int retVal = NWNXLibPINVOKE.CNWSObject_RunEventScript__SWIG_0(swigCPtr, nScript, CExoString.getCPtr(psOverrideScriptName));
+    return retVal;
+  }
+
+  public int RunEventScript(int nScript) {
+    int retVal = NWNXLibPINVOKE.CNWSObject_RunEventScript__SWIG_1(swigCPtr, nScript);
+    return retVal;
+  }
+
+  public void SetVisualTransformData(ObjectVisualTransformData data) {
+    NWNXLibPINVOKE.CNWSObject_SetVisualTransformData(swigCPtr, ObjectVisualTransformData.getCPtr(data));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public void SetMaterialShaderParamI(CExoString sMaterialName, CExoString sParamName, int nValue) {
+    NWNXLibPINVOKE.CNWSObject_SetMaterialShaderParamI(swigCPtr, CExoString.getCPtr(sMaterialName), CExoString.getCPtr(sParamName), nValue);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public void SetMaterialShaderParamVec4(CExoString sMaterialName, CExoString sParamName, float fValue1, float fValue2, float fValue3, float fValue4) {
+    NWNXLibPINVOKE.CNWSObject_SetMaterialShaderParamVec4(swigCPtr, CExoString.getCPtr(sMaterialName), CExoString.getCPtr(sParamName), fValue1, fValue2, fValue3, fValue4);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public void ResetMaterialShaderParams(CExoString sMaterialName, CExoString sParamName) {
+    NWNXLibPINVOKE.CNWSObject_ResetMaterialShaderParams__SWIG_0(swigCPtr, CExoString.getCPtr(sMaterialName), CExoString.getCPtr(sParamName));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public void ResetMaterialShaderParams(CExoString sMaterialName) {
+    NWNXLibPINVOKE.CNWSObject_ResetMaterialShaderParams__SWIG_1(swigCPtr, CExoString.getCPtr(sMaterialName));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public void ResetMaterialShaderParams() {
+    NWNXLibPINVOKE.CNWSObject_ResetMaterialShaderParams__SWIG_2(swigCPtr);
+  }
+
+  public void SetTextureReplace(CExoString sOld, CExoString sNew) {
+    NWNXLibPINVOKE.CNWSObject_SetTextureReplace(swigCPtr, CExoString.getCPtr(sOld), CExoString.getCPtr(sNew));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public void SetAnimationReplace(CExoString sOld, CExoString sNew) {
+    NWNXLibPINVOKE.CNWSObject_SetAnimationReplace(swigCPtr, CExoString.getCPtr(sOld), CExoString.getCPtr(sNew));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
   public new void _Destructor() {
     NWNXLibPINVOKE.CNWSObject__Destructor(swigCPtr);
   }
@@ -2473,6 +2487,134 @@ public unsafe class CNWSObject : ICGameObject, global::System.IDisposable {
     get {
         global::System.IntPtr retVal = NWNXLibPINVOKE.CNWSObject_m_pNwnxData_get(swigCPtr);
         return (void*)retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_GUI {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSObject_OBJECT_TYPE_GUI_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_TILE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSObject_OBJECT_TYPE_TILE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_MODULE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSObject_OBJECT_TYPE_MODULE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_AREA {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSObject_OBJECT_TYPE_AREA_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_CREATURE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSObject_OBJECT_TYPE_CREATURE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_ITEM {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSObject_OBJECT_TYPE_ITEM_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_TRIGGER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSObject_OBJECT_TYPE_TRIGGER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_PROJECTILE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSObject_OBJECT_TYPE_PROJECTILE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_PLACEABLE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSObject_OBJECT_TYPE_PLACEABLE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_DOOR {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSObject_OBJECT_TYPE_DOOR_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_AREAOFEFFECTOBJECT {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSObject_OBJECT_TYPE_AREAOFEFFECTOBJECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_WAYPOINT {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSObject_OBJECT_TYPE_WAYPOINT_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_ENCOUNTER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSObject_OBJECT_TYPE_ENCOUNTER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_STORE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSObject_OBJECT_TYPE_STORE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_PORTAL {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSObject_OBJECT_TYPE_PORTAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_SOUND {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSObject_OBJECT_TYPE_SOUND_get();
+      return retVal;
     }
 
   }

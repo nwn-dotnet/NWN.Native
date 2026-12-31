@@ -90,15 +90,138 @@ public unsafe class AdvertLUT : global::System.IDisposable {
     return !Equals(left, right);
   }
 
-  public SWIGTYPE_p_std__unordered_mapT_CExoString_std__vectorT_void_p_t_t m_map {
+  public unsafe class Entry : global::System.IDisposable {
+    private global::System.Runtime.InteropServices.HandleRef swigCPtr;
+    protected bool swigCMemOwn;
+  
+    internal Entry(global::System.IntPtr cPtr, bool cMemoryOwn) {
+      swigCMemOwn = cMemoryOwn;
+      swigCPtr = new global::System.Runtime.InteropServices.HandleRef(this, cPtr);
+    }
+  
+    internal static global::System.Runtime.InteropServices.HandleRef getCPtr(Entry obj) {
+      return (obj == null) ? new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero) : obj.swigCPtr;
+    }
+  
+    ~Entry() {
+      Dispose(false);
+    }
+  
+    public void Dispose() {
+      Dispose(true);
+      global::System.GC.SuppressFinalize(this);
+    }
+  
+    protected virtual void Dispose(bool disposing) {
+      lock(this) {
+        if (swigCPtr.Handle != global::System.IntPtr.Zero) {
+          if (swigCMemOwn) {
+            swigCMemOwn = false;
+            NWNXLibPINVOKE.delete_AdvertLUT_Entry(swigCPtr);
+          }
+          swigCPtr = new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero);
+        }
+      }
+    }
+  
+    public global::System.IntPtr Pointer {
+      get {
+        return swigCPtr.Handle;
+      }
+    }
+  
+    public static unsafe implicit operator void*(Entry self) {
+      return (void*)self.swigCPtr.Handle;
+    }
+  
+    public static unsafe Entry FromPointer(void* pointer, bool memoryOwn = false) {
+      return pointer != null ? new Entry((global::System.IntPtr)pointer, memoryOwn) : null;
+    }
+  
+    public static Entry FromPointer(global::System.IntPtr pointer, bool memoryOwn = false) {
+      return pointer != global::System.IntPtr.Zero ? new Entry(pointer, memoryOwn) : null;
+    }
+  
+    public bool Equals(Entry other) {
+      if (ReferenceEquals(null, other)) {
+        return false;
+      }
+  
+      if (ReferenceEquals(this, other)) {
+        return true;
+      }
+  
+      return Pointer.Equals(other.Pointer);
+    }
+  
+    public override bool Equals(object obj) {
+      return ReferenceEquals(this, obj) || obj is Entry other && Equals(other);
+    }
+  
+    public override int GetHashCode() {
+      return swigCPtr.Handle.GetHashCode();
+    }
+  
+    public static bool operator ==(Entry left, Entry right) {
+      return Equals(left, right);
+    }
+  
+    public static bool operator !=(Entry left, Entry right) {
+      return !Equals(left, right);
+    }
+  
+    public CUUID m_uuid {
+      set {
+        NWNXLibPINVOKE.AdvertLUT_Entry_m_uuid_set(swigCPtr, CUUID.getCPtr(value));
+      } 
+      get {
+        global::System.IntPtr cPtr = NWNXLibPINVOKE.AdvertLUT_Entry_m_uuid_get(swigCPtr);
+        CUUID ret = (cPtr == global::System.IntPtr.Zero) ? null : new CUUID(cPtr, false);
+        return ret;
+      } 
+    }
+  
+    public Advertisement m_nwsync {
+      set {
+        NWNXLibPINVOKE.AdvertLUT_Entry_m_nwsync_set(swigCPtr, Advertisement.getCPtr(value));
+      } 
+      get {
+        global::System.IntPtr cPtr = NWNXLibPINVOKE.AdvertLUT_Entry_m_nwsync_get(swigCPtr);
+        Advertisement ret = (cPtr == global::System.IntPtr.Zero) ? null : new Advertisement(cPtr, false);
+        return ret;
+      } 
+    }
+  
+    public Entry() : this(NWNXLibPINVOKE.new_AdvertLUT_Entry(), true) {
+    }
+  
+  }
+
+  public SWIGTYPE_p_std__unordered_mapT_CExoString_std__vectorT_NWSync__AdvertLUT__Entry_t_t m_lut {
     set {
-      NWNXLibPINVOKE.AdvertLUT_m_map_set(swigCPtr, SWIGTYPE_p_std__unordered_mapT_CExoString_std__vectorT_void_p_t_t.getCPtr(value));
+      NWNXLibPINVOKE.AdvertLUT_m_lut_set(swigCPtr, SWIGTYPE_p_std__unordered_mapT_CExoString_std__vectorT_NWSync__AdvertLUT__Entry_t_t.getCPtr(value));
     } 
     get {
-      global::System.IntPtr cPtr = NWNXLibPINVOKE.AdvertLUT_m_map_get(swigCPtr);
-      SWIGTYPE_p_std__unordered_mapT_CExoString_std__vectorT_void_p_t_t ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_std__unordered_mapT_CExoString_std__vectorT_void_p_t_t(cPtr, false);
+      global::System.IntPtr cPtr = NWNXLibPINVOKE.AdvertLUT_m_lut_get(swigCPtr);
+      SWIGTYPE_p_std__unordered_mapT_CExoString_std__vectorT_NWSync__AdvertLUT__Entry_t_t ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_std__unordered_mapT_CExoString_std__vectorT_NWSync__AdvertLUT__Entry_t_t(cPtr, false);
       return ret;
     } 
+  }
+
+  public AdvertLUT.Entry FindPlayableForModuleName(CExoString moduleName) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.AdvertLUT_FindPlayableForModuleName(swigCPtr, CExoString.getCPtr(moduleName));
+    AdvertLUT.Entry ret = (cPtr == global::System.IntPtr.Zero) ? null : new AdvertLUT.Entry(cPtr, false);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
+  public bool LoadFromGff(CResGFF pRes, CResStruct pStruct, byte* structLabel) {
+    bool ret = NWNXLibPINVOKE.AdvertLUT_LoadFromGff(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct), structLabel);
+    return ret;
+  }
+
+  public void SaveToGff(CResGFF pRes, CResStruct pStruct, byte* structLabel) {
+    NWNXLibPINVOKE.AdvertLUT_SaveToGff(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct), structLabel);
   }
 
   public AdvertLUT() : this(NWNXLibPINVOKE.new_AdvertLUT(), true) {

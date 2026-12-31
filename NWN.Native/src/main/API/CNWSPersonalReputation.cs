@@ -159,6 +159,12 @@ public unsafe class CNWSPersonalReputation : global::System.IDisposable {
   public CNWSPersonalReputation() : this(NWNXLibPINVOKE.new_CNWSPersonalReputation(), true) {
   }
 
+  public CNWSPersonalReputation _OpAssign(CNWSPersonalReputation cOriginal) {
+    CNWSPersonalReputation ret = new CNWSPersonalReputation(NWNXLibPINVOKE.CNWSPersonalReputation__OpAssign(swigCPtr, CNWSPersonalReputation.getCPtr(cOriginal)), true);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
 }
 
 }

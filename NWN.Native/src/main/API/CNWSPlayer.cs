@@ -329,7 +329,11 @@ public unsafe class CNWSPlayer : global::System.IDisposable {
           } 
         }
       
-        public WindowState() : this(NWNXLibPINVOKE.new_CNWSPlayer_NuiState_WindowState(), true) {
+        public WindowState() : this(NWNXLibPINVOKE.new_CNWSPlayer_NuiState_WindowState__SWIG_0(), true) {
+        }
+      
+        public WindowState(int token, string id, CExoString eventScript) : this(NWNXLibPINVOKE.new_CNWSPlayer_NuiState_WindowState__SWIG_1(token, id, CExoString.getCPtr(eventScript)), true) {
+          if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
         }
       
       }

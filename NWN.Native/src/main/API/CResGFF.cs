@@ -403,6 +403,65 @@ public unsafe class CResGFF : CRes {
 
   }
 
+  public static byte* VERSION {
+    set {
+      NWNXLibPINVOKE.CResGFF_VERSION_set(value);
+    } 
+    get {
+      byte* retVal = NWNXLibPINVOKE.CResGFF_VERSION_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint STRUCT_STARTSIZE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CResGFF_STRUCT_STARTSIZE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint FIELD_STARTSIZE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CResGFF_FIELD_STARTSIZE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint LABEL_STARTSIZE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CResGFF_LABEL_STARTSIZE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DATAFIELD_STARTSIZE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CResGFF_DATAFIELD_STARTSIZE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DATALAYOUTFIELD_STARTSIZE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CResGFF_DATALAYOUTFIELD_STARTSIZE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DATALAYOUTLIST_STARTSIZE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CResGFF_DATALAYOUTLIST_STARTSIZE_get();
+      return retVal;
+    }
+
+  }
+
   public CResGFF() : this(NWNXLibPINVOKE.new_CResGFF__SWIG_0(), true) {
   }
 
@@ -772,6 +831,46 @@ public unsafe class CResGFF : CRes {
 
   public void InitializeForWriting() {
     NWNXLibPINVOKE.CResGFF_InitializeForWriting(swigCPtr);
+  }
+
+  public ushort ReadFieldWORDorBYTE(CResStruct pStructure, byte* szFieldID, int* bSuccess, ushort nDefault) {
+    ushort retVal = NWNXLibPINVOKE.CResGFF_ReadFieldWORDorBYTE__SWIG_0(swigCPtr, CResStruct.getCPtr(pStructure), szFieldID, (global::System.IntPtr)bSuccess, nDefault);
+    return retVal;
+  }
+
+  public ushort ReadFieldWORDorBYTE(CResStruct pStructure, byte* szFieldID, int* bSuccess) {
+    ushort retVal = NWNXLibPINVOKE.CResGFF_ReadFieldWORDorBYTE__SWIG_1(swigCPtr, CResStruct.getCPtr(pStructure), szFieldID, (global::System.IntPtr)bSuccess);
+    return retVal;
+  }
+
+  public int WriteFieldWORDandBYTE(CResStruct pStructure, ushort nVariable, byte* szFieldID) {
+    int retVal = NWNXLibPINVOKE.CResGFF_WriteFieldWORDandBYTE(swigCPtr, CResStruct.getCPtr(pStructure), nVariable, szFieldID);
+    return retVal;
+  }
+
+  public uint ReadFieldDWORDorBYTE(CResStruct pStructure, byte* szFieldID, int* bSuccess, uint nDefault) {
+    uint retVal = NWNXLibPINVOKE.CResGFF_ReadFieldDWORDorBYTE__SWIG_0(swigCPtr, CResStruct.getCPtr(pStructure), szFieldID, (global::System.IntPtr)bSuccess, nDefault);
+    return retVal;
+  }
+
+  public uint ReadFieldDWORDorBYTE(CResStruct pStructure, byte* szFieldID, int* bSuccess) {
+    uint retVal = NWNXLibPINVOKE.CResGFF_ReadFieldDWORDorBYTE__SWIG_1(swigCPtr, CResStruct.getCPtr(pStructure), szFieldID, (global::System.IntPtr)bSuccess);
+    return retVal;
+  }
+
+  public int WriteFieldDWORDandBYTE(CResStruct pStructure, uint nVariable, byte* szFieldID) {
+    int retVal = NWNXLibPINVOKE.CResGFF_WriteFieldDWORDandBYTE(swigCPtr, CResStruct.getCPtr(pStructure), nVariable, szFieldID);
+    return retVal;
+  }
+
+  public int ReadFieldBYTEasBOOL(CResStruct pStructure, byte* szFieldID, int* bSuccess, byte nDefault) {
+    int retVal = NWNXLibPINVOKE.CResGFF_ReadFieldBYTEasBOOL__SWIG_0(swigCPtr, CResStruct.getCPtr(pStructure), szFieldID, (global::System.IntPtr)bSuccess, nDefault);
+    return retVal;
+  }
+
+  public int ReadFieldBYTEasBOOL(CResStruct pStructure, byte* szFieldID, int* bSuccess) {
+    int retVal = NWNXLibPINVOKE.CResGFF_ReadFieldBYTEasBOOL__SWIG_1(swigCPtr, CResStruct.getCPtr(pStructure), szFieldID, (global::System.IntPtr)bSuccess);
+    return retVal;
   }
 
   public int PrepareHeader() {

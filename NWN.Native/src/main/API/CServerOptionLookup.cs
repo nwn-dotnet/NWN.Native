@@ -90,6 +90,28 @@ public unsafe class CServerOptionLookup : global::System.IDisposable {
     return !Equals(left, right);
   }
 
+  public byte* szCategory {
+    set {
+      NWNXLibPINVOKE.CServerOptionLookup_szCategory_set(swigCPtr, value);
+    } 
+    get {
+      byte* retVal = NWNXLibPINVOKE.CServerOptionLookup_szCategory_get(swigCPtr);
+      return retVal;
+    }
+
+  }
+
+  public byte* szOptionName {
+    set {
+      NWNXLibPINVOKE.CServerOptionLookup_szOptionName_set(swigCPtr, value);
+    } 
+    get {
+      byte* retVal = NWNXLibPINVOKE.CServerOptionLookup_szOptionName_get(swigCPtr);
+      return retVal;
+    }
+
+  }
+
   public int* pData {
     set {
       NWNXLibPINVOKE.CServerOptionLookup_pData_set(swigCPtr, value);
@@ -112,7 +134,10 @@ public unsafe class CServerOptionLookup : global::System.IDisposable {
 
   }
 
-  public CServerOptionLookup() : this(NWNXLibPINVOKE.new_CServerOptionLookup(), true) {
+  public CServerOptionLookup(byte* szCategoryIn, byte* szOptionNameIn, int* pDataIn, int nTypeIn) : this(NWNXLibPINVOKE.new_CServerOptionLookup__SWIG_0(szCategoryIn, szOptionNameIn, pDataIn, nTypeIn), true) {
+  }
+
+  public CServerOptionLookup() : this(NWNXLibPINVOKE.new_CServerOptionLookup__SWIG_1(), true) {
   }
 
 }

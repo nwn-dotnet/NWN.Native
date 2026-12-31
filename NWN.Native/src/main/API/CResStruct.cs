@@ -90,70 +90,15 @@ public unsafe class CResStruct : global::System.IDisposable {
     return !Equals(left, right);
   }
 
-  public CResStructHeader m_cHeader {
+  public uint m_nStructIndex {
     set {
-      NWNXLibPINVOKE.CResStruct_m_cHeader_set(swigCPtr, CResStructHeader.getCPtr(value));
+      NWNXLibPINVOKE.CResStruct_m_nStructIndex_set(swigCPtr, value);
     } 
     get {
-      global::System.IntPtr cPtr = NWNXLibPINVOKE.CResStruct_m_cHeader_get(swigCPtr);
-      CResStructHeader ret = (cPtr == global::System.IntPtr.Zero) ? null : new CResStructHeader(cPtr, false);
-      return ret;
-    } 
-  }
-
-  public CResStructLookUp m_pLookUp {
-    set {
-      NWNXLibPINVOKE.CResStruct_m_pLookUp_set(swigCPtr, CResStructLookUp.getCPtr(value));
-    } 
-    get {
-      global::System.IntPtr cPtr = NWNXLibPINVOKE.CResStruct_m_pLookUp_get(swigCPtr);
-      CResStructLookUp ret = (cPtr == global::System.IntPtr.Zero) ? null : new CResStructLookUp(cPtr, false);
-      return ret;
-    } 
-  }
-
-  public void* m_pData {
-    set {
-      NWNXLibPINVOKE.CResStruct_m_pData_set(swigCPtr, (global::System.IntPtr)value);
-    } 
-    get {
-        global::System.IntPtr retVal = NWNXLibPINVOKE.CResStruct_m_pData_get(swigCPtr);
-        return (void*)retVal;
-    }
-
-  }
-
-  public SWIGTYPE_p_CResStructInternal m_pWriteStructInternal {
-    set {
-      NWNXLibPINVOKE.CResStruct_m_pWriteStructInternal_set(swigCPtr, SWIGTYPE_p_CResStructInternal.getCPtr(value));
-    } 
-    get {
-      global::System.IntPtr cPtr = NWNXLibPINVOKE.CResStruct_m_pWriteStructInternal_get(swigCPtr);
-      SWIGTYPE_p_CResStructInternal ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_CResStructInternal(cPtr, false);
-      return ret;
-    } 
-  }
-
-  public int m_bIncludeStringHashTable {
-    set {
-      NWNXLibPINVOKE.CResStruct_m_bIncludeStringHashTable_set(swigCPtr, value);
-    } 
-    get {
-      int retVal = NWNXLibPINVOKE.CResStruct_m_bIncludeStringHashTable_get(swigCPtr);
+      uint retVal = NWNXLibPINVOKE.CResStruct_m_nStructIndex_get(swigCPtr);
       return retVal;
     }
 
-  }
-
-  public CStringFieldIDType m_pStringFieldIDs {
-    set {
-      NWNXLibPINVOKE.CResStruct_m_pStringFieldIDs_set(swigCPtr, CStringFieldIDType.getCPtr(value));
-    } 
-    get {
-      global::System.IntPtr cPtr = NWNXLibPINVOKE.CResStruct_m_pStringFieldIDs_get(swigCPtr);
-      CStringFieldIDType ret = (cPtr == global::System.IntPtr.Zero) ? null : new CStringFieldIDType(cPtr, false);
-      return ret;
-    } 
   }
 
   public void _Destructor() {

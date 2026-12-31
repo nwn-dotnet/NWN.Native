@@ -167,9 +167,6 @@ public unsafe class CExoPackedFile : global::System.IDisposable {
 
   }
 
-  public CExoPackedFile() : this(NWNXLibPINVOKE.new_CExoPackedFile(), true) {
-  }
-
   public virtual void AddRefCount() {
     NWNXLibPINVOKE.CExoPackedFile_AddRefCount(swigCPtr);
   }

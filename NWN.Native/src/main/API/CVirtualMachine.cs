@@ -343,9 +343,6 @@ public unsafe class CVirtualMachine : global::System.IDisposable {
   }
 
   public uint m_nInstructionLimit {
-    set {
-      NWNXLibPINVOKE.CVirtualMachine_m_nInstructionLimit_set(swigCPtr, value);
-    } 
     get {
       uint retVal = NWNXLibPINVOKE.CVirtualMachine_m_nInstructionLimit_get(swigCPtr);
       return retVal;
@@ -505,14 +502,20 @@ public unsafe class CVirtualMachine : global::System.IDisposable {
     NWNXLibPINVOKE.CVirtualMachine_DeleteScriptSituation(swigCPtr, (global::System.IntPtr)pScript);
   }
 
-  public int ExecuteCode(int* pInstructionPointer, DataBlock pCode, CVirtualMachineDebuggingContext pDebugContext) {
-    int retVal = NWNXLibPINVOKE.CVirtualMachine_ExecuteCode__SWIG_0(swigCPtr, pInstructionPointer, DataBlock.getCPtr(pCode), CVirtualMachineDebuggingContext.getCPtr(pDebugContext));
+  public int ExecuteCode(int* nInstructionPointer, DataBlock pCode, CVirtualMachineDebuggingContext pDebugContext) {
+    int retVal = NWNXLibPINVOKE.CVirtualMachine_ExecuteCode__SWIG_0(swigCPtr, nInstructionPointer, DataBlock.getCPtr(pCode), CVirtualMachineDebuggingContext.getCPtr(pDebugContext));
     return retVal;
   }
 
-  public int ExecuteCode(int* pInstructionPointer, DataBlock pCode) {
-    int retVal = NWNXLibPINVOKE.CVirtualMachine_ExecuteCode__SWIG_1(swigCPtr, pInstructionPointer, DataBlock.getCPtr(pCode));
+  public int ExecuteCode(int* nInstructionPointer, DataBlock pCode) {
+    int retVal = NWNXLibPINVOKE.CVirtualMachine_ExecuteCode__SWIG_1(swigCPtr, nInstructionPointer, DataBlock.getCPtr(pCode));
     return retVal;
+  }
+
+  public CVirtualMachineDebuggerInstance GetDebuggerInstance() {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CVirtualMachine_GetDebuggerInstance(swigCPtr);
+    CVirtualMachineDebuggerInstance ret = (cPtr == global::System.IntPtr.Zero) ? null : new CVirtualMachineDebuggerInstance(cPtr, true);
+    return ret;
   }
 
   public int DeleteScript(CVirtualMachineScript pScript) {
@@ -581,12 +584,6 @@ public unsafe class CVirtualMachine : global::System.IDisposable {
   public int LoadScriptSituation_Internal(void** pScript, CResGFF pRes, CResStruct pStruct) {
     int retVal = NWNXLibPINVOKE.CVirtualMachine_LoadScriptSituation_Internal(swigCPtr, (global::System.IntPtr)pScript, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
     return retVal;
-  }
-
-  public CVirtualMachineDebuggerInstance GetDebuggerInstance() {
-    global::System.IntPtr cPtr = NWNXLibPINVOKE.CVirtualMachine_GetDebuggerInstance(swigCPtr);
-    CVirtualMachineDebuggerInstance ret = (cPtr == global::System.IntPtr.Zero) ? null : new CVirtualMachineDebuggerInstance(cPtr, true);
-    return ret;
   }
 
   public void _Destructor() {

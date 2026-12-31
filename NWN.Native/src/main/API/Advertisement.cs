@@ -90,6 +90,140 @@ public unsafe class Advertisement : global::System.IDisposable {
     return !Equals(left, right);
   }
 
+  public unsafe class Manifest : global::System.IDisposable {
+    private global::System.Runtime.InteropServices.HandleRef swigCPtr;
+    protected bool swigCMemOwn;
+  
+    internal Manifest(global::System.IntPtr cPtr, bool cMemoryOwn) {
+      swigCMemOwn = cMemoryOwn;
+      swigCPtr = new global::System.Runtime.InteropServices.HandleRef(this, cPtr);
+    }
+  
+    internal static global::System.Runtime.InteropServices.HandleRef getCPtr(Manifest obj) {
+      return (obj == null) ? new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero) : obj.swigCPtr;
+    }
+  
+    ~Manifest() {
+      Dispose(false);
+    }
+  
+    public void Dispose() {
+      Dispose(true);
+      global::System.GC.SuppressFinalize(this);
+    }
+  
+    protected virtual void Dispose(bool disposing) {
+      lock(this) {
+        if (swigCPtr.Handle != global::System.IntPtr.Zero) {
+          if (swigCMemOwn) {
+            swigCMemOwn = false;
+            NWNXLibPINVOKE.delete_Advertisement_Manifest(swigCPtr);
+          }
+          swigCPtr = new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero);
+        }
+      }
+    }
+  
+    public global::System.IntPtr Pointer {
+      get {
+        return swigCPtr.Handle;
+      }
+    }
+  
+    public static unsafe implicit operator void*(Manifest self) {
+      return (void*)self.swigCPtr.Handle;
+    }
+  
+    public static unsafe Manifest FromPointer(void* pointer, bool memoryOwn = false) {
+      return pointer != null ? new Manifest((global::System.IntPtr)pointer, memoryOwn) : null;
+    }
+  
+    public static Manifest FromPointer(global::System.IntPtr pointer, bool memoryOwn = false) {
+      return pointer != global::System.IntPtr.Zero ? new Manifest(pointer, memoryOwn) : null;
+    }
+  
+    public bool Equals(Manifest other) {
+      if (ReferenceEquals(null, other)) {
+        return false;
+      }
+  
+      if (ReferenceEquals(this, other)) {
+        return true;
+      }
+  
+      return Pointer.Equals(other.Pointer);
+    }
+  
+    public override bool Equals(object obj) {
+      return ReferenceEquals(this, obj) || obj is Manifest other && Equals(other);
+    }
+  
+    public override int GetHashCode() {
+      return swigCPtr.Handle.GetHashCode();
+    }
+  
+    public static bool operator ==(Manifest left, Manifest right) {
+      return Equals(left, right);
+    }
+  
+    public static bool operator !=(Manifest left, Manifest right) {
+      return !Equals(left, right);
+    }
+  
+    public SHA1 m_hash {
+      set {
+        NWNXLibPINVOKE.Advertisement_Manifest_m_hash_set(swigCPtr, SHA1.getCPtr(value));
+      } 
+      get {
+        global::System.IntPtr cPtr = NWNXLibPINVOKE.Advertisement_Manifest_m_hash_get(swigCPtr);
+        SHA1 ret = (cPtr == global::System.IntPtr.Zero) ? null : new SHA1(cPtr, false);
+        return ret;
+      } 
+    }
+  
+    public byte m_flags {
+      set {
+        NWNXLibPINVOKE.Advertisement_Manifest_m_flags_set(swigCPtr, value);
+      } 
+      get {
+        byte retVal = NWNXLibPINVOKE.Advertisement_Manifest_m_flags_get(swigCPtr);
+        return retVal;
+      }
+  
+    }
+  
+    public byte m_languageId {
+      set {
+        NWNXLibPINVOKE.Advertisement_Manifest_m_languageId_set(swigCPtr, value);
+      } 
+      get {
+        byte retVal = NWNXLibPINVOKE.Advertisement_Manifest_m_languageId_get(swigCPtr);
+        return retVal;
+      }
+  
+    }
+  
+    public Manifest(SHA1 hash, byte flags, byte languageId) : this(NWNXLibPINVOKE.new_Advertisement_Manifest__SWIG_0(SHA1.getCPtr(hash), flags, languageId), true) {
+      if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    }
+  
+    public Manifest(SHA1 hash, byte flags) : this(NWNXLibPINVOKE.new_Advertisement_Manifest__SWIG_1(SHA1.getCPtr(hash), flags), true) {
+      if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    }
+  
+    public Manifest(SHA1 hash) : this(NWNXLibPINVOKE.new_Advertisement_Manifest__SWIG_2(SHA1.getCPtr(hash)), true) {
+      if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    }
+  
+    public bool ShouldLoadOnClient() {
+      bool ret = NWNXLibPINVOKE.Advertisement_Manifest_ShouldLoadOnClient(swigCPtr);
+      return ret;
+    }
+  
+    public static readonly byte LOCSTRING_ANY = NWNXLibPINVOKE.Advertisement_Manifest_LOCSTRING_ANY_get();
+    public static readonly byte FLAG_REQUIRED = NWNXLibPINVOKE.Advertisement_Manifest_FLAG_REQUIRED_get();
+  }
+
   public SHA1 m_primary_manifest {
     set {
       NWNXLibPINVOKE.Advertisement_m_primary_manifest_set(swigCPtr, SHA1.getCPtr(value));
@@ -121,6 +255,41 @@ public unsafe class Advertisement : global::System.IDisposable {
       CExoString ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoString(cPtr, false);
       return ret;
     } 
+  }
+
+  public static CExoString ParseJson(SWIGTYPE_p_json_t obj, Advertisement out_) {
+    CExoString ret = new CExoString(NWNXLibPINVOKE.Advertisement_ParseJson__SWIG_0(SWIGTYPE_p_json_t.getCPtr(obj), Advertisement.getCPtr(out_)), true);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
+  public static CExoString ParseJson(byte* fromJson, uint jsonSize, Advertisement out_) {
+    CExoString ret = new CExoString(NWNXLibPINVOKE.Advertisement_ParseJson__SWIG_1(fromJson, jsonSize, Advertisement.getCPtr(out_)), true);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
+  public bool LoadFromGff(CResGFF pRes, CResStruct pStruct, byte* structLabel) {
+    bool ret = NWNXLibPINVOKE.Advertisement_LoadFromGff(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct), structLabel);
+    return ret;
+  }
+
+  public void SaveToGff(CResGFF pRes, CResStruct pStruct, byte* structLabel) {
+    NWNXLibPINVOKE.Advertisement_SaveToGff(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct), structLabel);
+  }
+
+  public bool ReadFromNetwork(CNWMessage msg) {
+    bool ret = NWNXLibPINVOKE.Advertisement_ReadFromNetwork(swigCPtr, CNWMessage.getCPtr(msg));
+    return ret;
+  }
+
+  public void WriteToNetwork(CNWMessage msg) {
+    NWNXLibPINVOKE.Advertisement_WriteToNetwork(swigCPtr, CNWMessage.getCPtr(msg));
+  }
+
+  public void WriteToFile(CExoFile f) {
+    NWNXLibPINVOKE.Advertisement_WriteToFile(swigCPtr, CExoFile.getCPtr(f));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
   }
 
   public Advertisement() : this(NWNXLibPINVOKE.new_Advertisement(), true) {

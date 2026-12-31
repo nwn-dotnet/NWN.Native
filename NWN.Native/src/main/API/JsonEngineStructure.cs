@@ -90,11 +90,9 @@ public unsafe class JsonEngineStructure : global::System.IDisposable {
     return !Equals(left, right);
   }
 
-  public JsonEngineStructure() : this(NWNXLibPINVOKE.new_JsonEngineStructure__SWIG_0(), true) {
-  }
-
-  public JsonEngineStructure(SWIGTYPE_p_nlohmann__json j, CExoString err) : this(NWNXLibPINVOKE.new_JsonEngineStructure__SWIG_1(SWIGTYPE_p_nlohmann__json.getCPtr(j), CExoString.getCPtr(err)), true) {
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  public static ulong* GetNextIdPtr() {
+    global::System.IntPtr retVal = NWNXLibPINVOKE.JsonEngineStructure_GetNextIdPtr();
+    return (ulong*)retVal;
   }
 
   public ulong GetId() {
@@ -113,6 +111,80 @@ public unsafe class JsonEngineStructure : global::System.IDisposable {
 
   public void Unlink() {
     NWNXLibPINVOKE.JsonEngineStructure_Unlink(swigCPtr);
+  }
+
+  public SWIGTYPE_p_nlohmann__json Get() {
+    SWIGTYPE_p_nlohmann__json ret = new SWIGTYPE_p_nlohmann__json(NWNXLibPINVOKE.JsonEngineStructure_Get(swigCPtr), false);
+    return ret;
+  }
+
+  public SWIGTYPE_p_nlohmann__json Access() {
+    SWIGTYPE_p_nlohmann__json ret = new SWIGTYPE_p_nlohmann__json(NWNXLibPINVOKE.JsonEngineStructure_Access(swigCPtr), false);
+    return ret;
+  }
+
+  public CExoString AccessError() {
+    CExoString ret = new CExoString(NWNXLibPINVOKE.JsonEngineStructure_AccessError(swigCPtr), false);
+    return ret;
+  }
+
+  public JsonEngineStructure() : this(NWNXLibPINVOKE.new_JsonEngineStructure__SWIG_0(), true) {
+  }
+
+  public JsonEngineStructure(SWIGTYPE_p_nlohmann__json j, CExoString err) : this(NWNXLibPINVOKE.new_JsonEngineStructure__SWIG_1(SWIGTYPE_p_nlohmann__json.getCPtr(j), CExoString.getCPtr(err)), true) {
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public JsonEngineStructure(SWIGTYPE_p_nlohmann__json j) : this(NWNXLibPINVOKE.new_JsonEngineStructure__SWIG_2(SWIGTYPE_p_nlohmann__json.getCPtr(j)), true) {
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public void SaveToGFF(CResGFF g, CResStruct s) {
+    NWNXLibPINVOKE.JsonEngineStructure_SaveToGFF(swigCPtr, CResGFF.getCPtr(g), CResStruct.getCPtr(s));
+  }
+
+  public void LoadFromGff(CResGFF g, CResStruct s) {
+    NWNXLibPINVOKE.JsonEngineStructure_LoadFromGff(swigCPtr, CResGFF.getCPtr(g), CResStruct.getCPtr(s));
+  }
+
+  public CExoString GetError() {
+    CExoString ret = new CExoString(NWNXLibPINVOKE.JsonEngineStructure_GetError(swigCPtr), true);
+    return ret;
+  }
+
+  public enum Type {
+    TYPE_NULL = 0,
+    TYPE_OBJECT = 1,
+    TYPE_ARRAY = 2,
+    TYPE_STRING = 3,
+    TYPE_INTEGER = 4,
+    TYPE_FLOAT = 5,
+    TYPE_BOOL = 6
+  }
+
+  public enum ArrayTransformType {
+    SORT_ASCENDING = 1,
+    SORT_DESCENDING = 2,
+    SHUFFLE = 3,
+    REVERSE = 4,
+    UNIQUE = 5,
+    COALESCE = 6
+  }
+
+  public enum FindConditional {
+    EQUALS = 0,
+    LT = 1,
+    LTE = 2,
+    GT = 3,
+    GTE = 4
+  }
+
+  public enum SetOperation {
+    SET_SUBSET = 1,
+    SET_UNION = 2,
+    SET_INTERSECT = 3,
+    SET_DIFFERENCE = 4,
+    SET_SYMMETRIC_DIFFERENCE = 5
   }
 
 }

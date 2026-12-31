@@ -2564,6 +2564,46 @@ public unsafe class CNWSCreature : CNWSObject {
 
   }
 
+  public static int XP_CALCULATIONS_HENCHMEN_ALLOWED {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSCreature_XP_CALCULATIONS_HENCHMEN_ALLOWED_get();
+      return retVal;
+    }
+
+  }
+
+  public static float XP_CALCULATIONS_PC_BONUS_AMOUNT {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWSCreature_XP_CALCULATIONS_PC_BONUS_AMOUNT_get();
+      return retVal;
+    }
+
+  }
+
+  public static float XP_CALCULATIONS_HENCHMEN_BONUS_AMOUNT {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWSCreature_XP_CALCULATIONS_HENCHMEN_BONUS_AMOUNT_get();
+      return retVal;
+    }
+
+  }
+
+  public static float XP_CALCULATIONS_MAX_XP_SCALE {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWSCreature_XP_CALCULATIONS_MAX_XP_SCALE_get();
+      return retVal;
+    }
+
+  }
+
+  public static float MOVE_AWAY_RADIUS {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWSCreature_MOVE_AWAY_RADIUS_get();
+      return retVal;
+    }
+
+  }
+
   public CNWSCreature(uint oidId, int bCharacterObject, int bAddObjectToArray) : this(NWNXLibPINVOKE.new_CNWSCreature__SWIG_0(oidId, bCharacterObject, bAddObjectToArray), true) {
   }
 
@@ -3153,6 +3193,12 @@ public unsafe class CNWSCreature : CNWSObject {
     NWNXLibPINVOKE.CNWSCreature_RemoveFromArea__SWIG_1(swigCPtr);
   }
 
+  public override CExoString GetScriptName(int nScript) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSCreature_GetScriptName(swigCPtr, nScript);
+    CExoString ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoString(cPtr, false);
+    return ret;
+  }
+
   public int LoadCreature(CResGFF pRes, CResStruct cCreatureStruct, int bIsSaveGame, int bIsAssociate, int bPreserveObjectIDs, int bCopyObject) {
     int retVal = NWNXLibPINVOKE.CNWSCreature_LoadCreature__SWIG_0(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(cCreatureStruct), bIsSaveGame, bIsAssociate, bPreserveObjectIDs, bCopyObject);
     return retVal;
@@ -3577,6 +3623,11 @@ public unsafe class CNWSCreature : CNWSObject {
     NWNXLibPINVOKE.CNWSCreature_SetLockOrientationToObject(swigCPtr, oidLockOnObj);
   }
 
+  public override uint GetLockOrientationToObject() {
+    uint retVal = NWNXLibPINVOKE.CNWSCreature_GetLockOrientationToObject(swigCPtr);
+    return retVal;
+  }
+
   public int LearnScroll(uint oidScrollToLearn) {
     int retVal = NWNXLibPINVOKE.CNWSCreature_LearnScroll(swigCPtr, oidScrollToLearn);
     return retVal;
@@ -3631,6 +3682,31 @@ public unsafe class CNWSCreature : CNWSObject {
   public byte SavingThrowRoll(byte nType, ushort nDifficultyClass) {
     byte retVal = NWNXLibPINVOKE.CNWSCreature_SavingThrowRoll__SWIG_5(swigCPtr, nType, nDifficultyClass);
     return retVal;
+  }
+
+  public override CResRef GetDialogResref() {
+    CResRef ret = new CResRef(NWNXLibPINVOKE.CNWSCreature_GetDialogResref(swigCPtr), true);
+    return ret;
+  }
+
+  public override int GetDialogInterruptable() {
+    int retVal = NWNXLibPINVOKE.CNWSCreature_GetDialogInterruptable(swigCPtr);
+    return retVal;
+  }
+
+  public override byte GetGender() {
+    byte retVal = NWNXLibPINVOKE.CNWSCreature_GetGender(swigCPtr);
+    return retVal;
+  }
+
+  public override CExoLocString GetFirstName() {
+    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSCreature_GetFirstName(swigCPtr), false);
+    return ret;
+  }
+
+  public override CExoLocString GetLastName() {
+    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSCreature_GetLastName(swigCPtr), false);
+    return ret;
   }
 
   public int GetIsInUseRange(uint oidUse, float fAdditionalRange, int bIgnoreTransparentDoors) {
@@ -4157,6 +4233,15 @@ public unsafe class CNWSCreature : CNWSObject {
   public int HandleSubAreaStateChanges(CExoArrayListUInt32 aNewSubAreas, CExoArrayListUInt32 aIntersectingSubAreas) {
     int retVal = NWNXLibPINVOKE.CNWSCreature_HandleSubAreaStateChanges__SWIG_1(swigCPtr, CExoArrayListUInt32.getCPtr(aNewSubAreas), CExoArrayListUInt32.getCPtr(aIntersectingSubAreas));
     return retVal;
+  }
+
+  public override uint GetEffectSpellId() {
+    uint retVal = NWNXLibPINVOKE.CNWSCreature_GetEffectSpellId(swigCPtr);
+    return retVal;
+  }
+
+  public override void SetEffectSpellId(uint n) {
+    NWNXLibPINVOKE.CNWSCreature_SetEffectSpellId(swigCPtr, n);
   }
 
   public void PostProcess() {
@@ -5057,6 +5142,11 @@ public unsafe class CNWSCreature : CNWSObject {
     NWNXLibPINVOKE.CNWSCreature_BroadcastWhirlwindAttack(swigCPtr, bAttackMessage);
   }
 
+  public override bool GetCanCarrySqlDatabase() {
+    bool ret = NWNXLibPINVOKE.CNWSCreature_GetCanCarrySqlDatabase(swigCPtr);
+    return ret;
+  }
+
   public void RestoreItemPropertiesInRepository(CItemRepository pItemRepository) {
     NWNXLibPINVOKE.CNWSCreature_RestoreItemPropertiesInRepository(swigCPtr, CItemRepository.getCPtr(pItemRepository));
   }
@@ -5478,16 +5568,6 @@ public unsafe class CNWSCreature : CNWSObject {
     int retVal = NWNXLibPINVOKE.CNWSCreature_WalkUpdateLocationTestDistance(swigCPtr, Vector.getCPtr(vStart), Vector.getCPtr(vEnd));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return retVal;
-  }
-
-  public override CExoLocString GetFirstName() {
-    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSCreature_GetFirstName(swigCPtr), false);
-    return ret;
-  }
-
-  public override CExoLocString GetLastName() {
-    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSCreature_GetLastName(swigCPtr), false);
-    return ret;
   }
 
   public new void _Destructor() {

@@ -119,9 +119,9 @@ public unsafe class SHA1 : global::System.IDisposable {
     } 
     get {
       global::System.IntPtr arrayPtr = NWNXLibPINVOKE.SHA1_m_hex_get(swigCPtr);
-      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 20*2+1);
+      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 41);
 
-      return retVal; // byte[20*2+1]
+      return retVal; // byte[41]
     }
 
   }
@@ -173,7 +173,7 @@ public unsafe class SHA1 : global::System.IDisposable {
   public SHA1() : this(NWNXLibPINVOKE.new_SHA1__SWIG_2(), true) {
   }
 
-  public SHA1(NativeArray<byte> ptr) : this(NWNXLibPINVOKE.new_SHA1__SWIG_3(ptr), true) {
+  public SHA1(byte* ptr) : this(NWNXLibPINVOKE.new_SHA1__SWIG_3(ptr), true) {
   }
 
   public SHA1(CExoString hex) : this(NWNXLibPINVOKE.new_SHA1__SWIG_4(CExoString.getCPtr(hex)), true) {

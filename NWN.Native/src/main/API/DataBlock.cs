@@ -10,12 +10,12 @@
 
 namespace NWN.Native.API {
 
-public unsafe class DataBlock : DataView {
+public unsafe class DataBlock : global::System.IDisposable {
   private global::System.Runtime.InteropServices.HandleRef swigCPtr;
-  private bool swigCMemOwnDerived;
+  private bool swigCMemOwnBase;
 
-  internal DataBlock(global::System.IntPtr cPtr, bool cMemoryOwn) : base(NWNXLibPINVOKE.DataBlock_SWIGSmartPtrUpcast(cPtr), true) {
-    swigCMemOwnDerived = cMemoryOwn;
+  internal DataBlock(global::System.IntPtr cPtr, bool cMemoryOwn) {
+    swigCMemOwnBase = cMemoryOwn;
     swigCPtr = new global::System.Runtime.InteropServices.HandleRef(this, cPtr);
   }
 
@@ -23,16 +23,24 @@ public unsafe class DataBlock : DataView {
     return (obj == null) ? new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero) : obj.swigCPtr;
   }
 
-  protected override void Dispose(bool disposing) {
+  ~DataBlock() {
+    Dispose(false);
+  }
+
+  public void Dispose() {
+    Dispose(true);
+    global::System.GC.SuppressFinalize(this);
+  }
+
+  protected virtual void Dispose(bool disposing) {
     lock(this) {
       if (swigCPtr.Handle != global::System.IntPtr.Zero) {
-        if (swigCMemOwnDerived) {
-          swigCMemOwnDerived = false;
+        if (swigCMemOwnBase) {
+          swigCMemOwnBase = false;
           NWNXLibPINVOKE.delete_DataBlock(swigCPtr);
         }
         swigCPtr = new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero);
       }
-      base.Dispose(disposing);
     }
   }
 
@@ -80,6 +88,19 @@ public unsafe class DataBlock : DataView {
 
   public static bool operator !=(DataBlock left, DataBlock right) {
     return !Equals(left, right);
+  }
+
+  public static DataBlock Steal(void* data, uint size) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.DataBlock_Steal((global::System.IntPtr)data, size);
+    DataBlock ret = (cPtr == global::System.IntPtr.Zero) ? null : new DataBlock(cPtr, true);
+    return ret;
+  }
+
+  public static DataBlock FromBase64(string base64) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.DataBlock_FromBase64(base64);
+    DataBlock ret = (cPtr == global::System.IntPtr.Zero) ? null : new DataBlock(cPtr, true);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
   }
 
   public DataBlock(uint preallocate) : this(NWNXLibPINVOKE.new_DataBlock__SWIG_0(preallocate), true) {

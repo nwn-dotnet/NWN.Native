@@ -277,6 +277,19 @@ public unsafe class CExoKeyTable : global::System.IDisposable {
 
   }
 
+  public static NativeArray<uint> m_nCRC32 {
+    set {
+      NWNXLibPINVOKE.CExoKeyTable_m_nCRC32_set(value);
+    } 
+    get {
+      global::System.IntPtr arrayPtr = NWNXLibPINVOKE.CExoKeyTable_m_nCRC32_get();
+      NativeArray<uint> retVal = new NativeArray<uint>(arrayPtr, 256);
+
+      return retVal; // uint[256]
+    }
+
+  }
+
   public CExoKeyTable() : this(NWNXLibPINVOKE.new_CExoKeyTable(), true) {
   }
 
@@ -339,8 +352,8 @@ public unsafe class CExoKeyTable : global::System.IDisposable {
     return ret;
   }
 
-  public int BuildNewTable(uint nTableType, CExoString sName, uint nTableID, int bPopulateTable, SWIGTYPE_p_f_p_CExoKeyTable_r_q_const__CResRef_unsigned_short__bool accessCheck) {
-    int retVal = NWNXLibPINVOKE.CExoKeyTable_BuildNewTable__SWIG_0(swigCPtr, nTableType, CExoString.getCPtr(sName), nTableID, bPopulateTable, SWIGTYPE_p_f_p_CExoKeyTable_r_q_const__CResRef_unsigned_short__bool.getCPtr(accessCheck));
+  public int BuildNewTable(uint nTableType, CExoString sName, uint nTableID, int bPopulateTable, SWIGTYPE_p_f_p_CExoKeyTable_r_q_const__CResRef_unsigned_short__bool arg4) {
+    int retVal = NWNXLibPINVOKE.CExoKeyTable_BuildNewTable__SWIG_0(swigCPtr, nTableType, CExoString.getCPtr(sName), nTableID, bPopulateTable, SWIGTYPE_p_f_p_CExoKeyTable_r_q_const__CResRef_unsigned_short__bool.getCPtr(arg4));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return retVal;
   }

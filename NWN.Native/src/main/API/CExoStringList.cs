@@ -145,6 +145,14 @@ public unsafe class CExoStringList : global::System.IDisposable {
 
   }
 
+  public void AddSorted(CExoString a_nString) {
+    NWNXLibPINVOKE.CExoStringList_AddSorted(swigCPtr, CExoString.getCPtr(a_nString));
+  }
+
+  public void Introduce(CExoString a_nString, int a_nPosition) {
+    NWNXLibPINVOKE.CExoStringList_Introduce(swigCPtr, CExoString.getCPtr(a_nString), a_nPosition);
+  }
+
   public CExoStringList() : this(NWNXLibPINVOKE.new_CExoStringList__SWIG_0(), true) {
   }
 
@@ -216,14 +224,6 @@ public unsafe class CExoStringList : global::System.IDisposable {
     CExoStringList ret = new CExoStringList(NWNXLibPINVOKE.CExoStringList__OpAssign(swigCPtr, CExoStringList.getCPtr(a_slList)), false);
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return ret;
-  }
-
-  public void AddSorted(CExoString a_nString) {
-    NWNXLibPINVOKE.CExoStringList_AddSorted(swigCPtr, CExoString.getCPtr(a_nString));
-  }
-
-  public void Introduce(CExoString a_nString, int a_nPosition) {
-    NWNXLibPINVOKE.CExoStringList_Introduce(swigCPtr, CExoString.getCPtr(a_nString), a_nPosition);
   }
 
   public void _Destructor() {

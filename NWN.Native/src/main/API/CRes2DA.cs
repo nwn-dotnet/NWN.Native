@@ -113,13 +113,13 @@ public unsafe class CRes2DA : CRes {
 
   }
 
-  public EXO2DAHEADER m_p2DAHeader {
+  public Exo2DAHeader_st m_p2DAHeader {
     set {
-      NWNXLibPINVOKE.CRes2DA_m_p2DAHeader_set(swigCPtr, EXO2DAHEADER.getCPtr(value));
+      NWNXLibPINVOKE.CRes2DA_m_p2DAHeader_set(swigCPtr, Exo2DAHeader_st.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CRes2DA_m_p2DAHeader_get(swigCPtr);
-      EXO2DAHEADER ret = (cPtr == global::System.IntPtr.Zero) ? null : new EXO2DAHEADER(cPtr, false);
+      Exo2DAHeader_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new Exo2DAHeader_st(cPtr, false);
       return ret;
     } 
   }
@@ -132,9 +132,9 @@ public unsafe class CRes2DA : CRes {
     return retVal;
   }
 
-  public EXO2DAHEADER Get2DAHeaderPtr() {
+  public Exo2DAHeader_st Get2DAHeaderPtr() {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CRes2DA_Get2DAHeaderPtr(swigCPtr);
-    EXO2DAHEADER ret = (cPtr == global::System.IntPtr.Zero) ? null : new EXO2DAHEADER(cPtr, false);
+    Exo2DAHeader_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new Exo2DAHeader_st(cPtr, false);
     return ret;
   }
 

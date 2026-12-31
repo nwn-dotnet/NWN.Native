@@ -213,11 +213,156 @@ public unsafe class CTlkTable : global::System.IDisposable {
     } 
   }
 
+  public static byte* s_szDialogFontName {
+    set {
+      NWNXLibPINVOKE.CTlkTable_s_szDialogFontName_set(value);
+    } 
+    get {
+      byte* retVal = NWNXLibPINVOKE.CTlkTable_s_szDialogFontName_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte* s_szFontName_Dialog_Default {
+    set {
+      NWNXLibPINVOKE.CTlkTable_s_szFontName_Dialog_Default_set(value);
+    } 
+    get {
+      byte* retVal = NWNXLibPINVOKE.CTlkTable_s_szFontName_Dialog_Default_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte* s_szFontName_Dialog_Large {
+    set {
+      NWNXLibPINVOKE.CTlkTable_s_szFontName_Dialog_Large_set(value);
+    } 
+    get {
+      byte* retVal = NWNXLibPINVOKE.CTlkTable_s_szFontName_Dialog_Large_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte* s_szFontName_Default {
+    set {
+      NWNXLibPINVOKE.CTlkTable_s_szFontName_Default_set(value);
+    } 
+    get {
+      byte* retVal = NWNXLibPINVOKE.CTlkTable_s_szFontName_Default_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint STRING_ID_MASK {
+    get {
+      uint retVal = NWNXLibPINVOKE.CTlkTable_STRING_ID_MASK_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint STRING_ID_MASK_ALTERNATE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CTlkTable_STRING_ID_MASK_ALTERNATE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte INIT_FILESARRAY_SLOTS {
+    get {
+      byte retVal = NWNXLibPINVOKE.CTlkTable_INIT_FILESARRAY_SLOTS_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte FILESARRAY_GROW_SIZE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CTlkTable_FILESARRAY_GROW_SIZE_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort SND_PRESENT {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CTlkTable_SND_PRESENT_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort TEXT_PRESENT {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CTlkTable_TEXT_PRESENT_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort SNDLENGTH_PRESENT {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CTlkTable_SNDLENGTH_PRESENT_get();
+      return retVal;
+    }
+
+  }
+
+  public static int CUSTOMTOKEN_RESERVED_END {
+    get {
+      int retVal = NWNXLibPINVOKE.CTlkTable_CUSTOMTOKEN_RESERVED_END_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte GENDER_MALE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CTlkTable_GENDER_MALE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte GENDER_FEMALE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CTlkTable_GENDER_FEMALE_get();
+      return retVal;
+    }
+
+  }
+
+  public virtual void GetTokenValue(CTlkTableToken cTlkTableToken, CExoString sToken) {
+    NWNXLibPINVOKE.CTlkTable_GetTokenValue(swigCPtr, CTlkTableToken.getCPtr(cTlkTableToken), CExoString.getCPtr(sToken));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public int FetchInternal(uint strId, STR_RES strRes, int bParse) {
+    int retVal = NWNXLibPINVOKE.CTlkTable_FetchInternal(swigCPtr, strId, STR_RES.getCPtr(strRes), bParse);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public void CloseFile(void** pTlkFile) {
+    NWNXLibPINVOKE.CTlkTable_CloseFile(swigCPtr, (global::System.IntPtr)pTlkFile);
+  }
+
+  public int OpenFile(CExoString sFileName, void** pTlkFile) {
+    int retVal = NWNXLibPINVOKE.CTlkTable_OpenFile__SWIG_0(swigCPtr, CExoString.getCPtr(sFileName), (global::System.IntPtr)pTlkFile);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
   public CTlkTable() : this(NWNXLibPINVOKE.new_CTlkTable(), true) {
   }
 
   public int OpenFile(CExoString sFilename) {
-    int retVal = NWNXLibPINVOKE.CTlkTable_OpenFile__SWIG_0(swigCPtr, CExoString.getCPtr(sFilename));
+    int retVal = NWNXLibPINVOKE.CTlkTable_OpenFile__SWIG_1(swigCPtr, CExoString.getCPtr(sFilename));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return retVal;
   }
@@ -277,27 +422,6 @@ public unsafe class CTlkTable : global::System.IDisposable {
 
   public int Reload() {
     int retVal = NWNXLibPINVOKE.CTlkTable_Reload(swigCPtr);
-    return retVal;
-  }
-
-  public virtual void GetTokenValue(CTlkTableToken cTlkTableToken, CExoString sToken) {
-    NWNXLibPINVOKE.CTlkTable_GetTokenValue(swigCPtr, CTlkTableToken.getCPtr(cTlkTableToken), CExoString.getCPtr(sToken));
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-  }
-
-  public int FetchInternal(uint strId, STR_RES strRes, int bParse) {
-    int retVal = NWNXLibPINVOKE.CTlkTable_FetchInternal(swigCPtr, strId, STR_RES.getCPtr(strRes), bParse);
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-    return retVal;
-  }
-
-  public void CloseFile(CTlkFilePtrArray pTlkFile) {
-    NWNXLibPINVOKE.CTlkTable_CloseFile(swigCPtr, CTlkFilePtrArray.getCPtr(pTlkFile));
-  }
-
-  public int OpenFile(CExoString sFileName, CTlkFilePtrArray pTlkFile) {
-    int retVal = NWNXLibPINVOKE.CTlkTable_OpenFile__SWIG_1(swigCPtr, CExoString.getCPtr(sFileName), CTlkFilePtrArray.getCPtr(pTlkFile));
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return retVal;
   }
 

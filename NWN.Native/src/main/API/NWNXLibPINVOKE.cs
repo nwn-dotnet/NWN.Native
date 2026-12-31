@@ -433,66 +433,6 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCERFString_Remove___")]
   public static extern global::System.IntPtr CExoLinkedListCERFString_Remove(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_m_pcExoLinkedListInternal_set___")]
-  public static extern void CExoLinkedListCExoInputEventDesc_m_pcExoLinkedListInternal_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_m_pcExoLinkedListInternal_get___")]
-  public static extern global::System.IntPtr CExoLinkedListCExoInputEventDesc_m_pcExoLinkedListInternal_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExoLinkedListCExoInputEventDesc___")]
-  public static extern global::System.IntPtr new_CExoLinkedListCExoInputEventDesc();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CExoLinkedListCExoInputEventDesc___")]
-  public static extern void delete_CExoLinkedListCExoInputEventDesc(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_AddHead___")]
-  public static extern global::System.IntPtr CExoLinkedListCExoInputEventDesc_AddHead(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_AddTail___")]
-  public static extern global::System.IntPtr CExoLinkedListCExoInputEventDesc_AddTail(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_AddAfter___")]
-  public static extern global::System.IntPtr CExoLinkedListCExoInputEventDesc_AddAfter(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_AddBefore___")]
-  public static extern global::System.IntPtr CExoLinkedListCExoInputEventDesc_AddBefore(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_Count___")]
-  public static extern uint CExoLinkedListCExoInputEventDesc_Count(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_GetAtPos___")]
-  public static extern global::System.IntPtr CExoLinkedListCExoInputEventDesc_GetAtPos(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_GetHead___")]
-  public static extern global::System.IntPtr CExoLinkedListCExoInputEventDesc_GetHead(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_GetHeadPos___")]
-  public static extern global::System.IntPtr CExoLinkedListCExoInputEventDesc_GetHeadPos(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_GetNext___")]
-  public static extern global::System.IntPtr CExoLinkedListCExoInputEventDesc_GetNext(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_GetPrev___")]
-  public static extern global::System.IntPtr CExoLinkedListCExoInputEventDesc_GetPrev(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_GetTail___")]
-  public static extern global::System.IntPtr CExoLinkedListCExoInputEventDesc_GetTail(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_GetTailPos___")]
-  public static extern global::System.IntPtr CExoLinkedListCExoInputEventDesc_GetTailPos(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_IsEmpty___")]
-  public static extern int CExoLinkedListCExoInputEventDesc_IsEmpty(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_RemoveHead___")]
-  public static extern global::System.IntPtr CExoLinkedListCExoInputEventDesc_RemoveHead(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_RemoveTail___")]
-  public static extern global::System.IntPtr CExoLinkedListCExoInputEventDesc_RemoveTail(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoInputEventDesc_Remove___")]
-  public static extern global::System.IntPtr CExoLinkedListCExoInputEventDesc_Remove(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListCExoString_m_pcExoLinkedListInternal_set___")]
   public static extern void CExoLinkedListCExoString_m_pcExoLinkedListInternal_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
@@ -1519,9 +1459,6 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoPackedFile_m_bHeaderLoaded_get___")]
   public static extern int CExoPackedFile_m_bHeaderLoaded_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExoPackedFile___")]
-  public static extern global::System.IntPtr new_CExoPackedFile();
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CExoPackedFile___")]
   public static extern void delete_CExoPackedFile(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -1581,6 +1518,54 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObject_m_pNwnxData_get___")]
   public static extern global::System.IntPtr CGameObject_m_pNwnxData_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObject_OBJECT_TYPE_GUI_get___")]
+  public static extern byte CGameObject_OBJECT_TYPE_GUI_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObject_OBJECT_TYPE_TILE_get___")]
+  public static extern byte CGameObject_OBJECT_TYPE_TILE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObject_OBJECT_TYPE_MODULE_get___")]
+  public static extern byte CGameObject_OBJECT_TYPE_MODULE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObject_OBJECT_TYPE_AREA_get___")]
+  public static extern byte CGameObject_OBJECT_TYPE_AREA_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObject_OBJECT_TYPE_CREATURE_get___")]
+  public static extern byte CGameObject_OBJECT_TYPE_CREATURE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObject_OBJECT_TYPE_ITEM_get___")]
+  public static extern byte CGameObject_OBJECT_TYPE_ITEM_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObject_OBJECT_TYPE_TRIGGER_get___")]
+  public static extern byte CGameObject_OBJECT_TYPE_TRIGGER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObject_OBJECT_TYPE_PROJECTILE_get___")]
+  public static extern byte CGameObject_OBJECT_TYPE_PROJECTILE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObject_OBJECT_TYPE_PLACEABLE_get___")]
+  public static extern byte CGameObject_OBJECT_TYPE_PLACEABLE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObject_OBJECT_TYPE_DOOR_get___")]
+  public static extern byte CGameObject_OBJECT_TYPE_DOOR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObject_OBJECT_TYPE_AREAOFEFFECTOBJECT_get___")]
+  public static extern byte CGameObject_OBJECT_TYPE_AREAOFEFFECTOBJECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObject_OBJECT_TYPE_WAYPOINT_get___")]
+  public static extern byte CGameObject_OBJECT_TYPE_WAYPOINT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObject_OBJECT_TYPE_ENCOUNTER_get___")]
+  public static extern byte CGameObject_OBJECT_TYPE_ENCOUNTER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObject_OBJECT_TYPE_STORE_get___")]
+  public static extern byte CGameObject_OBJECT_TYPE_STORE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObject_OBJECT_TYPE_PORTAL_get___")]
+  public static extern byte CGameObject_OBJECT_TYPE_PORTAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObject_OBJECT_TYPE_SOUND_get___")]
+  public static extern byte CGameObject_OBJECT_TYPE_SOUND_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CGameObject__SWIG_0___")]
   public static extern global::System.IntPtr new_CGameObject__SWIG_0(byte jarg1, uint jarg2);
@@ -1804,41 +1789,11 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CRes__Destructor___")]
   public static extern void CRes__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStruct_m_cHeader_set___")]
-  public static extern void CResStruct_m_cHeader_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStruct_m_nStructIndex_set___")]
+  public static extern void CResStruct_m_nStructIndex_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStruct_m_cHeader_get___")]
-  public static extern global::System.IntPtr CResStruct_m_cHeader_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStruct_m_pLookUp_set___")]
-  public static extern void CResStruct_m_pLookUp_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStruct_m_pLookUp_get___")]
-  public static extern global::System.IntPtr CResStruct_m_pLookUp_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStruct_m_pData_set___")]
-  public static extern void CResStruct_m_pData_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStruct_m_pData_get___")]
-  public static extern global::System.IntPtr CResStruct_m_pData_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStruct_m_pWriteStructInternal_set___")]
-  public static extern void CResStruct_m_pWriteStructInternal_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStruct_m_pWriteStructInternal_get___")]
-  public static extern global::System.IntPtr CResStruct_m_pWriteStructInternal_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStruct_m_bIncludeStringHashTable_set___")]
-  public static extern void CResStruct_m_bIncludeStringHashTable_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStruct_m_bIncludeStringHashTable_get___")]
-  public static extern int CResStruct_m_bIncludeStringHashTable_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStruct_m_pStringFieldIDs_set___")]
-  public static extern void CResStruct_m_pStringFieldIDs_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStruct_m_pStringFieldIDs_get___")]
-  public static extern global::System.IntPtr CResStruct_m_pStringFieldIDs_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStruct_m_nStructIndex_get___")]
+  public static extern uint CResStruct_m_nStructIndex_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStruct__Destructor___")]
   public static extern void CResStruct__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -2022,6 +1977,30 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_m_bValidationFailed_get___")]
   public static extern int CResGFF_m_bValidationFailed_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_VERSION_set___")]
+  public static extern void CResGFF_VERSION_set(byte* jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_VERSION_get___")]
+  public static extern byte* CResGFF_VERSION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_STRUCT_STARTSIZE_get___")]
+  public static extern uint CResGFF_STRUCT_STARTSIZE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_FIELD_STARTSIZE_get___")]
+  public static extern uint CResGFF_FIELD_STARTSIZE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_LABEL_STARTSIZE_get___")]
+  public static extern uint CResGFF_LABEL_STARTSIZE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_DATAFIELD_STARTSIZE_get___")]
+  public static extern uint CResGFF_DATAFIELD_STARTSIZE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_DATALAYOUTFIELD_STARTSIZE_get___")]
+  public static extern uint CResGFF_DATALAYOUTFIELD_STARTSIZE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_DATALAYOUTLIST_STARTSIZE_get___")]
+  public static extern uint CResGFF_DATALAYOUTLIST_STARTSIZE_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CResGFF__SWIG_0___")]
   public static extern global::System.IntPtr new_CResGFF__SWIG_0();
@@ -2248,6 +2227,30 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_InitializeForWriting___")]
   public static extern void CResGFF_InitializeForWriting(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_ReadFieldWORDorBYTE__SWIG_0___")]
+  public static extern ushort CResGFF_ReadFieldWORDorBYTE__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte* jarg3, global::System.IntPtr jarg4, ushort jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_ReadFieldWORDorBYTE__SWIG_1___")]
+  public static extern ushort CResGFF_ReadFieldWORDorBYTE__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte* jarg3, global::System.IntPtr jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_WriteFieldWORDandBYTE___")]
+  public static extern int CResGFF_WriteFieldWORDandBYTE(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, ushort jarg3, byte* jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_ReadFieldDWORDorBYTE__SWIG_0___")]
+  public static extern uint CResGFF_ReadFieldDWORDorBYTE__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte* jarg3, global::System.IntPtr jarg4, uint jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_ReadFieldDWORDorBYTE__SWIG_1___")]
+  public static extern uint CResGFF_ReadFieldDWORDorBYTE__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte* jarg3, global::System.IntPtr jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_WriteFieldDWORDandBYTE___")]
+  public static extern int CResGFF_WriteFieldDWORDandBYTE(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint jarg3, byte* jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_ReadFieldBYTEasBOOL__SWIG_0___")]
+  public static extern int CResGFF_ReadFieldBYTEasBOOL__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte* jarg3, global::System.IntPtr jarg4, byte jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_ReadFieldBYTEasBOOL__SWIG_1___")]
+  public static extern int CResGFF_ReadFieldBYTEasBOOL__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte* jarg3, global::System.IntPtr jarg4);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF_PrepareHeader___")]
   public static extern int CResGFF_PrepareHeader(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -2310,12 +2313,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGFF__Destructor___")]
   public static extern void CResGFF__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_m_sForGCC_set___")]
-  public static extern void CNWSObject_m_sForGCC_set(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_m_sForGCC_get___")]
-  public static extern global::System.IntPtr CNWSObject_m_sForGCC_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_m_nGroupID_set___")]
   public static extern void CNWSObject_m_nGroupID_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
@@ -2562,9 +2559,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_m_lQueuedActions_get___")]
   public static extern global::System.IntPtr CNWSObject_m_lQueuedActions_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_m_ScriptVars_set___")]
-  public static extern void CNWSObject_m_ScriptVars_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_m_ScriptVars_get___")]
   public static extern global::System.IntPtr CNWSObject_m_ScriptVars_get(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -2905,23 +2899,26 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_m_lAnimationReplaceInfo_get___")]
   public static extern global::System.IntPtr CNWSObject_m_lAnimationReplaceInfo_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_m_pUUID_set___")]
-  public static extern void CNWSObject_m_pUUID_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_m_pUUID_get___")]
   public static extern global::System.IntPtr CNWSObject_m_pUUID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSObject__SWIG_0___")]
-  public static extern global::System.IntPtr new_CNWSObject__SWIG_0(byte jarg1, uint jarg2, int jarg3, int jarg4);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_AI_TIME_SLICE_get___")]
+  public static extern uint CNWSObject_AI_TIME_SLICE_get();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSObject__SWIG_1___")]
-  public static extern global::System.IntPtr new_CNWSObject__SWIG_1(byte jarg1, uint jarg2, int jarg3);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_ACTION_IN_PROGRESS_get___")]
+  public static extern uint CNWSObject_ACTION_IN_PROGRESS_get();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSObject__SWIG_2___")]
-  public static extern global::System.IntPtr new_CNWSObject__SWIG_2(byte jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_ACTION_COMPLETE_get___")]
+  public static extern uint CNWSObject_ACTION_COMPLETE_get();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSObject__SWIG_3___")]
-  public static extern global::System.IntPtr new_CNWSObject__SWIG_3(byte jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_ACTION_FAILED_get___")]
+  public static extern uint CNWSObject_ACTION_FAILED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_m_sForGCC_set___")]
+  public static extern void CNWSObject_m_sForGCC_set(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_m_sForGCC_get___")]
+  public static extern global::System.IntPtr CNWSObject_m_sForGCC_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWSObject___")]
   public static extern void delete_CNWSObject(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -3583,6 +3580,39 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_DestroyObjectSqlDatabase___")]
   public static extern void CNWSObject_DestroyObjectSqlDatabase(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_AddActionNodeParameter___")]
+  public static extern void CNWSObject_AddActionNodeParameter(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint jarg3, uint jarg4, global::System.IntPtr jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_RunActions___")]
+  public static extern void CNWSObject_RunActions(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint jarg3, ulong jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_TerminateAISliceAfterAction___")]
+  public static extern int CNWSObject_TerminateAISliceAfterAction(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_LoadActionQueue___")]
+  public static extern void CNWSObject_LoadActionQueue(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SaveActionQueue___")]
+  public static extern void CNWSObject_SaveActionQueue(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_LoadVarTable___")]
+  public static extern void CNWSObject_LoadVarTable(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SaveVarTable___")]
+  public static extern void CNWSObject_SaveVarTable(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_LoadEffectList___")]
+  public static extern void CNWSObject_LoadEffectList(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SaveEffectList___")]
+  public static extern void CNWSObject_SaveEffectList(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SaveListenData___")]
+  public static extern void CNWSObject_SaveListenData(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_LoadListenData___")]
+  public static extern void CNWSObject_LoadListenData(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SaveVisualTransform___")]
   public static extern void CNWSObject_SaveVisualTransform(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
@@ -3618,69 +3648,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SaveSqliteDatabase___")]
   public static extern void CNWSObject_SaveSqliteDatabase(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_RunEventScript__SWIG_0___")]
-  public static extern int CNWSObject_RunEventScript__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_RunEventScript__SWIG_1___")]
-  public static extern int CNWSObject_RunEventScript__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SetVisualTransformData___")]
-  public static extern void CNWSObject_SetVisualTransformData(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SetMaterialShaderParamI___")]
-  public static extern void CNWSObject_SetMaterialShaderParamI(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SetMaterialShaderParamVec4___")]
-  public static extern void CNWSObject_SetMaterialShaderParamVec4(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, float jarg4, float jarg5, float jarg6, float jarg7);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_ResetMaterialShaderParams__SWIG_0___")]
-  public static extern void CNWSObject_ResetMaterialShaderParams__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_ResetMaterialShaderParams__SWIG_1___")]
-  public static extern void CNWSObject_ResetMaterialShaderParams__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_ResetMaterialShaderParams__SWIG_2___")]
-  public static extern void CNWSObject_ResetMaterialShaderParams__SWIG_2(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SetTextureReplace___")]
-  public static extern void CNWSObject_SetTextureReplace(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SetAnimationReplace___")]
-  public static extern void CNWSObject_SetAnimationReplace(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_AddActionNodeParameter___")]
-  public static extern void CNWSObject_AddActionNodeParameter(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint jarg3, uint jarg4, global::System.IntPtr jarg5);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_RunActions___")]
-  public static extern void CNWSObject_RunActions(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint jarg3, ulong jarg4);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_TerminateAISliceAfterAction___")]
-  public static extern int CNWSObject_TerminateAISliceAfterAction(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_LoadActionQueue___")]
-  public static extern void CNWSObject_LoadActionQueue(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SaveActionQueue___")]
-  public static extern void CNWSObject_SaveActionQueue(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_LoadVarTable___")]
-  public static extern void CNWSObject_LoadVarTable(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SaveVarTable___")]
-  public static extern void CNWSObject_SaveVarTable(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_LoadEffectList___")]
-  public static extern void CNWSObject_LoadEffectList(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SaveEffectList___")]
-  public static extern void CNWSObject_SaveEffectList(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SaveListenData___")]
-  public static extern void CNWSObject_SaveListenData(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_LoadListenData___")]
-  public static extern void CNWSObject_LoadListenData(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_GetNewGroupID___")]
   public static extern ushort CNWSObject_GetNewGroupID(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -3748,6 +3715,36 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_GetScriptName___")]
   public static extern global::System.IntPtr CNWSObject_GetScriptName(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_RunEventScript__SWIG_0___")]
+  public static extern int CNWSObject_RunEventScript__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_RunEventScript__SWIG_1___")]
+  public static extern int CNWSObject_RunEventScript__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SetVisualTransformData___")]
+  public static extern void CNWSObject_SetVisualTransformData(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SetMaterialShaderParamI___")]
+  public static extern void CNWSObject_SetMaterialShaderParamI(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SetMaterialShaderParamVec4___")]
+  public static extern void CNWSObject_SetMaterialShaderParamVec4(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, float jarg4, float jarg5, float jarg6, float jarg7);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_ResetMaterialShaderParams__SWIG_0___")]
+  public static extern void CNWSObject_ResetMaterialShaderParams__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_ResetMaterialShaderParams__SWIG_1___")]
+  public static extern void CNWSObject_ResetMaterialShaderParams__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_ResetMaterialShaderParams__SWIG_2___")]
+  public static extern void CNWSObject_ResetMaterialShaderParams__SWIG_2(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SetTextureReplace___")]
+  public static extern void CNWSObject_SetTextureReplace(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SetAnimationReplace___")]
+  public static extern void CNWSObject_SetAnimationReplace(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject__Destructor___")]
   public static extern void CNWSObject__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -3768,6 +3765,54 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_m_pNwnxData_get___")]
   public static extern global::System.IntPtr CNWSObject_m_pNwnxData_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_OBJECT_TYPE_GUI_get___")]
+  public static extern byte CNWSObject_OBJECT_TYPE_GUI_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_OBJECT_TYPE_TILE_get___")]
+  public static extern byte CNWSObject_OBJECT_TYPE_TILE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_OBJECT_TYPE_MODULE_get___")]
+  public static extern byte CNWSObject_OBJECT_TYPE_MODULE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_OBJECT_TYPE_AREA_get___")]
+  public static extern byte CNWSObject_OBJECT_TYPE_AREA_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_OBJECT_TYPE_CREATURE_get___")]
+  public static extern byte CNWSObject_OBJECT_TYPE_CREATURE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_OBJECT_TYPE_ITEM_get___")]
+  public static extern byte CNWSObject_OBJECT_TYPE_ITEM_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_OBJECT_TYPE_TRIGGER_get___")]
+  public static extern byte CNWSObject_OBJECT_TYPE_TRIGGER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_OBJECT_TYPE_PROJECTILE_get___")]
+  public static extern byte CNWSObject_OBJECT_TYPE_PROJECTILE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_OBJECT_TYPE_PLACEABLE_get___")]
+  public static extern byte CNWSObject_OBJECT_TYPE_PLACEABLE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_OBJECT_TYPE_DOOR_get___")]
+  public static extern byte CNWSObject_OBJECT_TYPE_DOOR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_OBJECT_TYPE_AREAOFEFFECTOBJECT_get___")]
+  public static extern byte CNWSObject_OBJECT_TYPE_AREAOFEFFECTOBJECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_OBJECT_TYPE_WAYPOINT_get___")]
+  public static extern byte CNWSObject_OBJECT_TYPE_WAYPOINT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_OBJECT_TYPE_ENCOUNTER_get___")]
+  public static extern byte CNWSObject_OBJECT_TYPE_ENCOUNTER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_OBJECT_TYPE_STORE_get___")]
+  public static extern byte CNWSObject_OBJECT_TYPE_STORE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_OBJECT_TYPE_PORTAL_get___")]
+  public static extern byte CNWSObject_OBJECT_TYPE_PORTAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_OBJECT_TYPE_SOUND_get___")]
+  public static extern byte CNWSObject_OBJECT_TYPE_SOUND_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObject_SetId___")]
   public static extern void CNWSObject_SetId(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
@@ -3933,6 +3978,42 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTile_m_nAnimLoop3_get___")]
   public static extern byte CNWTile_m_nAnimLoop3_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTile_TILE_WIDTH_get___")]
+  public static extern float CNWTile_TILE_WIDTH_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTile_TILE_LENGTH_get___")]
+  public static extern float CNWTile_TILE_LENGTH_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTile_TRIADJ_UNKNOWN_get___")]
+  public static extern int CNWTile_TRIADJ_UNKNOWN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTile_TRIADJ_TILE_END_get___")]
+  public static extern int CNWTile_TRIADJ_TILE_END_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTile_TRIADJ_NO_EDGE_get___")]
+  public static extern int CNWTile_TRIADJ_NO_EDGE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTile_MAX_TILE_EXITS_get___")]
+  public static extern int CNWTile_MAX_TILE_EXITS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTile_GOAL_TILE_EXIT_get___")]
+  public static extern int CNWTile_GOAL_TILE_EXIT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTile_UNKNOWN_TILE_EXIT_get___")]
+  public static extern int CNWTile_UNKNOWN_TILE_EXIT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTile_TIMEUNIT_NODE_EXPANSION_get___")]
+  public static extern int CNWTile_TIMEUNIT_NODE_EXPANSION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTile_TIMEUNIT_NODE_ALTERNATIVE_GENERATION_get___")]
+  public static extern int CNWTile_TIMEUNIT_NODE_ALTERNATIVE_GENERATION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTile_INTRATILE_ESTIMATE_INCREMENT_get___")]
+  public static extern float CNWTile_INTRATILE_ESTIMATE_INCREMENT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTile_INTRATILE_ESTIMATE_MULTIPLIER_get___")]
+  public static extern float CNWTile_INTRATILE_ESTIMATE_MULTIPLIER_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWTile___")]
   public static extern global::System.IntPtr new_CNWTile();
@@ -4321,11 +4402,11 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CAurObjectVisualTransformData_m_animationSpeed_get___")]
   public static extern global::System.IntPtr CAurObjectVisualTransformData_m_animationSpeed_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CAurObjectVisualTransformData_s_IdentityVisualTransformData_get___")]
+  public static extern global::System.IntPtr CAurObjectVisualTransformData_s_IdentityVisualTransformData_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CAurObjectVisualTransformData___")]
   public static extern global::System.IntPtr new_CAurObjectVisualTransformData();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CAurObjectVisualTransformData__OpEquals___")]
-  public static extern bool CAurObjectVisualTransformData__OpEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CAurObjectVisualTransformData___")]
   public static extern void delete_CAurObjectVisualTransformData(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -4456,6 +4537,12 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWMessage___")]
   public static extern void delete_CNWMessage(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_GetMajorMinorExists___")]
+  public static extern bool CNWMessage_GetMajorMinorExists(byte jarg1, byte jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_LookupMajorMinorName___")]
+  public static extern byte* CNWMessage_LookupMajorMinorName(byte jarg1, byte jarg2);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_SetReadMessage__SWIG_0___")]
   public static extern int CNWMessage_SetReadMessage__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2, uint jarg3, uint jarg4, int jarg5);
 
@@ -4464,12 +4551,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_SetReadMessage__SWIG_2___")]
   public static extern int CNWMessage_SetReadMessage__SWIG_2(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2, uint jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_HandleExpectedTypeMismatch___")]
-  public static extern void CNWMessage_HandleExpectedTypeMismatch(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_ExpectType___")]
-  public static extern void CNWMessage_ExpectType(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_ReadBOOL___")]
   public static extern int CNWMessage_ReadBOOL(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -4567,14 +4648,14 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_ReadJSON___")]
   public static extern global::System.IntPtr CNWMessage_ReadJSON(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_ReadSHA1___")]
+  public static extern global::System.IntPtr CNWMessage_ReadSHA1(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_MessageReadOverflow___")]
   public static extern int CNWMessage_MessageReadOverflow(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_MessageReadUnderflow___")]
   public static extern int CNWMessage_MessageReadUnderflow(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_MessageMoreDataToRead___")]
-  public static extern int CNWMessage_MessageMoreDataToRead(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_CreateWriteMessage__SWIG_0___")]
   public static extern void CNWMessage_CreateWriteMessage__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint jarg3, int jarg4);
@@ -4587,9 +4668,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_CreateWriteMessage__SWIG_3___")]
   public static extern void CNWMessage_CreateWriteMessage__SWIG_3(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_WriteType___")]
-  public static extern void CNWMessage_WriteType(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_WriteBOOL___")]
   public static extern void CNWMessage_WriteBOOL(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
@@ -4687,11 +4765,26 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_WriteJSON___")]
   public static extern void CNWMessage_WriteJSON(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_WriteSHA1___")]
+  public static extern void CNWMessage_WriteSHA1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_PeekAtWriteMessageSize___")]
   public static extern uint CNWMessage_PeekAtWriteMessageSize(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_GetWriteMessage___")]
   public static extern int CNWMessage_GetWriteMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2, uint* jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_HandleExpectedTypeMismatch___")]
+  public static extern void CNWMessage_HandleExpectedTypeMismatch(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_ExpectType___")]
+  public static extern void CNWMessage_ExpectType(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_WriteType___")]
+  public static extern void CNWMessage_WriteType(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_MessageMoreDataToRead___")]
+  public static extern int CNWMessage_MessageMoreDataToRead(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWMessage_ExtendWriteBuffer___")]
   public static extern void CNWMessage_ExtendWriteBuffer(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
@@ -4789,6 +4882,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoFile_SeekEnd___")]
   public static extern int CExoFile_SeekEnd(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoFile_ReadStringLineFromBuffer___")]
+  public static extern int CExoFile_ReadStringLineFromBuffer(global::System.IntPtr jarg1, uint* jarg2, byte* jarg3, uint jarg4);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoFile_IsMMapped___")]
   public static extern int CExoFile_IsMMapped(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -4797,6 +4893,12 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoFile_GetFileHandle___")]
   public static extern global::System.IntPtr CExoFile_GetFileHandle(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoFile_GetFileName___")]
+  public static extern global::System.IntPtr CExoFile_GetFileName(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoFile_GetAliasedFileName___")]
+  public static extern global::System.IntPtr CExoFile_GetAliasedFileName(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoFile__Destructor___")]
   public static extern void CExoFile__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -5239,8 +5341,23 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWArea_m_bTileBorderDisabled_get___")]
   public static extern int CNWArea_m_bTileBorderDisabled_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWArea___")]
-  public static extern global::System.IntPtr new_CNWArea();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWArea_MAX_INTER_TILE_SUCCESSORS_get___")]
+  public static extern int CNWArea_MAX_INTER_TILE_SUCCESSORS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWArea_TILE_SIZE_get___")]
+  public static extern float CNWArea_TILE_SIZE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWArea_MAX_TILE_EPSILON_get___")]
+  public static extern float CNWArea_MAX_TILE_EPSILON_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWArea_MIN_TILE_EPSILON_get___")]
+  public static extern float CNWArea_MIN_TILE_EPSILON_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWArea_EPSILON_get___")]
+  public static extern float CNWArea_EPSILON_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWArea_SPLINE_COSINE_LIMIT_get___")]
+  public static extern float CNWArea_SPLINE_COSINE_LIMIT_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWArea___")]
   public static extern void delete_CNWArea(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -5359,125 +5476,125 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWArea__Destructor___")]
   public static extern void CNWArea__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_HEADER_nFileType_set___")]
-  public static extern void BIFFFILE_HEADER_nFileType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileHeader_st_nFileType_set___")]
+  public static extern void BiffFileHeader_st_nFileType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_HEADER_nFileType_get___")]
-  public static extern uint BIFFFILE_HEADER_nFileType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileHeader_st_nFileType_get___")]
+  public static extern uint BiffFileHeader_st_nFileType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_HEADER_nFileVersion_set___")]
-  public static extern void BIFFFILE_HEADER_nFileVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileHeader_st_nFileVersion_set___")]
+  public static extern void BiffFileHeader_st_nFileVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_HEADER_nFileVersion_get___")]
-  public static extern uint BIFFFILE_HEADER_nFileVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileHeader_st_nFileVersion_get___")]
+  public static extern uint BiffFileHeader_st_nFileVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_HEADER_nNumVariableResources_set___")]
-  public static extern void BIFFFILE_HEADER_nNumVariableResources_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileHeader_st_nNumVariableResources_set___")]
+  public static extern void BiffFileHeader_st_nNumVariableResources_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_HEADER_nNumVariableResources_get___")]
-  public static extern uint BIFFFILE_HEADER_nNumVariableResources_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileHeader_st_nNumVariableResources_get___")]
+  public static extern uint BiffFileHeader_st_nNumVariableResources_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_HEADER_nNumFixedResources_set___")]
-  public static extern void BIFFFILE_HEADER_nNumFixedResources_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileHeader_st_nNumFixedResources_set___")]
+  public static extern void BiffFileHeader_st_nNumFixedResources_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_HEADER_nNumFixedResources_get___")]
-  public static extern uint BIFFFILE_HEADER_nNumFixedResources_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileHeader_st_nNumFixedResources_get___")]
+  public static extern uint BiffFileHeader_st_nNumFixedResources_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_HEADER_nTableOffset_set___")]
-  public static extern void BIFFFILE_HEADER_nTableOffset_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileHeader_st_nTableOffset_set___")]
+  public static extern void BiffFileHeader_st_nTableOffset_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_HEADER_nTableOffset_get___")]
-  public static extern uint BIFFFILE_HEADER_nTableOffset_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileHeader_st_nTableOffset_get___")]
+  public static extern uint BiffFileHeader_st_nTableOffset_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_HEADER_cOid_set___")]
-  public static extern void BIFFFILE_HEADER_cOid_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileHeader_st_cOid_set___")]
+  public static extern void BiffFileHeader_st_cOid_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_HEADER_cOid_get___")]
-  public static extern global::System.IntPtr BIFFFILE_HEADER_cOid_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileHeader_st_cOid_get___")]
+  public static extern global::System.IntPtr BiffFileHeader_st_cOid_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_HEADER_pReserved_set___")]
-  public static extern void BIFFFILE_HEADER_pReserved_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileHeader_st_pReserved_set___")]
+  public static extern void BiffFileHeader_st_pReserved_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_HEADER_pReserved_get___")]
-  public static extern global::System.IntPtr BIFFFILE_HEADER_pReserved_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileHeader_st_pReserved_get___")]
+  public static extern global::System.IntPtr BiffFileHeader_st_pReserved_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_BIFFFILE_HEADER___")]
-  public static extern global::System.IntPtr new_BIFFFILE_HEADER();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_BiffFileHeader_st___")]
+  public static extern global::System.IntPtr new_BiffFileHeader_st();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_BIFFFILE_HEADER___")]
-  public static extern void delete_BIFFFILE_HEADER(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_BiffFileHeader_st___")]
+  public static extern void delete_BiffFileHeader_st(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_E1_nID_set___")]
-  public static extern void BIFFFILE_VARRESENTRY_E1_nID_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryE1_st_nID_set___")]
+  public static extern void BiffFileVarResEntryE1_st_nID_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_E1_nID_get___")]
-  public static extern uint BIFFFILE_VARRESENTRY_E1_nID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryE1_st_nID_get___")]
+  public static extern uint BiffFileVarResEntryE1_st_nID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_E1_nOffset_set___")]
-  public static extern void BIFFFILE_VARRESENTRY_E1_nOffset_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryE1_st_nOffset_set___")]
+  public static extern void BiffFileVarResEntryE1_st_nOffset_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_E1_nOffset_get___")]
-  public static extern uint BIFFFILE_VARRESENTRY_E1_nOffset_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryE1_st_nOffset_get___")]
+  public static extern uint BiffFileVarResEntryE1_st_nOffset_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_E1_nSize_set___")]
-  public static extern void BIFFFILE_VARRESENTRY_E1_nSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryE1_st_nSize_set___")]
+  public static extern void BiffFileVarResEntryE1_st_nSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_E1_nSize_get___")]
-  public static extern uint BIFFFILE_VARRESENTRY_E1_nSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryE1_st_nSize_get___")]
+  public static extern uint BiffFileVarResEntryE1_st_nSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_E1_nType_set___")]
-  public static extern void BIFFFILE_VARRESENTRY_E1_nType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryE1_st_nType_set___")]
+  public static extern void BiffFileVarResEntryE1_st_nType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_E1_nType_get___")]
-  public static extern uint BIFFFILE_VARRESENTRY_E1_nType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryE1_st_nType_get___")]
+  public static extern uint BiffFileVarResEntryE1_st_nType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_E1_nCompressionType_set___")]
-  public static extern void BIFFFILE_VARRESENTRY_E1_nCompressionType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryE1_st_nCompressionType_set___")]
+  public static extern void BiffFileVarResEntryE1_st_nCompressionType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_E1_nCompressionType_get___")]
-  public static extern uint BIFFFILE_VARRESENTRY_E1_nCompressionType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryE1_st_nCompressionType_get___")]
+  public static extern uint BiffFileVarResEntryE1_st_nCompressionType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_E1_nUncompressedSize_set___")]
-  public static extern void BIFFFILE_VARRESENTRY_E1_nUncompressedSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryE1_st_nUncompressedSize_set___")]
+  public static extern void BiffFileVarResEntryE1_st_nUncompressedSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_E1_nUncompressedSize_get___")]
-  public static extern uint BIFFFILE_VARRESENTRY_E1_nUncompressedSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryE1_st_nUncompressedSize_get___")]
+  public static extern uint BiffFileVarResEntryE1_st_nUncompressedSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_BIFFFILE_VARRESENTRY_E1___")]
-  public static extern global::System.IntPtr new_BIFFFILE_VARRESENTRY_E1();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_BiffFileVarResEntryE1_st___")]
+  public static extern global::System.IntPtr new_BiffFileVarResEntryE1_st();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_BIFFFILE_VARRESENTRY_E1___")]
-  public static extern void delete_BIFFFILE_VARRESENTRY_E1(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_BiffFileVarResEntryE1_st___")]
+  public static extern void delete_BiffFileVarResEntryE1_st(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_V1_nID_set___")]
-  public static extern void BIFFFILE_VARRESENTRY_V1_nID_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryV1_st_nID_set___")]
+  public static extern void BiffFileVarResEntryV1_st_nID_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_V1_nID_get___")]
-  public static extern uint BIFFFILE_VARRESENTRY_V1_nID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryV1_st_nID_get___")]
+  public static extern uint BiffFileVarResEntryV1_st_nID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_V1_nOffset_set___")]
-  public static extern void BIFFFILE_VARRESENTRY_V1_nOffset_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryV1_st_nOffset_set___")]
+  public static extern void BiffFileVarResEntryV1_st_nOffset_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_V1_nOffset_get___")]
-  public static extern uint BIFFFILE_VARRESENTRY_V1_nOffset_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryV1_st_nOffset_get___")]
+  public static extern uint BiffFileVarResEntryV1_st_nOffset_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_V1_nSize_set___")]
-  public static extern void BIFFFILE_VARRESENTRY_V1_nSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryV1_st_nSize_set___")]
+  public static extern void BiffFileVarResEntryV1_st_nSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_V1_nSize_get___")]
-  public static extern uint BIFFFILE_VARRESENTRY_V1_nSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryV1_st_nSize_get___")]
+  public static extern uint BiffFileVarResEntryV1_st_nSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_V1_nType_set___")]
-  public static extern void BIFFFILE_VARRESENTRY_V1_nType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryV1_st_nType_set___")]
+  public static extern void BiffFileVarResEntryV1_st_nType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BIFFFILE_VARRESENTRY_V1_nType_get___")]
-  public static extern uint BIFFFILE_VARRESENTRY_V1_nType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BiffFileVarResEntryV1_st_nType_get___")]
+  public static extern uint BiffFileVarResEntryV1_st_nType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_BIFFFILE_VARRESENTRY_V1___")]
-  public static extern global::System.IntPtr new_BIFFFILE_VARRESENTRY_V1();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_BiffFileVarResEntryV1_st___")]
+  public static extern global::System.IntPtr new_BiffFileVarResEntryV1_st();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_BIFFFILE_VARRESENTRY_V1___")]
-  public static extern void delete_BIFFFILE_VARRESENTRY_V1(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_BiffFileVarResEntryV1_st___")]
+  public static extern void delete_BiffFileVarResEntryV1_st(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_C2DA_m_sDefaultValue_set___")]
   public static extern void C2DA_m_sDefaultValue_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -5641,90 +5758,6 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_C2DA__Destructor___")]
   public static extern void C2DA__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_bStallServer_set___")]
-  public static extern void CNWReentrantServerStats_m_bStallServer_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_bStallServer_get___")]
-  public static extern int CNWReentrantServerStats_m_bStallServer_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nStallEvent_set___")]
-  public static extern void CNWReentrantServerStats_m_nStallEvent_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nStallEvent_get___")]
-  public static extern uint CNWReentrantServerStats_m_nStallEvent_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nCompletedWork_set___")]
-  public static extern void CNWReentrantServerStats_m_nCompletedWork_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nCompletedWork_get___")]
-  public static extern uint CNWReentrantServerStats_m_nCompletedWork_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nTotalWork_set___")]
-  public static extern void CNWReentrantServerStats_m_nTotalWork_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nTotalWork_get___")]
-  public static extern uint CNWReentrantServerStats_m_nTotalWork_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_bFirstRenderOfStall_set___")]
-  public static extern void CNWReentrantServerStats_m_bFirstRenderOfStall_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_bFirstRenderOfStall_get___")]
-  public static extern int CNWReentrantServerStats_m_bFirstRenderOfStall_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_bLastRenderOfStall_set___")]
-  public static extern void CNWReentrantServerStats_m_bLastRenderOfStall_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_bLastRenderOfStall_get___")]
-  public static extern int CNWReentrantServerStats_m_bLastRenderOfStall_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_cUUID_set___")]
-  public static extern void CNWReentrantServerStats_m_cUUID_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_cUUID_get___")]
-  public static extern global::System.IntPtr CNWReentrantServerStats_m_cUUID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_sStallEvent_set___")]
-  public static extern void CNWReentrantServerStats_m_sStallEvent_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_sStallEvent_get___")]
-  public static extern global::System.IntPtr CNWReentrantServerStats_m_sStallEvent_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_sStallEvent2_set___")]
-  public static extern void CNWReentrantServerStats_m_sStallEvent2_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_sStallEvent2_get___")]
-  public static extern global::System.IntPtr CNWReentrantServerStats_m_sStallEvent2_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_sStallEvent3_set___")]
-  public static extern void CNWReentrantServerStats_m_sStallEvent3_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_sStallEvent3_get___")]
-  public static extern global::System.IntPtr CNWReentrantServerStats_m_sStallEvent3_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nStallEventDWORD_set___")]
-  public static extern void CNWReentrantServerStats_m_nStallEventDWORD_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nStallEventDWORD_get___")]
-  public static extern uint CNWReentrantServerStats_m_nStallEventDWORD_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nStallEventDWORD2_set___")]
-  public static extern void CNWReentrantServerStats_m_nStallEventDWORD2_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nStallEventDWORD2_get___")]
-  public static extern uint CNWReentrantServerStats_m_nStallEventDWORD2_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nStallEventError_set___")]
-  public static extern void CNWReentrantServerStats_m_nStallEventError_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nStallEventError_get___")]
-  public static extern uint CNWReentrantServerStats_m_nStallEventError_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWReentrantServerStats___")]
-  public static extern global::System.IntPtr new_CNWReentrantServerStats();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWReentrantServerStats___")]
-  public static extern void delete_CNWReentrantServerStats(global::System.Runtime.InteropServices.HandleRef jarg1);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CAppManager_m_pClientExoApp_set___")]
   public static extern void CAppManager_m_pClientExoApp_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
@@ -5779,12 +5812,6 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CAppManager_m_nPlayerTimeout_get___")]
   public static extern uint CAppManager_m_nPlayerTimeout_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CAppManager_m_bLogModelErrors_set___")]
-  public static extern void CAppManager_m_bLogModelErrors_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CAppManager_m_bLogModelErrors_get___")]
-  public static extern int CAppManager_m_bLogModelErrors_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CAppManager___")]
   public static extern global::System.IntPtr new_CAppManager();
 
@@ -5838,6 +5865,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CAppManager_GetAdvancedVersionString___")]
   public static extern global::System.IntPtr CAppManager_GetAdvancedVersionString(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CAppManager_GetCurrentServerAdvancedVersionString___")]
+  public static extern global::System.IntPtr CAppManager_GetCurrentServerAdvancedVersionString(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CAppManager__Destructor___")]
   public static extern void CAppManager__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -6094,6 +6124,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CCombatInformationNode___")]
   public static extern global::System.IntPtr new_CCombatInformationNode();
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CCombatInformationNode___")]
+  public static extern void delete_CCombatInformationNode(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CCombatInformationNode__OpEquals___")]
   public static extern int CCombatInformationNode__OpEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
@@ -6102,9 +6135,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CCombatInformationNode__OpAssign___")]
   public static extern global::System.IntPtr CCombatInformationNode__OpAssign(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CCombatInformationNode___")]
-  public static extern void delete_CCombatInformationNode(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CERFFile_m_stHeader_set___")]
   public static extern void CERFFile_m_stHeader_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -6225,6 +6255,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CERFFile_Finish___")]
   public static extern int CERFFile_Finish(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CERFFile_ReadModuleDescription___")]
+  public static extern int CERFFile_ReadModuleDescription(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2, uint* jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CERFFile__Destructor___")]
   public static extern void CERFFile__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -6904,6 +6937,12 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CExoEncrypt___")]
   public static extern void delete_CExoEncrypt(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExoIdentity___")]
+  public static extern global::System.IntPtr new_CExoIdentity();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CExoIdentity___")]
+  public static extern void delete_CExoIdentity(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoIni_m_pcExoIniInternal_set___")]
   public static extern void CExoIni_m_pcExoIniInternal_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
@@ -6954,126 +6993,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoIniInternal__Destructor___")]
   public static extern void CExoIniInternal__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputClass_m_Label_set___")]
-  public static extern void CExoInputClass_m_Label_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputClass_m_Label_get___")]
-  public static extern global::System.IntPtr CExoInputClass_m_Label_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputClass_m_pUnassignedInputEventDescList_set___")]
-  public static extern void CExoInputClass_m_pUnassignedInputEventDescList_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputClass_m_pUnassignedInputEventDescList_get___")]
-  public static extern global::System.IntPtr CExoInputClass_m_pUnassignedInputEventDescList_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputClass_m_pInputEventDescList_set___")]
-  public static extern void CExoInputClass_m_pInputEventDescList_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputClass_m_pInputEventDescList_get___")]
-  public static extern global::System.IntPtr CExoInputClass_m_pInputEventDescList_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExoInputClass___")]
-  public static extern global::System.IntPtr new_CExoInputClass();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CExoInputClass___")]
-  public static extern void delete_CExoInputClass(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEvent_m_nValue_set___")]
-  public static extern void CExoInputEvent_m_nValue_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEvent_m_nValue_get___")]
-  public static extern uint CExoInputEvent_m_nValue_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEvent_m_nTimeStamp_set___")]
-  public static extern void CExoInputEvent_m_nTimeStamp_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEvent_m_nTimeStamp_get___")]
-  public static extern uint CExoInputEvent_m_nTimeStamp_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEvent_m_nSequenceNumber_set___")]
-  public static extern void CExoInputEvent_m_nSequenceNumber_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEvent_m_nSequenceNumber_get___")]
-  public static extern uint CExoInputEvent_m_nSequenceNumber_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEvent_m_nMouseX_set___")]
-  public static extern void CExoInputEvent_m_nMouseX_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEvent_m_nMouseX_get___")]
-  public static extern uint CExoInputEvent_m_nMouseX_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEvent_m_nMouseY_set___")]
-  public static extern void CExoInputEvent_m_nMouseY_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEvent_m_nMouseY_get___")]
-  public static extern uint CExoInputEvent_m_nMouseY_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEvent_m_pInputEventDesc_set___")]
-  public static extern void CExoInputEvent_m_pInputEventDesc_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEvent_m_pInputEventDesc_get___")]
-  public static extern global::System.IntPtr CExoInputEvent_m_pInputEventDesc_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEvent_m_nInputDevice_set___")]
-  public static extern void CExoInputEvent_m_nInputDevice_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEvent_m_nInputDevice_get___")]
-  public static extern int CExoInputEvent_m_nInputDevice_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEvent_m_nInputDeviceElement_set___")]
-  public static extern void CExoInputEvent_m_nInputDeviceElement_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEvent_m_nInputDeviceElement_get___")]
-  public static extern uint CExoInputEvent_m_nInputDeviceElement_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExoInputEvent___")]
-  public static extern global::System.IntPtr new_CExoInputEvent();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CExoInputEvent___")]
-  public static extern void delete_CExoInputEvent(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEventDesc_m_Label_set___")]
-  public static extern void CExoInputEventDesc_m_Label_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEventDesc_m_Label_get___")]
-  public static extern global::System.IntPtr CExoInputEventDesc_m_Label_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEventDesc_m_nID_set___")]
-  public static extern void CExoInputEventDesc_m_nID_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEventDesc_m_nID_get___")]
-  public static extern uint CExoInputEventDesc_m_nID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEventDesc_m_nInputDeviceType_set___")]
-  public static extern void CExoInputEventDesc_m_nInputDeviceType_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEventDesc_m_nInputDeviceType_get___")]
-  public static extern int CExoInputEventDesc_m_nInputDeviceType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEventDesc_m_nInputDevice_set___")]
-  public static extern void CExoInputEventDesc_m_nInputDevice_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEventDesc_m_nInputDevice_get___")]
-  public static extern int CExoInputEventDesc_m_nInputDevice_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEventDesc_m_nInputDeviceElement_set___")]
-  public static extern void CExoInputEventDesc_m_nInputDeviceElement_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEventDesc_m_nInputDeviceElement_get___")]
-  public static extern uint CExoInputEventDesc_m_nInputDeviceElement_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEventDesc_m_nInputMode_set___")]
-  public static extern void CExoInputEventDesc_m_nInputMode_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoInputEventDesc_m_nInputMode_get___")]
-  public static extern uint CExoInputEventDesc_m_nInputMode_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExoInputEventDesc___")]
-  public static extern global::System.IntPtr new_CExoInputEventDesc();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CExoInputEventDesc___")]
-  public static extern void delete_CExoInputEventDesc(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoKeyTable_m_bLoaded_set___")]
   public static extern void CExoKeyTable_m_bLoaded_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
@@ -7176,6 +7095,12 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoKeyTable_m_nLastModified_get___")]
   public static extern long CExoKeyTable_m_nLastModified_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoKeyTable_m_nCRC32_set___")]
+  public static extern void CExoKeyTable_m_nCRC32_set(global::System.IntPtr jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoKeyTable_m_nCRC32_get___")]
+  public static extern global::System.IntPtr CExoKeyTable_m_nCRC32_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExoKeyTable___")]
   public static extern global::System.IntPtr new_CExoKeyTable();
@@ -7294,6 +7219,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListInternal_m_nCount_get___")]
   public static extern uint CExoLinkedListInternal_m_nCount_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExoLinkedListInternal___")]
+  public static extern global::System.IntPtr new_CExoLinkedListInternal();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CExoLinkedListInternal___")]
   public static extern void delete_CExoLinkedListInternal(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -7309,14 +7237,32 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListInternal_AddBefore___")]
   public static extern global::System.IntPtr CExoLinkedListInternal_AddBefore(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListInternal_Count___")]
+  public static extern uint CExoLinkedListInternal_Count(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListInternal_GetAtPos___")]
   public static extern global::System.IntPtr CExoLinkedListInternal_GetAtPos(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListInternal_GetHead___")]
+  public static extern global::System.IntPtr CExoLinkedListInternal_GetHead(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListInternal_GetHeadPos___")]
+  public static extern global::System.IntPtr CExoLinkedListInternal_GetHeadPos(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListInternal_GetNext___")]
   public static extern global::System.IntPtr CExoLinkedListInternal_GetNext(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListInternal_GetPrev___")]
   public static extern global::System.IntPtr CExoLinkedListInternal_GetPrev(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListInternal_GetTail___")]
+  public static extern global::System.IntPtr CExoLinkedListInternal_GetTail(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListInternal_GetTailPos___")]
+  public static extern global::System.IntPtr CExoLinkedListInternal_GetTailPos(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListInternal_IsEmpty___")]
+  public static extern int CExoLinkedListInternal_IsEmpty(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListInternal_RemoveHead___")]
   public static extern global::System.IntPtr CExoLinkedListInternal_RemoveHead(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -7329,9 +7275,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListInternal__Destructor___")]
   public static extern void CExoLinkedListInternal__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExoLinkedListInternal___")]
-  public static extern global::System.IntPtr new_CExoLinkedListInternal();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLinkedListNode_pPrev_set___")]
   public static extern void CExoLinkedListNode_pPrev_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -7386,6 +7329,12 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExoLocString__SWIG_4___")]
   public static extern global::System.IntPtr new_CExoLocString__SWIG_4(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExoLocString__SWIG_5___")]
+  public static extern global::System.IntPtr new_CExoLocString__SWIG_5([global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExoLocString__SWIG_6___")]
+  public static extern global::System.IntPtr new_CExoLocString__SWIG_6([global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLocString__OpEquals___")]
   public static extern int CExoLocString__OpEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -7491,6 +7440,243 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoLocStringInternal__Destructor___")]
   public static extern void CExoLocStringInternal__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_m_nInstance_get___")]
+  public static extern int CExoNet_m_nInstance_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_m_pcExoNetInternal_set___")]
+  public static extern void CExoNet_m_pcExoNetInternal_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_m_pcExoNetInternal_get___")]
+  public static extern global::System.IntPtr CExoNet_m_pcExoNetInternal_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_CONNECTIONS_MAXIMUM_get___")]
+  public static extern uint CExoNet_CONNECTIONS_MAXIMUM_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_MAX_MESSAGE_LENGTH_get___")]
+  public static extern uint CExoNet_MAX_MESSAGE_LENGTH_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_MIN_DESIRED_MESSAGE_LENGTH_get___")]
+  public static extern uint CExoNet_MIN_DESIRED_MESSAGE_LENGTH_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_FRAME_HEADER_LENGTH_get___")]
+  public static extern uint CExoNet_FRAME_HEADER_LENGTH_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_FRAME_CRC_INCREMENT_get___")]
+  public static extern uint CExoNet_FRAME_CRC_INCREMENT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_MESSAGETYPE_DATA_get___")]
+  public static extern uint CExoNet_MESSAGETYPE_DATA_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_MESSAGETYPE_ACK_get___")]
+  public static extern uint CExoNet_MESSAGETYPE_ACK_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_MESSAGETYPE_NAK_get___")]
+  public static extern uint CExoNet_MESSAGETYPE_NAK_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_MAX_NETADDRESS_CLEARTIME_get___")]
+  public static extern uint CExoNet_MAX_NETADDRESS_CLEARTIME_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_PORT_INVALIDPORT_get___")]
+  public static extern uint CExoNet_PORT_INVALIDPORT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_ADDRESS_TRANSLATION_PENDING_get___")]
+  public static extern uint CExoNet_ADDRESS_TRANSLATION_PENDING_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExoNet___")]
+  public static extern global::System.IntPtr new_CExoNet(int jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CExoNet___")]
+  public static extern void delete_CExoNet(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_InitializeUDP___")]
+  public static extern int CExoNet_InitializeUDP(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_GetUDPInitialized___")]
+  public static extern int CExoNet_GetUDPInitialized(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_GetUDPPort___")]
+  public static extern uint CExoNet_GetUDPPort(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_ShutDownUDP___")]
+  public static extern int CExoNet_ShutDownUDP(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_SendDirectMessage___")]
+  public static extern int CExoNet_SendDirectMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte* jarg3, uint jarg4, uint jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_StoreMessage___")]
+  public static extern void CExoNet_StoreMessage(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2, uint jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_StartIncomingMessageProcessing___")]
+  public static extern int CExoNet_StartIncomingMessageProcessing(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_EndIncomingMessageProcessing___")]
+  public static extern int CExoNet_EndIncomingMessageProcessing(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_FetchIncomingMessage___")]
+  public static extern int CExoNet_FetchIncomingMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.IntPtr jarg3, uint* jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_RemoveIncomingMessage___")]
+  public static extern int CExoNet_RemoveIncomingMessage(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_GetNetworkAddressData___")]
+  public static extern global::System.IntPtr CExoNet_GetNetworkAddressData(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_GetNetworkAddressString__SWIG_0___")]
+  public static extern global::System.IntPtr CExoNet_GetNetworkAddressString__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_GetNetworkAddressString__SWIG_1___")]
+  public static extern global::System.IntPtr CExoNet_GetNetworkAddressString__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_GetNetworkAddressRelayed___")]
+  public static extern int CExoNet_GetNetworkAddressRelayed(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_SetNetworkAddressData___")]
+  public static extern global::System.IntPtr CExoNet_SetNetworkAddressData(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3, byte* jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_CompareToLocalAddress___")]
+  public static extern int CExoNet_CompareToLocalAddress(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_ClearNetworkAddressProtect___")]
+  public static extern void CExoNet_ClearNetworkAddressProtect(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_SetNetworkAddressProtect___")]
+  public static extern int CExoNet_SetNetworkAddressProtect(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_ClearUnusedNetworkAddresses___")]
+  public static extern int CExoNet_ClearUnusedNetworkAddresses(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_StartAddressTranslation___")]
+  public static extern void CExoNet_StartAddressTranslation(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_GetAddressTranslationResult___")]
+  public static extern int CExoNet_GetAddressTranslationResult(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_EndAddressTranslation___")]
+  public static extern void CExoNet_EndAddressTranslation(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_SetCurrentMasterServerInternetAddress___")]
+  public static extern void CExoNet_SetCurrentMasterServerInternetAddress(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_OpenTCPConnection___")]
+  public static extern int CExoNet_OpenTCPConnection(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_GetTCPMessage___")]
+  public static extern int CExoNet_GetTCPMessage(global::System.Runtime.InteropServices.HandleRef jarg1, int* jarg2, global::System.IntPtr jarg3, int* jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_SendTCPMessage___")]
+  public static extern int CExoNet_SendTCPMessage(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, byte* jarg3, int jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_CloseTCPConnection___")]
+  public static extern int CExoNet_CloseTCPConnection(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_SendMessageToPeer___")]
+  public static extern int CExoNet_SendMessageToPeer(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2, uint jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_SetRelayToUse___")]
+  public static extern void CExoNet_SetRelayToUse(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_GetRelayToUse___")]
+  public static extern global::System.IntPtr CExoNet_GetRelayToUse(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_SetRelaysEnabled___")]
+  public static extern void CExoNet_SetRelaysEnabled(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_GetRouterPortMapDescription___")]
+  public static extern global::System.IntPtr CExoNet_GetRouterPortMapDescription(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_RegenerateCryptoKeys__SWIG_0___")]
+  public static extern void CExoNet_RegenerateCryptoKeys__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_RegenerateCryptoKeys__SWIG_1___")]
+  public static extern void CExoNet_RegenerateCryptoKeys__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNet_GetCryptoKxPublicKeyBase64___")]
+  public static extern global::System.IntPtr CExoNet_GetCryptoKxPublicKeyBase64(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_m_nFirstFrame_set___")]
+  public static extern void CExoNetExtendableBuffer_m_nFirstFrame_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_m_nFirstFrame_get___")]
+  public static extern ushort CExoNetExtendableBuffer_m_nFirstFrame_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_m_nFrameBufferWithFreeSpace_set___")]
+  public static extern void CExoNetExtendableBuffer_m_nFrameBufferWithFreeSpace_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_m_nFrameBufferWithFreeSpace_get___")]
+  public static extern uint CExoNetExtendableBuffer_m_nFrameBufferWithFreeSpace_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_m_nMsgs_set___")]
+  public static extern void CExoNetExtendableBuffer_m_nMsgs_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_m_nMsgs_get___")]
+  public static extern uint CExoNetExtendableBuffer_m_nMsgs_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_m_nMaxMsgs_set___")]
+  public static extern void CExoNetExtendableBuffer_m_nMaxMsgs_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_m_nMaxMsgs_get___")]
+  public static extern uint CExoNetExtendableBuffer_m_nMaxMsgs_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_m_nBuffers_set___")]
+  public static extern void CExoNetExtendableBuffer_m_nBuffers_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_m_nBuffers_get___")]
+  public static extern uint CExoNetExtendableBuffer_m_nBuffers_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_m_nMaxBuffers_set___")]
+  public static extern void CExoNetExtendableBuffer_m_nMaxBuffers_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_m_nMaxBuffers_get___")]
+  public static extern uint CExoNetExtendableBuffer_m_nMaxBuffers_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_m_aFrameBuffers_set___")]
+  public static extern void CExoNetExtendableBuffer_m_aFrameBuffers_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_m_aFrameBuffers_get___")]
+  public static extern global::System.IntPtr CExoNetExtendableBuffer_m_aFrameBuffers_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_FRAME_BUFFERS_get___")]
+  public static extern uint CExoNetExtendableBuffer_FRAME_BUFFERS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_INVALID_FRAME_get___")]
+  public static extern ushort CExoNetExtendableBuffer_INVALID_FRAME_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExoNetExtendableBuffer___")]
+  public static extern global::System.IntPtr new_CExoNetExtendableBuffer();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CExoNetExtendableBuffer___")]
+  public static extern void delete_CExoNetExtendableBuffer(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_GetUnusedFrame___")]
+  public static extern ushort CExoNetExtendableBuffer_GetUnusedFrame(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_SetFrameData___")]
+  public static extern int CExoNetExtendableBuffer_SetFrameData(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2, byte* jarg3, uint jarg4, global::System.Runtime.InteropServices.HandleRef jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_GetFirstUsedFrame___")]
+  public static extern ushort CExoNetExtendableBuffer_GetFirstUsedFrame(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_GetFrameData___")]
+  public static extern int CExoNetExtendableBuffer_GetFrameData(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2, global::System.IntPtr jarg3, uint* jarg4, global::System.Runtime.InteropServices.HandleRef jarg5, global::System.IntPtr jarg6);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_GetFramePointer___")]
+  public static extern byte* CExoNetExtendableBuffer_GetFramePointer(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_GetFrameSize___")]
+  public static extern uint CExoNetExtendableBuffer_GetFrameSize(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_GetFrameConnectionId___")]
+  public static extern global::System.IntPtr CExoNetExtendableBuffer_GetFrameConnectionId(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_ChangeFrameReference___")]
+  public static extern uint CExoNetExtendableBuffer_ChangeFrameReference(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_GetCurrentUsage___")]
+  public static extern void CExoNetExtendableBuffer_GetCurrentUsage(global::System.Runtime.InteropServices.HandleRef jarg1, uint* jarg2, uint* jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoNetExtendableBuffer_GetMaximumUsage___")]
+  public static extern void CExoNetExtendableBuffer_GetMaximumUsage(global::System.Runtime.InteropServices.HandleRef jarg1, uint* jarg2, uint* jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoResFile_m_nVersion_set___")]
   public static extern void CExoResFile_m_nVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
@@ -7641,6 +7827,12 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoResMan_m_pResourceOverrideMap_get___")]
   public static extern global::System.IntPtr CExoResMan_m_pResourceOverrideMap_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoResMan_g_fMaxMemoryFraction_set___")]
+  public static extern void CExoResMan_g_fMaxMemoryFraction_set(double jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoResMan_g_fMaxMemoryFraction_get___")]
+  public static extern double CExoResMan_g_fMaxMemoryFraction_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExoResMan___")]
   public static extern global::System.IntPtr new_CExoResMan();
@@ -7918,6 +8110,30 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_m_nBufferLength_get___")]
   public static extern uint CExoString_m_nBufferLength_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_Whitespace_set___")]
+  public static extern void CExoString_Whitespace_set(byte* jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_Whitespace_get___")]
+  public static extern byte* CExoString_Whitespace_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_Letters_set___")]
+  public static extern void CExoString_Letters_set(byte* jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_Letters_get___")]
+  public static extern byte* CExoString_Letters_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_Numbers_set___")]
+  public static extern void CExoString_Numbers_set(byte* jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_Numbers_get___")]
+  public static extern byte* CExoString_Numbers_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_Alphanumeric_set___")]
+  public static extern void CExoString_Alphanumeric_set(byte* jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_Alphanumeric_get___")]
+  public static extern byte* CExoString_Alphanumeric_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExoString__SWIG_0___")]
   public static extern global::System.IntPtr new_CExoString__SWIG_0();
 
@@ -8026,6 +8242,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_Format___")]
   public static extern void CExoString_Format(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_DummyFormat___")]
+  public static extern void CExoString_DummyFormat(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_GetLength___")]
   public static extern uint CExoString_GetLength(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -8089,9 +8308,6 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_GetHash___")]
   public static extern int CExoString_GetHash(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_Split___")]
-  public static extern global::System.IntPtr CExoString_Split(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_FormatBytes___")]
   public static extern global::System.IntPtr CExoString_FormatBytes(ulong jarg1);
 
@@ -8109,6 +8325,18 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_FormatDuration__SWIG_4___")]
   public static extern global::System.IntPtr CExoString_FormatDuration__SWIG_4(ulong jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_FormatUnixTimestamp__SWIG_0___")]
+  public static extern global::System.IntPtr CExoString_FormatUnixTimestamp__SWIG_0(ulong jarg1, byte* jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_FormatUnixTimestamp__SWIG_1___")]
+  public static extern global::System.IntPtr CExoString_FormatUnixTimestamp__SWIG_1(ulong jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_Split__SWIG_0___")]
+  public static extern global::System.IntPtr CExoString_Split__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_Join___")]
+  public static extern global::System.IntPtr CExoString_Join(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoString_Clear__SWIG_0___")]
   public static extern void CExoString_Clear__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
@@ -8167,6 +8395,12 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoStringList_m_nSize_get___")]
   public static extern int CExoStringList_m_nSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoStringList_AddSorted___")]
+  public static extern void CExoStringList_AddSorted(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoStringList_Introduce___")]
+  public static extern void CExoStringList_Introduce(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExoStringList__SWIG_0___")]
   public static extern global::System.IntPtr new_CExoStringList__SWIG_0();
 
@@ -8217,12 +8451,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoStringList__OpAssign___")]
   public static extern global::System.IntPtr CExoStringList__OpAssign(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoStringList_AddSorted___")]
-  public static extern void CExoStringList_AddSorted(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoStringList_Introduce___")]
-  public static extern void CExoStringList_Introduce(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoStringList__Destructor___")]
   public static extern void CExoStringList__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -8452,11 +8680,17 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExtendedServerInfo_m_bItemRestrict_get___")]
   public static extern int CExtendedServerInfo_m_bItemRestrict_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExtendedServerInfo__OpAssign___")]
-  public static extern global::System.IntPtr CExtendedServerInfo__OpAssign(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExtendedServerInfo_m_sAdvancedVersionString_set___")]
+  public static extern void CExtendedServerInfo_m_sAdvancedVersionString_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExtendedServerInfo_m_sAdvancedVersionString_get___")]
+  public static extern global::System.IntPtr CExtendedServerInfo_m_sAdvancedVersionString_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CExtendedServerInfo___")]
   public static extern global::System.IntPtr new_CExtendedServerInfo();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExtendedServerInfo__OpAssign___")]
+  public static extern global::System.IntPtr CExtendedServerInfo__OpAssign(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CExtendedServerInfo___")]
   public static extern void delete_CExtendedServerInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -8620,6 +8854,69 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CFileInfo___")]
   public static extern void delete_CFileInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendInfo_name_set___")]
+  public static extern void CFriendInfo_name_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendInfo_name_get___")]
+  public static extern global::System.IntPtr CFriendInfo_name_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendInfo_address_set___")]
+  public static extern void CFriendInfo_address_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendInfo_address_get___")]
+  public static extern uint CFriendInfo_address_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendInfo_port_set___")]
+  public static extern void CFriendInfo_port_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendInfo_port_get___")]
+  public static extern ushort CFriendInfo_port_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendInfo_lobby_set___")]
+  public static extern void CFriendInfo_lobby_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendInfo_lobby_get___")]
+  public static extern ulong CFriendInfo_lobby_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendInfo_Sanitize___")]
+  public static extern void CFriendInfo_Sanitize(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CFriendInfo___")]
+  public static extern global::System.IntPtr new_CFriendInfo();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CFriendInfo___")]
+  public static extern void delete_CFriendInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendPresenceInfo_m_sFriendName_set___")]
+  public static extern void CFriendPresenceInfo_m_sFriendName_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendPresenceInfo_m_sFriendName_get___")]
+  public static extern global::System.IntPtr CFriendPresenceInfo_m_sFriendName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendPresenceInfo_m_sServerName_set___")]
+  public static extern void CFriendPresenceInfo_m_sServerName_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendPresenceInfo_m_sServerName_get___")]
+  public static extern global::System.IntPtr CFriendPresenceInfo_m_sServerName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendPresenceInfo_m_sServerAddress_set___")]
+  public static extern void CFriendPresenceInfo_m_sServerAddress_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendPresenceInfo_m_sServerAddress_get___")]
+  public static extern global::System.IntPtr CFriendPresenceInfo_m_sServerAddress_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CFriendPresenceInfo___")]
+  public static extern global::System.IntPtr new_CFriendPresenceInfo();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendPresenceInfo_Encode___")]
+  public static extern global::System.IntPtr CFriendPresenceInfo_Encode(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendPresenceInfo_Decode___")]
+  public static extern void CFriendPresenceInfo_Decode(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CFriendPresenceInfo___")]
+  public static extern void delete_CFriendPresenceInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_m_nID_set___")]
   public static extern void CGameEffect_m_nID_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
 
@@ -8758,6 +9055,39 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_m_bIgnoreImmunity_get___")]
   public static extern int CGameEffect_m_bIgnoreImmunity_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_DURATION_TYPE_INSTANTANEOUS_get___")]
+  public static extern ushort CGameEffect_DURATION_TYPE_INSTANTANEOUS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_DURATION_TYPE_EQUIPPED_get___")]
+  public static extern ushort CGameEffect_DURATION_TYPE_EQUIPPED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_DURATION_TYPE_TEMPORARY_get___")]
+  public static extern ushort CGameEffect_DURATION_TYPE_TEMPORARY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_DURATION_TYPE_PERMANENT_get___")]
+  public static extern ushort CGameEffect_DURATION_TYPE_PERMANENT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_DURATION_TYPE_INNATE_get___")]
+  public static extern ushort CGameEffect_DURATION_TYPE_INNATE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_SUBTYPE_MAGICAL_get___")]
+  public static extern ushort CGameEffect_SUBTYPE_MAGICAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_SUBTYPE_SUPERNATURAL_get___")]
+  public static extern ushort CGameEffect_SUBTYPE_SUPERNATURAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_SUBTYPE_EXTRAORDINARY_get___")]
+  public static extern ushort CGameEffect_SUBTYPE_EXTRAORDINARY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_SUBTYPE_UNYIELDING_get___")]
+  public static extern ushort CGameEffect_SUBTYPE_UNYIELDING_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_m_nNextID_set___")]
+  public static extern void CGameEffect_m_nNextID_set(ulong jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_m_nNextID_get___")]
+  public static extern ulong CGameEffect_m_nNextID_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CGameEffect__SWIG_0___")]
   public static extern global::System.IntPtr new_CGameEffect__SWIG_0(int jarg1);
 
@@ -8775,6 +9105,18 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect__OpAssign___")]
   public static extern global::System.IntPtr CGameEffect__OpAssign(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_GetDurationType___")]
+  public static extern ushort CGameEffect_GetDurationType(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_SetDurationType___")]
+  public static extern void CGameEffect_SetDurationType(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_GetSubType___")]
+  public static extern ushort CGameEffect_GetSubType(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_SetSubType_Magical___")]
+  public static extern void CGameEffect_SetSubType_Magical(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_GetScriptEffectType___")]
   public static extern int CGameEffect_GetScriptEffectType(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
@@ -8857,42 +9199,6 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_LoadGameEffect___")]
   public static extern void CGameEffect_LoadGameEffect(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_GetDurationType___")]
-  public static extern ushort CGameEffect_GetDurationType(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_SetDurationType___")]
-  public static extern void CGameEffect_SetDurationType(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_GetSubType___")]
-  public static extern ushort CGameEffect_GetSubType(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_SetSubType___")]
-  public static extern void CGameEffect_SetSubType(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_GetSubType_Magical___")]
-  public static extern int CGameEffect_GetSubType_Magical(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_SetSubType_Magical___")]
-  public static extern void CGameEffect_SetSubType_Magical(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_GetSubType_Supernatural___")]
-  public static extern int CGameEffect_GetSubType_Supernatural(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_SetSubType_Supernatural___")]
-  public static extern void CGameEffect_SetSubType_Supernatural(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_GetSubType_Extraordinary___")]
-  public static extern int CGameEffect_GetSubType_Extraordinary(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_SetSubType_Extraordinary___")]
-  public static extern void CGameEffect_SetSubType_Extraordinary(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_GetSubType_Unyielding___")]
-  public static extern int CGameEffect_GetSubType_Unyielding(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect_SetSubType_Unyielding___")]
-  public static extern void CGameEffect_SetSubType_Unyielding(global::System.Runtime.InteropServices.HandleRef jarg1);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameEffect__Destructor___")]
   public static extern void CGameEffect__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -8937,6 +9243,57 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_m_nArraySize_get___")]
   public static extern uint CGameObjectArray_m_nArraySize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_INVALIDOBJID_get___")]
+  public static extern uint CGameObjectArray_INVALIDOBJID_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_MINCHAROBJID_get___")]
+  public static extern uint CGameObjectArray_MINCHAROBJID_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_MAXCHAROBJID_get___")]
+  public static extern uint CGameObjectArray_MAXCHAROBJID_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_MINOBJECTID_get___")]
+  public static extern uint CGameObjectArray_MINOBJECTID_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_MAXOBJECTID_get___")]
+  public static extern uint CGameObjectArray_MAXOBJECTID_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_CHAROBJECT_MASK_get___")]
+  public static extern uint CGameObjectArray_CHAROBJECT_MASK_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_LISTTYPE_MASK_get___")]
+  public static extern uint CGameObjectArray_LISTTYPE_MASK_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_MIN_LOG_GAME_OBJECT_CACHE_get___")]
+  public static extern uint CGameObjectArray_MIN_LOG_GAME_OBJECT_CACHE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_DEFAULT_LOG_GAME_OBJECT_CACHE_get___")]
+  public static extern uint CGameObjectArray_DEFAULT_LOG_GAME_OBJECT_CACHE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_MAX_LOG_GAME_OBJECT_CACHE_get___")]
+  public static extern uint CGameObjectArray_MAX_LOG_GAME_OBJECT_CACHE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_SUCCESS_get___")]
+  public static extern byte CGameObjectArray_SUCCESS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_BAD_ID_get___")]
+  public static extern byte CGameObjectArray_BAD_ID_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_OUT_OF_MEMORY_get___")]
+  public static extern byte CGameObjectArray_OUT_OF_MEMORY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_INVALIDLIST_get___")]
+  public static extern byte CGameObjectArray_INVALIDLIST_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_NULL_GAMEOBJECT_get___")]
+  public static extern byte CGameObjectArray_NULL_GAMEOBJECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_INTERNALOBJECT_get___")]
+  public static extern byte CGameObjectArray_INTERNALOBJECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CGameObjectArray_EXTERNALOBJECT_get___")]
+  public static extern byte CGameObjectArray_EXTERNALOBJECT_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CGameObjectArray__SWIG_0___")]
   public static extern global::System.IntPtr new_CGameObjectArray__SWIG_0(int jarg1);
@@ -10168,11 +10525,11 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CLoopingVisualEffect_m_ovtd_get___")]
   public static extern global::System.IntPtr CLoopingVisualEffect_m_ovtd_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CLoopingVisualEffect___")]
-  public static extern global::System.IntPtr new_CLoopingVisualEffect();
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CLoopingVisualEffect_GetIsBeam___")]
   public static extern int CLoopingVisualEffect_GetIsBeam(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CLoopingVisualEffect___")]
+  public static extern global::System.IntPtr new_CLoopingVisualEffect();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CLoopingVisualEffect___")]
   public static extern void delete_CLoopingVisualEffect(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -10285,6 +10642,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWAmbientSound_m_nNightVolume_get___")]
   public static extern byte CNWAmbientSound_m_nNightVolume_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWAmbientSound___")]
+  public static extern void delete_CNWAmbientSound(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWAmbientSound_PlayMusic___")]
   public static extern void CNWAmbientSound_PlayMusic(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
@@ -10311,9 +10671,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWAmbientSound_SetAmbientNightTrack___")]
   public static extern void CNWAmbientSound_SetAmbientNightTrack(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWAmbientSound___")]
-  public static extern void delete_CNWAmbientSound(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWBaseItem_m_nName_set___")]
   public static extern void CNWBaseItem_m_nName_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
@@ -10681,6 +11038,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWBaseItem_m_nWeaponFinesseMinimumCreatureSize_get___")]
   public static extern byte CNWBaseItem_m_nWeaponFinesseMinimumCreatureSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWBaseItem_m_PartResRefChunk_get___")]
+  public static extern global::System.IntPtr CNWBaseItem_m_PartResRefChunk_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWBaseItem___")]
   public static extern global::System.IntPtr new_CNWBaseItem();
 
@@ -10846,137 +11206,23 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCCMessageData__Destructor___")]
   public static extern void CNWCCMessageData__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentState_set___")]
-  public static extern void CNWCSync_Progress_m_currentState_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CNWClass_Skill_nSkill_set___")]
+  public static extern void CNWClass_CNWClass_Skill_nSkill_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentState_get___")]
-  public static extern int CNWCSync_Progress_m_currentState_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CNWClass_Skill_nSkill_get___")]
+  public static extern ushort CNWClass_CNWClass_Skill_nSkill_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentStateMessage_set___")]
-  public static extern void CNWCSync_Progress_m_currentStateMessage_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CNWClass_Skill_bClassSkill_set___")]
+  public static extern void CNWClass_CNWClass_Skill_bClassSkill_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentStateMessage_get___")]
-  public static extern global::System.IntPtr CNWCSync_Progress_m_currentStateMessage_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CNWClass_Skill_bClassSkill_get___")]
+  public static extern int CNWClass_CNWClass_Skill_bClassSkill_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentStatePercentage_set___")]
-  public static extern void CNWCSync_Progress_m_currentStatePercentage_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWClass_CNWClass_Skill___")]
+  public static extern global::System.IntPtr new_CNWClass_CNWClass_Skill();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentStatePercentage_get___")]
-  public static extern int CNWCSync_Progress_m_currentStatePercentage_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentFile_set___")]
-  public static extern void CNWCSync_Progress_m_currentFile_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentFile_get___")]
-  public static extern uint CNWCSync_Progress_m_currentFile_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_totalFiles_set___")]
-  public static extern void CNWCSync_Progress_m_totalFiles_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_totalFiles_get___")]
-  public static extern uint CNWCSync_Progress_m_totalFiles_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentTransferMessage_set___")]
-  public static extern void CNWCSync_Progress_m_currentTransferMessage_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentTransferMessage_get___")]
-  public static extern global::System.IntPtr CNWCSync_Progress_m_currentTransferMessage_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_averageNetworkBps_set___")]
-  public static extern void CNWCSync_Progress_m_averageNetworkBps_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_averageNetworkBps_get___")]
-  public static extern uint CNWCSync_Progress_m_averageNetworkBps_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_averageDiskBps_set___")]
-  public static extern void CNWCSync_Progress_m_averageDiskBps_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_averageDiskBps_get___")]
-  public static extern uint CNWCSync_Progress_m_averageDiskBps_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_allFilesBytesTransferred_set___")]
-  public static extern void CNWCSync_Progress_m_allFilesBytesTransferred_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_allFilesBytesTransferred_get___")]
-  public static extern ulong CNWCSync_Progress_m_allFilesBytesTransferred_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_allFilesBytesTotal_set___")]
-  public static extern void CNWCSync_Progress_m_allFilesBytesTotal_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_allFilesBytesTotal_get___")]
-  public static extern ulong CNWCSync_Progress_m_allFilesBytesTotal_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestFilesBytesTotal_set___")]
-  public static extern void CNWCSync_Progress_m_manifestFilesBytesTotal_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestFilesBytesTotal_get___")]
-  public static extern ulong CNWCSync_Progress_m_manifestFilesBytesTotal_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestFiles_set___")]
-  public static extern void CNWCSync_Progress_m_manifestFiles_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestFiles_get___")]
-  public static extern uint CNWCSync_Progress_m_manifestFiles_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestFilesBytesSkip_set___")]
-  public static extern void CNWCSync_Progress_m_manifestFilesBytesSkip_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestFilesBytesSkip_get___")]
-  public static extern ulong CNWCSync_Progress_m_manifestFilesBytesSkip_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestFilesSkip_set___")]
-  public static extern void CNWCSync_Progress_m_manifestFilesSkip_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestFilesSkip_get___")]
-  public static extern uint CNWCSync_Progress_m_manifestFilesSkip_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestParseProgress_set___")]
-  public static extern void CNWCSync_Progress_m_manifestParseProgress_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestParseProgress_get___")]
-  public static extern uint CNWCSync_Progress_m_manifestParseProgress_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestMetadataReceived_set___")]
-  public static extern void CNWCSync_Progress_m_manifestMetadataReceived_set(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestMetadataReceived_get___")]
-  public static extern bool CNWCSync_Progress_m_manifestMetadataReceived_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestMetaData_set___")]
-  public static extern void CNWCSync_Progress_m_manifestMetaData_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestMetaData_get___")]
-  public static extern global::System.IntPtr CNWCSync_Progress_m_manifestMetaData_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWCSync_Progress___")]
-  public static extern global::System.IntPtr new_CNWCSync_Progress();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWCSync_Progress___")]
-  public static extern void delete_CNWCSync_Progress(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_m_internal_set___")]
-  public static extern void CNWCSync_m_internal_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_m_internal_get___")]
-  public static extern global::System.IntPtr CNWCSync_m_internal_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWCSync___")]
-  public static extern global::System.IntPtr new_CNWCSync(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWCSync___")]
-  public static extern void delete_CNWCSync(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Update___")]
-  public static extern bool CNWCSync_Update(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_GetStatus___")]
-  public static extern global::System.IntPtr CNWCSync_GetStatus(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_SetSyncPermission___")]
-  public static extern void CNWCSync_SetSyncPermission(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Cancel___")]
-  public static extern void CNWCSync_Cancel(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWClass_CNWClass_Skill___")]
+  public static extern void delete_CNWClass_CNWClass_Skill(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_m_nName_set___")]
   public static extern void CNWClass_m_nName_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
@@ -11284,6 +11530,132 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_m_bSkipSpellSelection_get___")]
   public static extern int CNWClass_m_bSkipSpellSelection_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_BARBARIAN_get___")]
+  public static extern byte CNWClass_CCLASS_BARBARIAN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_BARD_get___")]
+  public static extern byte CNWClass_CCLASS_BARD_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_CLERIC_get___")]
+  public static extern byte CNWClass_CCLASS_CLERIC_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_DRUID_get___")]
+  public static extern byte CNWClass_CCLASS_DRUID_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_FIGHTER_get___")]
+  public static extern byte CNWClass_CCLASS_FIGHTER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_MONK_get___")]
+  public static extern byte CNWClass_CCLASS_MONK_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_PALADIN_get___")]
+  public static extern byte CNWClass_CCLASS_PALADIN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_RANGER_get___")]
+  public static extern byte CNWClass_CCLASS_RANGER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_ROGUE_get___")]
+  public static extern byte CNWClass_CCLASS_ROGUE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_SORCERER_get___")]
+  public static extern byte CNWClass_CCLASS_SORCERER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_WIZARD_get___")]
+  public static extern byte CNWClass_CCLASS_WIZARD_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_ABERRATION_get___")]
+  public static extern byte CNWClass_CCLASS_ABERRATION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_ANIMAL_get___")]
+  public static extern byte CNWClass_CCLASS_ANIMAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_CONSTRUCT_get___")]
+  public static extern byte CNWClass_CCLASS_CONSTRUCT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_HUMANOID_get___")]
+  public static extern byte CNWClass_CCLASS_HUMANOID_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_MONSTROUS_get___")]
+  public static extern byte CNWClass_CCLASS_MONSTROUS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_ELEMENTAL_get___")]
+  public static extern byte CNWClass_CCLASS_ELEMENTAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_FEY_get___")]
+  public static extern byte CNWClass_CCLASS_FEY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_DRAGON_get___")]
+  public static extern byte CNWClass_CCLASS_DRAGON_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_UNDEAD_get___")]
+  public static extern byte CNWClass_CCLASS_UNDEAD_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_COMMONER_get___")]
+  public static extern byte CNWClass_CCLASS_COMMONER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_BEAST_get___")]
+  public static extern byte CNWClass_CCLASS_BEAST_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_GIANT_get___")]
+  public static extern byte CNWClass_CCLASS_GIANT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_MAGICBEAST_get___")]
+  public static extern byte CNWClass_CCLASS_MAGICBEAST_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_OUTSIDER_get___")]
+  public static extern byte CNWClass_CCLASS_OUTSIDER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_SHAPECHANGER_get___")]
+  public static extern byte CNWClass_CCLASS_SHAPECHANGER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_VERMIN_get___")]
+  public static extern byte CNWClass_CCLASS_VERMIN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_SHADOWDANCER_get___")]
+  public static extern byte CNWClass_CCLASS_SHADOWDANCER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_HARPER_get___")]
+  public static extern byte CNWClass_CCLASS_HARPER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_ARCANEARCHER_get___")]
+  public static extern byte CNWClass_CCLASS_ARCANEARCHER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_ASSASSIN_get___")]
+  public static extern byte CNWClass_CCLASS_ASSASSIN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_BLACKGUARD_get___")]
+  public static extern byte CNWClass_CCLASS_BLACKGUARD_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_DIVINECHAMPION_get___")]
+  public static extern byte CNWClass_CCLASS_DIVINECHAMPION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_KENSEI_get___")]
+  public static extern byte CNWClass_CCLASS_KENSEI_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_PALEMASTER_get___")]
+  public static extern byte CNWClass_CCLASS_PALEMASTER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_SHIFTER_get___")]
+  public static extern byte CNWClass_CCLASS_SHIFTER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_DWARVENDEFENDER_get___")]
+  public static extern byte CNWClass_CCLASS_DWARVENDEFENDER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_DRAGONDISCIPLE_get___")]
+  public static extern byte CNWClass_CCLASS_DRAGONDISCIPLE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_OOZE_get___")]
+  public static extern byte CNWClass_CCLASS_OOZE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_EYE_OF_GRUUMSH_get___")]
+  public static extern byte CNWClass_CCLASS_EYE_OF_GRUUMSH_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_SHOU_DISCIPLE_get___")]
+  public static extern byte CNWClass_CCLASS_SHOU_DISCIPLE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_CCLASS_MAX_get___")]
+  public static extern byte CNWClass_CCLASS_MAX_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWClass___")]
   public static extern global::System.IntPtr new_CNWClass();
 
@@ -11433,24 +11805,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWClass_Feat___")]
   public static extern void delete_CNWClass_Feat(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_Skill_nSkill_set___")]
-  public static extern void CNWClass_Skill_nSkill_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_Skill_nSkill_get___")]
-  public static extern ushort CNWClass_Skill_nSkill_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_Skill_bClassSkill_set___")]
-  public static extern void CNWClass_Skill_bClassSkill_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWClass_Skill_bClassSkill_get___")]
-  public static extern int CNWClass_Skill_bClassSkill_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWClass_Skill___")]
-  public static extern global::System.IntPtr new_CNWClass_Skill();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWClass_Skill___")]
-  public static extern void delete_CNWClass_Skill(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCreatureStatsUpdate_m_lstFeats_set___")]
   public static extern void CNWCreatureStatsUpdate_m_lstFeats_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -11793,6 +12147,15 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWDoorSurfaceMesh_m_pvOpenLocations_get___")]
   public static extern global::System.IntPtr CNWDoorSurfaceMesh_m_pvOpenLocations_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWDoorSurfaceMesh_DOOR_ANIM_STATE_OPEN1_get___")]
+  public static extern int CNWDoorSurfaceMesh_DOOR_ANIM_STATE_OPEN1_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWDoorSurfaceMesh_DOOR_ANIM_STATE_OPEN2_get___")]
+  public static extern int CNWDoorSurfaceMesh_DOOR_ANIM_STATE_OPEN2_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWDoorSurfaceMesh_DOOR_ANIM_STATE_CLOSED_get___")]
+  public static extern int CNWDoorSurfaceMesh_DOOR_ANIM_STATE_CLOSED_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWDoorSurfaceMesh___")]
   public static extern global::System.IntPtr new_CNWDoorSurfaceMesh();
@@ -12150,6 +12513,12 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWItemProperty_m_nID_get___")]
   public static extern ulong CNWItemProperty_m_nID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWItemProperty_m_nNextID_set___")]
+  public static extern void CNWItemProperty_m_nNextID_set(ulong jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWItemProperty_m_nNextID_get___")]
+  public static extern ulong CNWItemProperty_m_nNextID_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWItemProperty___")]
   public static extern global::System.IntPtr new_CNWItemProperty();
@@ -12520,6 +12889,84 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_m_nFavoredEnemyFeat_get___")]
   public static extern ushort CNWRace_m_nFavoredEnemyFeat_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_DWARF_get___")]
+  public static extern ushort CNWRace_CRACE_DWARF_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_ELF_get___")]
+  public static extern ushort CNWRace_CRACE_ELF_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_GNOME_get___")]
+  public static extern ushort CNWRace_CRACE_GNOME_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_HALFELF_get___")]
+  public static extern ushort CNWRace_CRACE_HALFELF_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_HALFLING_get___")]
+  public static extern ushort CNWRace_CRACE_HALFLING_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_HALFORC_get___")]
+  public static extern ushort CNWRace_CRACE_HALFORC_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_HUMAN_get___")]
+  public static extern ushort CNWRace_CRACE_HUMAN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_ABERRATION_get___")]
+  public static extern ushort CNWRace_CRACE_ABERRATION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_ANIMAL_get___")]
+  public static extern ushort CNWRace_CRACE_ANIMAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_BEAST_get___")]
+  public static extern ushort CNWRace_CRACE_BEAST_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_CONSTRUCT_get___")]
+  public static extern ushort CNWRace_CRACE_CONSTRUCT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_DRAGON_get___")]
+  public static extern ushort CNWRace_CRACE_DRAGON_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_HUMANOID_GOBLINOID_get___")]
+  public static extern ushort CNWRace_CRACE_HUMANOID_GOBLINOID_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_HUMANOID_MONSTROUS_get___")]
+  public static extern ushort CNWRace_CRACE_HUMANOID_MONSTROUS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_HUMANOID_ORC_get___")]
+  public static extern ushort CNWRace_CRACE_HUMANOID_ORC_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_HUMANOID_REPTILIAN_get___")]
+  public static extern ushort CNWRace_CRACE_HUMANOID_REPTILIAN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_ELEMENTAL_get___")]
+  public static extern ushort CNWRace_CRACE_ELEMENTAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_FEY_get___")]
+  public static extern ushort CNWRace_CRACE_FEY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_GIANT_get___")]
+  public static extern ushort CNWRace_CRACE_GIANT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_MAGICAL_BEAST_get___")]
+  public static extern ushort CNWRace_CRACE_MAGICAL_BEAST_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_OUTSIDER_get___")]
+  public static extern ushort CNWRace_CRACE_OUTSIDER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_SHAPECHANGER_get___")]
+  public static extern ushort CNWRace_CRACE_SHAPECHANGER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_UNDEAD_get___")]
+  public static extern ushort CNWRace_CRACE_UNDEAD_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_VERMIN_get___")]
+  public static extern ushort CNWRace_CRACE_VERMIN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_INVALID_RACE_get___")]
+  public static extern ushort CNWRace_CRACE_INVALID_RACE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace_CRACE_OOZE_get___")]
+  public static extern ushort CNWRace_CRACE_OOZE_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWRace___")]
   public static extern global::System.IntPtr new_CNWRace();
 
@@ -12555,6 +13002,114 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRace__Destructor___")]
   public static extern void CNWRace__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_bStallServer_set___")]
+  public static extern void CNWReentrantServerStats_m_bStallServer_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_bStallServer_get___")]
+  public static extern int CNWReentrantServerStats_m_bStallServer_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nStallEvent_set___")]
+  public static extern void CNWReentrantServerStats_m_nStallEvent_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nStallEvent_get___")]
+  public static extern uint CNWReentrantServerStats_m_nStallEvent_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nCompletedWork_set___")]
+  public static extern void CNWReentrantServerStats_m_nCompletedWork_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nCompletedWork_get___")]
+  public static extern uint CNWReentrantServerStats_m_nCompletedWork_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nTotalWork_set___")]
+  public static extern void CNWReentrantServerStats_m_nTotalWork_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nTotalWork_get___")]
+  public static extern uint CNWReentrantServerStats_m_nTotalWork_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_bFirstRenderOfStall_set___")]
+  public static extern void CNWReentrantServerStats_m_bFirstRenderOfStall_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_bFirstRenderOfStall_get___")]
+  public static extern int CNWReentrantServerStats_m_bFirstRenderOfStall_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_bLastRenderOfStall_set___")]
+  public static extern void CNWReentrantServerStats_m_bLastRenderOfStall_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_bLastRenderOfStall_get___")]
+  public static extern int CNWReentrantServerStats_m_bLastRenderOfStall_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_cUUID_set___")]
+  public static extern void CNWReentrantServerStats_m_cUUID_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_cUUID_get___")]
+  public static extern global::System.IntPtr CNWReentrantServerStats_m_cUUID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_sStallEvent_set___")]
+  public static extern void CNWReentrantServerStats_m_sStallEvent_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_sStallEvent_get___")]
+  public static extern global::System.IntPtr CNWReentrantServerStats_m_sStallEvent_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_sStallEvent2_set___")]
+  public static extern void CNWReentrantServerStats_m_sStallEvent2_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_sStallEvent2_get___")]
+  public static extern global::System.IntPtr CNWReentrantServerStats_m_sStallEvent2_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_sStallEvent3_set___")]
+  public static extern void CNWReentrantServerStats_m_sStallEvent3_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_sStallEvent3_get___")]
+  public static extern global::System.IntPtr CNWReentrantServerStats_m_sStallEvent3_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nStallEventDWORD_set___")]
+  public static extern void CNWReentrantServerStats_m_nStallEventDWORD_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nStallEventDWORD_get___")]
+  public static extern uint CNWReentrantServerStats_m_nStallEventDWORD_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nStallEventDWORD2_set___")]
+  public static extern void CNWReentrantServerStats_m_nStallEventDWORD2_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nStallEventDWORD2_get___")]
+  public static extern uint CNWReentrantServerStats_m_nStallEventDWORD2_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nStallEventError_set___")]
+  public static extern void CNWReentrantServerStats_m_nStallEventError_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWReentrantServerStats_m_nStallEventError_get___")]
+  public static extern uint CNWReentrantServerStats_m_nStallEventError_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWReentrantServerStats___")]
+  public static extern global::System.IntPtr new_CNWReentrantServerStats();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWReentrantServerStats___")]
+  public static extern void delete_CNWReentrantServerStats(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules_CachedRulesetEntry_s_set___")]
+  public static extern void CNWRules_CachedRulesetEntry_s_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules_CachedRulesetEntry_s_get___")]
+  public static extern global::System.IntPtr CNWRules_CachedRulesetEntry_s_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules_CachedRulesetEntry_i_set___")]
+  public static extern void CNWRules_CachedRulesetEntry_i_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules_CachedRulesetEntry_i_get___")]
+  public static extern int CNWRules_CachedRulesetEntry_i_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules_CachedRulesetEntry_f_set___")]
+  public static extern void CNWRules_CachedRulesetEntry_f_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules_CachedRulesetEntry_f_get___")]
+  public static extern float CNWRules_CachedRulesetEntry_f_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWRules_CachedRulesetEntry___")]
+  public static extern global::System.IntPtr new_CNWRules_CachedRulesetEntry();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWRules_CachedRulesetEntry___")]
+  public static extern void delete_CNWRules_CachedRulesetEntry(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules_m_fRangeTypes_set___")]
   public static extern void CNWRules_m_fRangeTypes_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
@@ -12748,6 +13303,12 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules_GetHighestDamageTypeFlag___")]
   public static extern uint CNWRules_GetHighestDamageTypeFlag(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules_fnv1a__SWIG_0___")]
+  public static extern ulong CNWRules_fnv1a__SWIG_0(byte* jarg1, uint jarg2, ulong jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules_fnv1a__SWIG_1___")]
+  public static extern ulong CNWRules_fnv1a__SWIG_1(byte* jarg1, uint jarg2);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules_GetRulesetStringEntry___")]
   public static extern global::System.IntPtr CNWRules_GetRulesetStringEntry(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2, byte* jarg3);
 
@@ -12772,6 +13333,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules_LoadDomainInfo___")]
   public static extern void CNWRules_LoadDomainInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules_CompareFeatName___")]
+  public static extern int CNWRules_CompareFeatName(global::System.IntPtr jarg1, global::System.IntPtr jarg2);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules_InitLegacyClassDefaults___")]
   public static extern void CNWRules_InitLegacyClassDefaults(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
 
@@ -12787,12 +13351,6 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules_LoadRulesetInfo___")]
   public static extern void CNWRules_LoadRulesetInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules_fnv1a__SWIG_0___")]
-  public static extern ulong CNWRules_fnv1a__SWIG_0(byte* jarg1, uint jarg2, ulong jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules_fnv1a__SWIG_1___")]
-  public static extern ulong CNWRules_fnv1a__SWIG_1(byte* jarg1, uint jarg2);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWRules__Destructor___")]
   public static extern void CNWRules__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -12801,6 +13359,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAmbientSound_m_nArea_get___")]
   public static extern uint CNWSAmbientSound_m_nArea_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAmbientSound_BATTLE_DELAY_get___")]
+  public static extern uint CNWSAmbientSound_BATTLE_DELAY_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSAmbientSound___")]
   public static extern global::System.IntPtr new_CNWSAmbientSound(uint jarg1);
@@ -12855,42 +13416,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAmbientSound__Destructor___")]
   public static extern void CNWSAmbientSound__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_sTexture_set___")]
-  public static extern void CNWSAreaGrassOverride_sTexture_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_sTexture_get___")]
-  public static extern global::System.IntPtr CNWSAreaGrassOverride_sTexture_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_fDensity_set___")]
-  public static extern void CNWSAreaGrassOverride_fDensity_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_fDensity_get___")]
-  public static extern float CNWSAreaGrassOverride_fDensity_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_fHeight_set___")]
-  public static extern void CNWSAreaGrassOverride_fHeight_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_fHeight_get___")]
-  public static extern float CNWSAreaGrassOverride_fHeight_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_vAmbient_set___")]
-  public static extern void CNWSAreaGrassOverride_vAmbient_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_vAmbient_get___")]
-  public static extern global::System.IntPtr CNWSAreaGrassOverride_vAmbient_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_vDiffuse_set___")]
-  public static extern void CNWSAreaGrassOverride_vDiffuse_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_vDiffuse_get___")]
-  public static extern global::System.IntPtr CNWSAreaGrassOverride_vDiffuse_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSAreaGrassOverride___")]
-  public static extern global::System.IntPtr new_CNWSAreaGrassOverride();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWSAreaGrassOverride___")]
-  public static extern void delete_CNWSAreaGrassOverride(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_m_nPlayersInArea_set___")]
   public static extern void CNWSArea_m_nPlayersInArea_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
@@ -13150,9 +13675,6 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_m_bInterAreaDFSVisited_get___")]
   public static extern int CNWSArea_m_bInterAreaDFSVisited_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_m_ScriptVars_set___")]
-  public static extern void CNWSArea_m_ScriptVars_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_m_ScriptVars_get___")]
   public static extern global::System.IntPtr CNWSArea_m_ScriptVars_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -13252,11 +13774,29 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_m_areaGrassOverrides_get___")]
   public static extern global::System.IntPtr CNWSArea_m_areaGrassOverrides_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_m_pUUID_set___")]
-  public static extern void CNWSArea_m_pUUID_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_m_pUUID_get___")]
   public static extern global::System.IntPtr CNWSArea_m_pUUID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_MAX_X_TILES_get___")]
+  public static extern int CNWSArea_MAX_X_TILES_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_MAX_Y_TILES_get___")]
+  public static extern int CNWSArea_MAX_Y_TILES_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_MAX_OBJECT_VISIBLE_DISTANCE_get___")]
+  public static extern float CNWSArea_MAX_OBJECT_VISIBLE_DISTANCE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_MAX_OBJECT_CHATTALK_DISTANCE_get___")]
+  public static extern float CNWSArea_MAX_OBJECT_CHATTALK_DISTANCE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_MAX_OBJECT_CHATWHISPER_DISTANCE_get___")]
+  public static extern float CNWSArea_MAX_OBJECT_CHATWHISPER_DISTANCE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_MAX_OBJECT_CONVERSATION_DISTANCE_get___")]
+  public static extern float CNWSArea_MAX_OBJECT_CONVERSATION_DISTANCE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_MAX_OBJECT_BARTER_DISTANCE_get___")]
+  public static extern float CNWSArea_MAX_OBJECT_BARTER_DISTANCE_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSArea__SWIG_0___")]
   public static extern global::System.IntPtr new_CNWSArea__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, uint jarg3);
@@ -13525,11 +14065,44 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_SetCurrentWeather___")]
   public static extern void CNWSArea_SetCurrentWeather(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2, int jarg3);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_SetAreaLightColor___")]
+  public static extern void CNWSArea_SetAreaLightColor(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_GetAreaLightColor___")]
+  public static extern uint CNWSArea_GetAreaLightColor(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_SetAreaLightDirection___")]
+  public static extern void CNWSArea_SetAreaLightDirection(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_GetAreaLightDirection___")]
+  public static extern global::System.IntPtr CNWSArea_GetAreaLightDirection(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_RunEventScript__SWIG_0___")]
   public static extern int CNWSArea_RunEventScript__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_RunEventScript__SWIG_1___")]
   public static extern int CNWSArea_RunEventScript__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_SetTile___")]
+  public static extern int CNWSArea_SetTile(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3, int jarg4, int jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_SetTileset___")]
+  public static extern int CNWSArea_SetTileset(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_AddGrassOverride___")]
+  public static extern void CNWSArea_AddGrassOverride(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, float jarg4, float jarg5, global::System.Runtime.InteropServices.HandleRef jarg6, global::System.Runtime.InteropServices.HandleRef jarg7);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_RemoveGrassOverride___")]
+  public static extern void CNWSArea_RemoveGrassOverride(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_GetHasGrassOverrideForMaterial___")]
+  public static extern int CNWSArea_GetHasGrassOverrideForMaterial(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_SaveGrassOverrides___")]
+  public static extern void CNWSArea_SaveGrassOverrides(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_LoadGrassOverrides___")]
+  public static extern void CNWSArea_LoadGrassOverrides(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_LoadAreaHeader___")]
   public static extern int CNWSArea_LoadAreaHeader(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -13633,6 +14206,54 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_m_pNwnxData_get___")]
   public static extern global::System.IntPtr CNWSArea_m_pNwnxData_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_OBJECT_TYPE_GUI_get___")]
+  public static extern byte CNWSArea_OBJECT_TYPE_GUI_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_OBJECT_TYPE_TILE_get___")]
+  public static extern byte CNWSArea_OBJECT_TYPE_TILE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_OBJECT_TYPE_MODULE_get___")]
+  public static extern byte CNWSArea_OBJECT_TYPE_MODULE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_OBJECT_TYPE_AREA_get___")]
+  public static extern byte CNWSArea_OBJECT_TYPE_AREA_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_OBJECT_TYPE_CREATURE_get___")]
+  public static extern byte CNWSArea_OBJECT_TYPE_CREATURE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_OBJECT_TYPE_ITEM_get___")]
+  public static extern byte CNWSArea_OBJECT_TYPE_ITEM_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_OBJECT_TYPE_TRIGGER_get___")]
+  public static extern byte CNWSArea_OBJECT_TYPE_TRIGGER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_OBJECT_TYPE_PROJECTILE_get___")]
+  public static extern byte CNWSArea_OBJECT_TYPE_PROJECTILE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_OBJECT_TYPE_PLACEABLE_get___")]
+  public static extern byte CNWSArea_OBJECT_TYPE_PLACEABLE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_OBJECT_TYPE_DOOR_get___")]
+  public static extern byte CNWSArea_OBJECT_TYPE_DOOR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_OBJECT_TYPE_AREAOFEFFECTOBJECT_get___")]
+  public static extern byte CNWSArea_OBJECT_TYPE_AREAOFEFFECTOBJECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_OBJECT_TYPE_WAYPOINT_get___")]
+  public static extern byte CNWSArea_OBJECT_TYPE_WAYPOINT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_OBJECT_TYPE_ENCOUNTER_get___")]
+  public static extern byte CNWSArea_OBJECT_TYPE_ENCOUNTER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_OBJECT_TYPE_STORE_get___")]
+  public static extern byte CNWSArea_OBJECT_TYPE_STORE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_OBJECT_TYPE_PORTAL_get___")]
+  public static extern byte CNWSArea_OBJECT_TYPE_PORTAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_OBJECT_TYPE_SOUND_get___")]
+  public static extern byte CNWSArea_OBJECT_TYPE_SOUND_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_SetId___")]
   public static extern void CNWSArea_SetId(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
@@ -13714,6 +14335,42 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSArea_AsNWCSoundObject___")]
   public static extern global::System.IntPtr CNWSArea_AsNWCSoundObject(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_sTexture_set___")]
+  public static extern void CNWSAreaGrassOverride_sTexture_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_sTexture_get___")]
+  public static extern global::System.IntPtr CNWSAreaGrassOverride_sTexture_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_fDensity_set___")]
+  public static extern void CNWSAreaGrassOverride_fDensity_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_fDensity_get___")]
+  public static extern float CNWSAreaGrassOverride_fDensity_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_fHeight_set___")]
+  public static extern void CNWSAreaGrassOverride_fHeight_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_fHeight_get___")]
+  public static extern float CNWSAreaGrassOverride_fHeight_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_vAmbient_set___")]
+  public static extern void CNWSAreaGrassOverride_vAmbient_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_vAmbient_get___")]
+  public static extern global::System.IntPtr CNWSAreaGrassOverride_vAmbient_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_vDiffuse_set___")]
+  public static extern void CNWSAreaGrassOverride_vDiffuse_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGrassOverride_vDiffuse_get___")]
+  public static extern global::System.IntPtr CNWSAreaGrassOverride_vDiffuse_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSAreaGrassOverride___")]
+  public static extern global::System.IntPtr new_CNWSAreaGrassOverride();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWSAreaGrassOverride___")]
+  public static extern void delete_CNWSAreaGrassOverride(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGridPoint_nX_set___")]
   public static extern void CNWSAreaGridPoint_nX_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
@@ -13731,66 +14388,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWSAreaGridPoint___")]
   public static extern void delete_CNWSAreaGridPoint(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGridSuccessors_nStepSize_set___")]
-  public static extern void CNWSAreaGridSuccessors_nStepSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGridSuccessors_nStepSize_get___")]
-  public static extern int CNWSAreaGridSuccessors_nStepSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGridSuccessors_nX_set___")]
-  public static extern void CNWSAreaGridSuccessors_nX_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGridSuccessors_nX_get___")]
-  public static extern int CNWSAreaGridSuccessors_nX_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGridSuccessors_nY_set___")]
-  public static extern void CNWSAreaGridSuccessors_nY_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGridSuccessors_nY_get___")]
-  public static extern int CNWSAreaGridSuccessors_nY_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGridSuccessors_nZ_set___")]
-  public static extern void CNWSAreaGridSuccessors_nZ_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGridSuccessors_nZ_get___")]
-  public static extern int CNWSAreaGridSuccessors_nZ_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSAreaGridSuccessors___")]
-  public static extern global::System.IntPtr new_CNWSAreaGridSuccessors();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWSAreaGridSuccessors___")]
-  public static extern void delete_CNWSAreaGridSuccessors(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGridTransTableEntry_nX_set___")]
-  public static extern void CNWSAreaGridTransTableEntry_nX_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGridTransTableEntry_nX_get___")]
-  public static extern int CNWSAreaGridTransTableEntry_nX_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGridTransTableEntry_nY_set___")]
-  public static extern void CNWSAreaGridTransTableEntry_nY_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGridTransTableEntry_nY_get___")]
-  public static extern int CNWSAreaGridTransTableEntry_nY_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGridTransTableEntry_nShortestPath_set___")]
-  public static extern void CNWSAreaGridTransTableEntry_nShortestPath_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGridTransTableEntry_nShortestPath_get___")]
-  public static extern int CNWSAreaGridTransTableEntry_nShortestPath_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGridTransTableEntry_nStepsExplored_set___")]
-  public static extern void CNWSAreaGridTransTableEntry_nStepsExplored_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaGridTransTableEntry_nStepsExplored_get___")]
-  public static extern int CNWSAreaGridTransTableEntry_nStepsExplored_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSAreaGridTransTableEntry___")]
-  public static extern global::System.IntPtr new_CNWSAreaGridTransTableEntry();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWSAreaGridTransTableEntry___")]
-  public static extern void delete_CNWSAreaGridTransTableEntry(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaInterTileSuccessors_nTileGridX_set___")]
   public static extern void CNWSAreaInterTileSuccessors_nTileGridX_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
@@ -13972,6 +14569,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaOfEffectObject_RemoveFromArea___")]
   public static extern void CNWSAreaOfEffectObject_RemoveFromArea(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaOfEffectObject_AsNWSAreaOfEffectObject___")]
+  public static extern global::System.IntPtr CNWSAreaOfEffectObject_AsNWSAreaOfEffectObject(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaOfEffectObject_LineSegmentIntersectAreaOfEffect___")]
   public static extern int CNWSAreaOfEffectObject_LineSegmentIntersectAreaOfEffect(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
@@ -13995,6 +14595,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaOfEffectObject_SetDuration__SWIG_1___")]
   public static extern void CNWSAreaOfEffectObject_SetDuration__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaOfEffectObject_GetScriptName___")]
+  public static extern global::System.IntPtr CNWSAreaOfEffectObject_GetScriptName(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaOfEffectObject_GetPosition___")]
   public static extern global::System.IntPtr CNWSAreaOfEffectObject_GetPosition(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -14052,6 +14655,54 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaOfEffectObject__Destructor___")]
   public static extern void CNWSAreaOfEffectObject__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaSetTileTileData_nIndex_set___")]
+  public static extern void CNWSAreaSetTileTileData_nIndex_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaSetTileTileData_nIndex_get___")]
+  public static extern ushort CNWSAreaSetTileTileData_nIndex_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaSetTileTileData_nTileID_set___")]
+  public static extern void CNWSAreaSetTileTileData_nTileID_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaSetTileTileData_nTileID_get___")]
+  public static extern int CNWSAreaSetTileTileData_nTileID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaSetTileTileData_nOrientation_set___")]
+  public static extern void CNWSAreaSetTileTileData_nOrientation_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaSetTileTileData_nOrientation_get___")]
+  public static extern byte CNWSAreaSetTileTileData_nOrientation_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaSetTileTileData_nHeight_set___")]
+  public static extern void CNWSAreaSetTileTileData_nHeight_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaSetTileTileData_nHeight_get___")]
+  public static extern byte CNWSAreaSetTileTileData_nHeight_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaSetTileTileData_bAnimLoop1_set___")]
+  public static extern void CNWSAreaSetTileTileData_bAnimLoop1_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaSetTileTileData_bAnimLoop1_get___")]
+  public static extern int CNWSAreaSetTileTileData_bAnimLoop1_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaSetTileTileData_bAnimLoop2_set___")]
+  public static extern void CNWSAreaSetTileTileData_bAnimLoop2_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaSetTileTileData_bAnimLoop2_get___")]
+  public static extern int CNWSAreaSetTileTileData_bAnimLoop2_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaSetTileTileData_bAnimLoop3_set___")]
+  public static extern void CNWSAreaSetTileTileData_bAnimLoop3_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAreaSetTileTileData_bAnimLoop3_get___")]
+  public static extern int CNWSAreaSetTileTileData_bAnimLoop3_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSAreaSetTileTileData___")]
+  public static extern global::System.IntPtr new_CNWSAreaSetTileTileData();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWSAreaSetTileTileData___")]
+  public static extern void delete_CNWSAreaSetTileTileData(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSBarter_m_pBarterList_set___")]
   public static extern void CNWSBarter_m_pBarterList_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -14112,6 +14763,42 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSBarter_m_bDoReset_get___")]
   public static extern int CNWSBarter_m_bDoReset_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSBarter_MAX_WIDTH_get___")]
+  public static extern byte CNWSBarter_MAX_WIDTH_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSBarter_MAX_HEIGHT_get___")]
+  public static extern byte CNWSBarter_MAX_HEIGHT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSBarter_STATE_INITIATOR_LOCKED_get___")]
+  public static extern byte CNWSBarter_STATE_INITIATOR_LOCKED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSBarter_STATE_INITIATOR_ACCEPTED_get___")]
+  public static extern byte CNWSBarter_STATE_INITIATOR_ACCEPTED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSBarter_STATE_RECIPIENT_LOCKED_get___")]
+  public static extern byte CNWSBarter_STATE_RECIPIENT_LOCKED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSBarter_STATE_RECIPIENT_ACCEPTED_get___")]
+  public static extern byte CNWSBarter_STATE_RECIPIENT_ACCEPTED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSBarter_STARTBARTER_REJECTION_INVALIDTARGET_get___")]
+  public static extern byte CNWSBarter_STARTBARTER_REJECTION_INVALIDTARGET_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSBarter_STARTBARTER_REJECTION_BUSYRECIPIENT_get___")]
+  public static extern byte CNWSBarter_STARTBARTER_REJECTION_BUSYRECIPIENT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSBarter_STARTBARTER_REJECTION_BUSYINITIATOR_get___")]
+  public static extern byte CNWSBarter_STARTBARTER_REJECTION_BUSYINITIATOR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSBarter_STARTBARTER_REJECTION_RECIPIENTREJECT_get___")]
+  public static extern byte CNWSBarter_STARTBARTER_REJECTION_RECIPIENTREJECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSBarter_STARTBARTER_REJECTION_TOOFARAWAY_get___")]
+  public static extern byte CNWSBarter_STARTBARTER_REJECTION_TOOFARAWAY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSBarter_STARTBARTER_REJECTION_ASSOCIATE_get___")]
+  public static extern byte CNWSBarter_STARTBARTER_REJECTION_ASSOCIATE_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSBarter___")]
   public static extern global::System.IntPtr new_CNWSBarter(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -16219,6 +16906,21 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_m_nLastRestTimeOfDay_get___")]
   public static extern uint CNWSCreature_m_nLastRestTimeOfDay_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_XP_CALCULATIONS_HENCHMEN_ALLOWED_get___")]
+  public static extern int CNWSCreature_XP_CALCULATIONS_HENCHMEN_ALLOWED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_XP_CALCULATIONS_PC_BONUS_AMOUNT_get___")]
+  public static extern float CNWSCreature_XP_CALCULATIONS_PC_BONUS_AMOUNT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_XP_CALCULATIONS_HENCHMEN_BONUS_AMOUNT_get___")]
+  public static extern float CNWSCreature_XP_CALCULATIONS_HENCHMEN_BONUS_AMOUNT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_XP_CALCULATIONS_MAX_XP_SCALE_get___")]
+  public static extern float CNWSCreature_XP_CALCULATIONS_MAX_XP_SCALE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_MOVE_AWAY_RADIUS_get___")]
+  public static extern float CNWSCreature_MOVE_AWAY_RADIUS_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSCreature__SWIG_0___")]
   public static extern global::System.IntPtr new_CNWSCreature__SWIG_0(uint jarg1, int jarg2, int jarg3);
 
@@ -16564,6 +17266,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_RemoveFromArea__SWIG_1___")]
   public static extern void CNWSCreature_RemoveFromArea__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_GetScriptName___")]
+  public static extern global::System.IntPtr CNWSCreature_GetScriptName(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_LoadCreature__SWIG_0___")]
   public static extern int CNWSCreature_LoadCreature__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4, int jarg5, int jarg6, int jarg7);
 
@@ -16828,6 +17533,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_SetLockOrientationToObject___")]
   public static extern void CNWSCreature_SetLockOrientationToObject(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_GetLockOrientationToObject___")]
+  public static extern uint CNWSCreature_GetLockOrientationToObject(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_LearnScroll___")]
   public static extern int CNWSCreature_LearnScroll(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
@@ -16863,6 +17571,21 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_SavingThrowRoll__SWIG_5___")]
   public static extern byte CNWSCreature_SavingThrowRoll__SWIG_5(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2, ushort jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_GetDialogResref___")]
+  public static extern global::System.IntPtr CNWSCreature_GetDialogResref(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_GetDialogInterruptable___")]
+  public static extern int CNWSCreature_GetDialogInterruptable(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_GetGender___")]
+  public static extern byte CNWSCreature_GetGender(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_GetFirstName___")]
+  public static extern global::System.IntPtr CNWSCreature_GetFirstName(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_GetLastName___")]
+  public static extern global::System.IntPtr CNWSCreature_GetLastName(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_GetIsInUseRange__SWIG_0___")]
   public static extern int CNWSCreature_GetIsInUseRange__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, float jarg3, int jarg4);
@@ -17223,6 +17946,12 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_HandleSubAreaStateChanges__SWIG_1___")]
   public static extern int CNWSCreature_HandleSubAreaStateChanges__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_GetEffectSpellId___")]
+  public static extern uint CNWSCreature_GetEffectSpellId(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_SetEffectSpellId___")]
+  public static extern void CNWSCreature_SetEffectSpellId(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_PostProcess___")]
   public static extern void CNWSCreature_PostProcess(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -17803,6 +18532,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_BroadcastWhirlwindAttack___")]
   public static extern void CNWSCreature_BroadcastWhirlwindAttack(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_GetCanCarrySqlDatabase___")]
+  public static extern bool CNWSCreature_GetCanCarrySqlDatabase(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_RestoreItemPropertiesInRepository___")]
   public static extern void CNWSCreature_RestoreItemPropertiesInRepository(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
@@ -18096,12 +18828,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_WalkUpdateLocationTestDistance___")]
   public static extern int CNWSCreature_WalkUpdateLocationTestDistance(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_GetFirstName___")]
-  public static extern global::System.IntPtr CNWSCreature_GetFirstName(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature_GetLastName___")]
-  public static extern global::System.IntPtr CNWSCreature_GetLastName(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreature__Destructor___")]
   public static extern void CNWSCreature__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -19642,6 +20368,12 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreatureStats_GetMemorizedSpellInSlotMetaType___")]
   public static extern byte CNWSCreatureStats_GetMemorizedSpellInSlotMetaType(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2, byte jarg3, byte jarg4);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreatureStats_GetMaxSpellsPerDayLeft___")]
+  public static extern byte CNWSCreatureStats_GetMaxSpellsPerDayLeft(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2, byte jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreatureStats_SetSpellsPerDayLeft___")]
+  public static extern void CNWSCreatureStats_SetSpellsPerDayLeft(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2, byte jarg3, byte jarg4);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSCreatureStats_GetHasSilencedSpell___")]
   public static extern int CNWSCreatureStats_GetHasSilencedSpell(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
@@ -20116,11 +20848,17 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDialog_GetSpeaker___")]
   public static extern global::System.IntPtr CNWSDialog_GetSpeaker(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDialog_CheckScript___")]
-  public static extern int CNWSDialog_CheckScript(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDialog_CheckScript__SWIG_0___")]
+  public static extern int CNWSDialog_CheckScript__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDialog_RunScript___")]
-  public static extern void CNWSDialog_RunScript(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDialog_CheckScript__SWIG_1___")]
+  public static extern int CNWSDialog_CheckScript__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDialog_RunScript__SWIG_0___")]
+  public static extern void CNWSDialog_RunScript__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDialog_RunScript__SWIG_1___")]
+  public static extern void CNWSDialog_RunScript__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDialog_GetStartEntry___")]
   public static extern uint CNWSDialog_GetStartEntry(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -20746,11 +21484,23 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDoor_RemoveFromArea___")]
   public static extern void CNWSDoor_RemoveFromArea(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDoor_GetDialogResref___")]
+  public static extern global::System.IntPtr CNWSDoor_GetDialogResref(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDoor_SetOpenState___")]
   public static extern void CNWSDoor_SetOpenState(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDoor_GetOpenState___")]
   public static extern byte CNWSDoor_GetOpenState(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDoor_GetDescription___")]
+  public static extern global::System.IntPtr CNWSDoor_GetDescription(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDoor_GetFirstName___")]
+  public static extern global::System.IntPtr CNWSDoor_GetFirstName(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDoor_GetScriptName___")]
+  public static extern global::System.IntPtr CNWSDoor_GetScriptName(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDoor_NoNonWalkPolysInDoor___")]
   public static extern int CNWSDoor_NoNonWalkPolysInDoor(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2, float jarg3, float jarg4, float jarg5, float jarg6, float jarg7, float jarg8);
@@ -20763,12 +21513,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDoor_GetNearestActionPoint__SWIG_1___")]
   public static extern global::System.IntPtr CNWSDoor_GetNearestActionPoint__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDoor_GetFirstName___")]
-  public static extern global::System.IntPtr CNWSDoor_GetFirstName(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDoor_GetDescription___")]
-  public static extern global::System.IntPtr CNWSDoor_GetDescription(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSDoor__Destructor___")]
   public static extern void CNWSDoor__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -20784,6 +21528,624 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_m_pRemoveEffectCommands_get___")]
   public static extern global::System.IntPtr CNWSEffectListHandler_m_pRemoveEffectCommands_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_STORE_EFFECT_get___")]
+  public static extern int CNWSEffectListHandler_STORE_EFFECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DELETE_EFFECT_get___")]
+  public static extern int CNWSEffectListHandler_DELETE_EFFECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_MAX_EFFECTS_get___")]
+  public static extern int CNWSEffectListHandler_MAX_EFFECTS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_INVALIDEFFECT_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_INVALIDEFFECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_EFFECT_ICON_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_EFFECT_ICON_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_POISON_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_POISON_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DISEASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DISEASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_REGENERATE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_REGENERATE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DAMAGE_REDUCTION_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DAMAGE_REDUCTION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DAMAGE_RESISTANCE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DAMAGE_RESISTANCE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_LIMIT_MOVEMENT_SPEED_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_LIMIT_MOVEMENT_SPEED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_HITPOINTCHANGEWHENDYING_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_HITPOINTCHANGEWHENDYING_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SETWALKANIMATION_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SETWALKANIMATION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_ITEMPROPERTY_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_ITEMPROPERTY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_CUTSCENEGHOST_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_CUTSCENEGHOST_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SET_AI_STATE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SET_AI_STATE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DAMAGE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DAMAGE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_HEAL_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_HEAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DEATH_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DEATH_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_RESURRECTION_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_RESURRECTION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SUMMON_CREATURE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SUMMON_CREATURE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DISPEL_ALL_MAGIC_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DISPEL_ALL_MAGIC_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DISPEL_BEST_MAGIC_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DISPEL_BEST_MAGIC_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_ABILITY_INCREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_ABILITY_INCREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_ABILITY_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_ABILITY_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SAVING_THROW_INCREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SAVING_THROW_INCREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SAVING_THROW_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SAVING_THROW_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_AC_INCREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_AC_INCREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_AC_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_AC_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_ATTACK_INCREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_ATTACK_INCREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_ATTACK_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_ATTACK_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DAMAGE_INCREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DAMAGE_INCREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DAMAGE_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DAMAGE_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_TEMPORARY_HITPOINTS_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_TEMPORARY_HITPOINTS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DAMAGE_IMMUNITY_INCREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DAMAGE_IMMUNITY_INCREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DAMAGE_IMMUNITY_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DAMAGE_IMMUNITY_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_ENEMY_ATTACK_BONUS_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_ENEMY_ATTACK_BONUS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_ARCANE_SPELL_FAILURE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_ARCANE_SPELL_FAILURE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_MOVEMENT_SPEED_INCREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_MOVEMENT_SPEED_INCREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_MOVEMENT_SPEED_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_MOVEMENT_SPEED_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SPELL_RESISTANCE_INCREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SPELL_RESISTANCE_INCREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SPELL_RESISTANCE_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SPELL_RESISTANCE_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_MODIFYNUMATTACKS_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_MODIFYNUMATTACKS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_CONCEALMENT_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_CONCEALMENT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_MISS_CHANCE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_MISS_CHANCE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SKILL_INCREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SKILL_INCREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SKILL_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SKILL_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_TURN_RESISTANCE_INCREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_TURN_RESISTANCE_INCREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_TURN_RESISTANCE_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_TURN_RESISTANCE_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_LINK_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_LINK_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_ENTANGLE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_ENTANGLE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DEAF_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DEAF_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_IMMUNITY_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_IMMUNITY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SETSTATE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SETSTATE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SETSTATE_INTERNAL_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SETSTATE_INTERNAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_HASTE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_HASTE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SLOW_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SLOW_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_HASTE_INTERNAL_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_HASTE_INTERNAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SLOW_INTERNAL_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SLOW_INTERNAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_CURSE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_CURSE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SILENCE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SILENCE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SPELL_IMMUNITY_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SPELL_IMMUNITY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SPELL_LEVEL_ABSORPTION_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SPELL_LEVEL_ABSORPTION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_TAUNT_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_TAUNT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_RACIAL_TYPE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_RACIAL_TYPE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_BONUS_SPELL_OF_LEVEL_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_BONUS_SPELL_OF_LEVEL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_NEGATIVE_LEVEL_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_NEGATIVE_LEVEL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_PETRIFY_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_PETRIFY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_CUTSCENEIMMOBILE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_CUTSCENEIMMOBILE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DEFENSIVESTANCE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DEFENSIVESTANCE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_KNOCKDOWN_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_KNOCKDOWN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DISARM_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DISARM_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_WOUNDING_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_WOUNDING_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_VAMPIRIC_REGENERATION_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_VAMPIRIC_REGENERATION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_VISUALEFFECT_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_VISUALEFFECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_AREA_OF_EFFECT_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_AREA_OF_EFFECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_BEAM_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_BEAM_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_LIGHT_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_LIGHT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_VISION_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_VISION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_INVISIBILITY_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_INVISIBILITY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SANCTUARY_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SANCTUARY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SEEINVISIBLE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SEEINVISIBLE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_ULTRAVISION_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_ULTRAVISION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_TRUESEEING_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_TRUESEEING_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_BLINDNESS_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_BLINDNESS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_BLINDNESS_INACTIVE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_BLINDNESS_INACTIVE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DARKNESS_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DARKNESS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DISAPPEARAPPEAR_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DISAPPEARAPPEAR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DISAPPEAR_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DISAPPEAR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_APPEAR_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_APPEAR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_DAMAGE_SHIELD_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_DAMAGE_SHIELD_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_POLYMORPH_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_POLYMORPH_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_TIMESTOP_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_TIMESTOP_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_BONUSFEAT_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_BONUSFEAT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SWARM_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SWARM_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_SPELL_FAILURE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_SPELL_FAILURE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_RUNSCRIPT_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_RUNSCRIPT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_PACIFY_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_PACIFY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_TIMESTOP_IMMUNITY_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_TIMESTOP_IMMUNITY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_FLAG_BLUDGEONING_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_FLAG_BLUDGEONING_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_FLAG_PIERCING_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_FLAG_PIERCING_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_FLAG_SLASHING_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_FLAG_SLASHING_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_FLAG_MAGICAL_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_FLAG_MAGICAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_FLAG_ACID_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_FLAG_ACID_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_FLAG_COLD_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_FLAG_COLD_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_FLAG_DIVINE_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_FLAG_DIVINE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_FLAG_ELECTRICAL_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_FLAG_ELECTRICAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_FLAG_FIRE_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_FLAG_FIRE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_FLAG_NEGATIVE_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_FLAG_NEGATIVE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_FLAG_POSITIVE_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_FLAG_POSITIVE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_FLAG_SONIC_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_FLAG_SONIC_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_FLAG_BASE_DAMAGE_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_FLAG_BASE_DAMAGE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_FLAG_PHYSICAL_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_FLAG_PHYSICAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_ABILITY_INVALID_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_ABILITY_INVALID_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_ABILITY_STRENGTH_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_ABILITY_STRENGTH_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_ABILITY_DEXTERITY_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_ABILITY_DEXTERITY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_ABILITY_CONSTITUTION_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_ABILITY_CONSTITUTION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_ABILITY_INTELLIGENCE_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_ABILITY_INTELLIGENCE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_ABILITY_WISDOM_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_ABILITY_WISDOM_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_EFFECT_ABILITY_CHARISMA_get___")]
+  public static extern int CNWSEffectListHandler_EFFECT_ABILITY_CHARISMA_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_NORMAL_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_NORMAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_ONE_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_ONE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_TWO_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_TWO_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_THREE_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_THREE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_FOUR_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_FOUR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_FIVE_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_FIVE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_ENERGY_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_ENERGY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_SIX_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_SIX_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_SEVEN_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_SEVEN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_EIGHT_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_EIGHT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_NINE_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_NINE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_TEN_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_TEN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_ELEVEN_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_ELEVEN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_TWELVE_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_TWELVE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_THIRTEEN_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_THIRTEEN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_FOURTEEN_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_FOURTEEN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_FIFTEEN_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_FIFTEEN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_SIXTEEN_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_SIXTEEN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_SEVENTEEN_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_SEVENTEEN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_EIGHTEEN_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_EIGHTEEN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_NINTEEN_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_NINTEEN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_PLUS_TWENTY_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_PLUS_TWENTY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_POWER_MAX_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_POWER_MAX_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_AC_DODGE_get___")]
+  public static extern int CNWSEffectListHandler_AC_DODGE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_AC_NATURAL_get___")]
+  public static extern int CNWSEffectListHandler_AC_NATURAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_AC_ARMOUR_BONUS_get___")]
+  public static extern int CNWSEffectListHandler_AC_ARMOUR_BONUS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_AC_SHIELD_BONUS_get___")]
+  public static extern int CNWSEffectListHandler_AC_SHIELD_BONUS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_AC_DEFLECTION_get___")]
+  public static extern int CNWSEffectListHandler_AC_DEFLECTION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_ATTACK_BONUS_MISC_get___")]
+  public static extern int CNWSEffectListHandler_ATTACK_BONUS_MISC_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_ATTACK_BONUS_ONHAND_get___")]
+  public static extern int CNWSEffectListHandler_ATTACK_BONUS_ONHAND_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_ATTACK_BONUS_OFFHAND_get___")]
+  public static extern int CNWSEffectListHandler_ATTACK_BONUS_OFFHAND_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_ATTACK_BONUS_CWEAPON1_get___")]
+  public static extern int CNWSEffectListHandler_ATTACK_BONUS_CWEAPON1_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_ATTACK_BONUS_CWEAPON2_get___")]
+  public static extern int CNWSEffectListHandler_ATTACK_BONUS_CWEAPON2_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_ATTACK_BONUS_CWEAPON3_get___")]
+  public static extern int CNWSEffectListHandler_ATTACK_BONUS_CWEAPON3_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_ATTACK_BONUS_UNARMED_get___")]
+  public static extern int CNWSEffectListHandler_ATTACK_BONUS_UNARMED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_BONUS_MISC_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_BONUS_MISC_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_BONUS_ONHAND_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_BONUS_ONHAND_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_BONUS_OFFHAND_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_BONUS_OFFHAND_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_BONUS_CWEAPON1_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_BONUS_CWEAPON1_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_BONUS_CWEAPON2_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_BONUS_CWEAPON2_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_BONUS_CWEAPON3_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_BONUS_CWEAPON3_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_DAMAGE_BONUS_UNARMED_get___")]
+  public static extern int CNWSEffectListHandler_DAMAGE_BONUS_UNARMED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_ALL_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_ALL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_MIND_SPELLS_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_MIND_SPELLS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_POISON_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_POISON_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_DISEASE_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_DISEASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_FEAR_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_FEAR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_TRAP_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_TRAP_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_PARALYSIS_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_PARALYSIS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_BLINDNESS_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_BLINDNESS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_DEAFNESS_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_DEAFNESS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_SLOW_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_SLOW_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_ENTANGLE_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_ENTANGLE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_SILENCE_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_SILENCE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_STUN_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_STUN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_SLEEP_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_SLEEP_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_CHARM_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_CHARM_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_DOMINATE_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_DOMINATE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_CONFUSED_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_CONFUSED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_CURSED_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_CURSED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_DAZED_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_DAZED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_ABILITY_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_ABILITY_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_ATTACK_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_ATTACK_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_DAMAGE_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_DAMAGE_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_DAMAGE_IMMUNITY_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_DAMAGE_IMMUNITY_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_AC_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_AC_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_MOVEMENT_SPEED_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_MOVEMENT_SPEED_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_SAVING_THROW_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_SAVING_THROW_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_SPELL_RESISTANCE_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_SPELL_RESISTANCE_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_SKILL_DECREASE_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_SKILL_DECREASE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_KNOCKDOWN_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_KNOCKDOWN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_NEGATIVE_LEVEL_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_NEGATIVE_LEVEL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_BACKSTAB_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_BACKSTAB_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_CRITICAL_HITS_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_CRITICAL_HITS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_DEATH_MAGIC_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_DEATH_MAGIC_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_IMMUNITY_TYPE_MAX_get___")]
+  public static extern int CNWSEffectListHandler_IMMUNITY_TYPE_MAX_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_VISION_EFFECT_TYPE_BLINDVISION_get___")]
+  public static extern int CNWSEffectListHandler_VISION_EFFECT_TYPE_BLINDVISION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_VISION_EFFECT_TYPE_LOWLIGHTVISION_get___")]
+  public static extern int CNWSEffectListHandler_VISION_EFFECT_TYPE_LOWLIGHTVISION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_VISION_EFFECT_TYPE_DARKVISION_get___")]
+  public static extern int CNWSEffectListHandler_VISION_EFFECT_TYPE_DARKVISION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_VISION_EFFECT_TYPE_ULTRAVISION_get___")]
+  public static extern int CNWSEffectListHandler_VISION_EFFECT_TYPE_ULTRAVISION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_VISION_EFFECT_TYPE_BLIND_get___")]
+  public static extern int CNWSEffectListHandler_VISION_EFFECT_TYPE_BLIND_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_MISS_CHANCE_TYPE_NORMAL_get___")]
+  public static extern int CNWSEffectListHandler_MISS_CHANCE_TYPE_NORMAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_MISS_CHANCE_TYPE_DARKNESS_get___")]
+  public static extern int CNWSEffectListHandler_MISS_CHANCE_TYPE_DARKNESS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_MISS_CHANCE_TYPE_NORMAL_RANGED_get___")]
+  public static extern int CNWSEffectListHandler_MISS_CHANCE_TYPE_NORMAL_RANGED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_MISS_CHANCE_TYPE_NORMAL_MELEE_get___")]
+  public static extern int CNWSEffectListHandler_MISS_CHANCE_TYPE_NORMAL_MELEE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEffectListHandler_VFX_NONE_get___")]
+  public static extern int CNWSEffectListHandler_VFX_NONE_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWSEffectListHandler___")]
   public static extern void delete_CNWSEffectListHandler(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -21868,6 +23230,12 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEncounter_m_bPlayerTriggeredOnly_get___")]
   public static extern int CNWSEncounter_m_bPlayerTriggeredOnly_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEncounter_m_sPowerLookup_set___")]
+  public static extern void CNWSEncounter_m_sPowerLookup_set(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEncounter_m_sPowerLookup_get___")]
+  public static extern global::System.IntPtr CNWSEncounter_m_sPowerLookup_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSEncounter__SWIG_0___")]
   public static extern global::System.IntPtr new_CNWSEncounter__SWIG_0(uint jarg1);
 
@@ -21891,6 +23259,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEncounter_RemoveFromArea___")]
   public static extern void CNWSEncounter_RemoveFromArea(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEncounter_AsNWSEncounter___")]
+  public static extern global::System.IntPtr CNWSEncounter_AsNWSEncounter(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEncounter_GetInActivateArea___")]
   public static extern int CNWSEncounter_GetInActivateArea(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -21946,6 +23317,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEncounter_LineSegmentIntersectActivateArea___")]
   public static extern int CNWSEncounter_LineSegmentIntersectActivateArea(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEncounter_GetFirstName___")]
+  public static extern global::System.IntPtr CNWSEncounter_GetFirstName(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEncounter_AddToActivateAreaList___")]
   public static extern void CNWSEncounter_AddToActivateAreaList(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
@@ -21979,11 +23353,11 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEncounter_TallyEnemyRadiusPoints___")]
   public static extern void CNWSEncounter_TallyEnemyRadiusPoints(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEncounter_GetScriptName___")]
+  public static extern global::System.IntPtr CNWSEncounter_GetScriptName(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEncounter_LoadFractionalCRData___")]
   public static extern void CNWSEncounter_LoadFractionalCRData(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEncounter_GetFirstName___")]
-  public static extern global::System.IntPtr CNWSEncounter_GetFirstName(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSEncounter__Destructor___")]
   public static extern void CNWSEncounter__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -22723,6 +24097,12 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSItem_ReadContainerItemsFromGff___")]
   public static extern void CNWSItem_ReadContainerItemsFromGff(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSItem_GetDescription___")]
+  public static extern global::System.IntPtr CNWSItem_GetDescription(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSItem_GetFirstName___")]
+  public static extern global::System.IntPtr CNWSItem_GetFirstName(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSItem_GetCost__SWIG_0___")]
   public static extern uint CNWSItem_GetCost__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3, int jarg4, int jarg5);
 
@@ -22833,12 +24213,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSItem_CalculatePassiveCost___")]
   public static extern float CNWSItem_CalculatePassiveCost(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSItem_GetFirstName___")]
-  public static extern global::System.IntPtr CNWSItem_GetFirstName(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSItem_GetDescription___")]
-  public static extern global::System.IntPtr CNWSItem_GetDescription(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSItem__Destructor___")]
   public static extern void CNWSItem__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -23070,6 +24444,18 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSJournal__Destructor___")]
   public static extern void CNWSJournal__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_m_nInstance_get___")]
+  public static extern int CNWSMessage_m_nInstance_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_STRREF_AREAPVPSETTINGFULL_get___")]
+  public static extern int CNWSMessage_STRREF_AREAPVPSETTINGFULL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_STRREF_AREAPVPSETTINGPARTY_get___")]
+  public static extern int CNWSMessage_STRREF_AREAPVPSETTINGPARTY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_STRREF_AREAPVPSETTINGNONE_get___")]
+  public static extern int CNWSMessage_STRREF_AREAPVPSETTINGNONE_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSMessage___")]
   public static extern global::System.IntPtr new_CNWSMessage();
@@ -23353,6 +24739,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerArea_Destroyed___")]
   public static extern int CNWSMessage_SendServerToPlayerArea_Destroyed(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint jarg3);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerUpdateAreaNoRestFlag___")]
+  public static extern int CNWSMessage_SendServerToPlayerUpdateAreaNoRestFlag(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, uint jarg3);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerUpdateSkyBox___")]
   public static extern int CNWSMessage_SendServerToPlayerUpdateSkyBox(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, uint jarg3);
 
@@ -23370,6 +24759,21 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerArea_UpdateWind___")]
   public static extern int CNWSMessage_SendServerToPlayerArea_UpdateWind(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, float jarg4, float jarg5, float jarg6);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerArea_SetTile__SWIG_0___")]
+  public static extern int CNWSMessage_SendServerToPlayerArea_SetTile__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint jarg3, global::System.Runtime.InteropServices.HandleRef jarg4, global::System.Runtime.InteropServices.HandleRef jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerArea_SetTile__SWIG_1___")]
+  public static extern int CNWSMessage_SendServerToPlayerArea_SetTile__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerArea_SetTile__SWIG_2___")]
+  public static extern int CNWSMessage_SendServerToPlayerArea_SetTile__SWIG_2(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerArea_AddGrassOverride___")]
+  public static extern int CNWSMessage_SendServerToPlayerArea_AddGrassOverride(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3, global::System.Runtime.InteropServices.HandleRef jarg4, float jarg5, float jarg6, global::System.Runtime.InteropServices.HandleRef jarg7, global::System.Runtime.InteropServices.HandleRef jarg8);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerArea_RemoveGrassOverride___")]
+  public static extern int CNWSMessage_SendServerToPlayerArea_RemoveGrassOverride(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerSetCustomToken___")]
   public static extern int CNWSMessage_SendServerToPlayerSetCustomToken(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, int jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
@@ -23968,6 +25372,12 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerCharacterDownloadFail___")]
   public static extern int CNWSMessage_SendServerToPlayerCharacterDownloadFail(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_GetLocStringServer__SWIG_0___")]
+  public static extern int CNWSMessage_GetLocStringServer__SWIG_0(uint jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4, global::System.IntPtr jarg5, byte jarg6);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_GetLocStringServer__SWIG_1___")]
+  public static extern int CNWSMessage_GetLocStringServer__SWIG_1(uint jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4, global::System.IntPtr jarg5);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerPartyBar_PanelButtonFlash___")]
   public static extern int CNWSMessage_SendServerToPlayerPartyBar_PanelButtonFlash(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, byte jarg3, int jarg4);
 
@@ -24037,6 +25447,15 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_HandlePlayerToServerDevice___")]
   public static extern int CNWSMessage_HandlePlayerToServerDevice(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte jarg3);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerDevice_EchoRequest___")]
+  public static extern int CNWSMessage_SendServerToPlayerDevice_EchoRequest(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.IntPtr jarg3, uint jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerDevice_EchoResponse___")]
+  public static extern int CNWSMessage_SendServerToPlayerDevice_EchoResponse(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.IntPtr jarg3, uint jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerNui_Create___")]
+  public static extern int CNWSMessage_SendServerToPlayerNui_Create(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3, [global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg4, global::System.Runtime.InteropServices.HandleRef jarg5);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerNui_CreateClient___")]
   public static extern int CNWSMessage_SendServerToPlayerNui_CreateClient(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3, [global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg4, global::System.Runtime.InteropServices.HandleRef jarg5);
 
@@ -24045,6 +25464,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerNui_Binds___")]
   public static extern int CNWSMessage_SendServerToPlayerNui_Binds(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_SendServerToPlayerNui_SetLayout___")]
+  public static extern int CNWSMessage_SendServerToPlayerNui_SetLayout(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3, global::System.Runtime.InteropServices.HandleRef jarg4, global::System.Runtime.InteropServices.HandleRef jarg5);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSMessage_HandlePlayerToServerNuiEvent___")]
   public static extern int CNWSMessage_HandlePlayerToServerNuiEvent(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte jarg3);
@@ -24348,9 +25770,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_m_cStartMovie_get___")]
   public static extern global::System.IntPtr CNWSModule_m_cStartMovie_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_m_ScriptVars_set___")]
-  public static extern void CNWSModule_m_ScriptVars_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_m_ScriptVars_get___")]
   public static extern global::System.IntPtr CNWSModule_m_ScriptVars_get(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -25102,6 +26521,54 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_m_pNwnxData_get___")]
   public static extern global::System.IntPtr CNWSModule_m_pNwnxData_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_OBJECT_TYPE_GUI_get___")]
+  public static extern byte CNWSModule_OBJECT_TYPE_GUI_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_OBJECT_TYPE_TILE_get___")]
+  public static extern byte CNWSModule_OBJECT_TYPE_TILE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_OBJECT_TYPE_MODULE_get___")]
+  public static extern byte CNWSModule_OBJECT_TYPE_MODULE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_OBJECT_TYPE_AREA_get___")]
+  public static extern byte CNWSModule_OBJECT_TYPE_AREA_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_OBJECT_TYPE_CREATURE_get___")]
+  public static extern byte CNWSModule_OBJECT_TYPE_CREATURE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_OBJECT_TYPE_ITEM_get___")]
+  public static extern byte CNWSModule_OBJECT_TYPE_ITEM_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_OBJECT_TYPE_TRIGGER_get___")]
+  public static extern byte CNWSModule_OBJECT_TYPE_TRIGGER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_OBJECT_TYPE_PROJECTILE_get___")]
+  public static extern byte CNWSModule_OBJECT_TYPE_PROJECTILE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_OBJECT_TYPE_PLACEABLE_get___")]
+  public static extern byte CNWSModule_OBJECT_TYPE_PLACEABLE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_OBJECT_TYPE_DOOR_get___")]
+  public static extern byte CNWSModule_OBJECT_TYPE_DOOR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_OBJECT_TYPE_AREAOFEFFECTOBJECT_get___")]
+  public static extern byte CNWSModule_OBJECT_TYPE_AREAOFEFFECTOBJECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_OBJECT_TYPE_WAYPOINT_get___")]
+  public static extern byte CNWSModule_OBJECT_TYPE_WAYPOINT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_OBJECT_TYPE_ENCOUNTER_get___")]
+  public static extern byte CNWSModule_OBJECT_TYPE_ENCOUNTER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_OBJECT_TYPE_STORE_get___")]
+  public static extern byte CNWSModule_OBJECT_TYPE_STORE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_OBJECT_TYPE_PORTAL_get___")]
+  public static extern byte CNWSModule_OBJECT_TYPE_PORTAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_OBJECT_TYPE_SOUND_get___")]
+  public static extern byte CNWSModule_OBJECT_TYPE_SOUND_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSModule_SetId___")]
   public static extern void CNWSModule_SetId(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
@@ -25228,24 +26695,6 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObjectActionNode__Destructor___")]
   public static extern void CNWSObjectActionNode__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObjectEventHandler_m_nEventId_set___")]
-  public static extern void CNWSObjectEventHandler_m_nEventId_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObjectEventHandler_m_nEventId_get___")]
-  public static extern uint CNWSObjectEventHandler_m_nEventId_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObjectEventHandler_m_sScriptName_set___")]
-  public static extern void CNWSObjectEventHandler_m_sScriptName_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSObjectEventHandler_m_sScriptName_get___")]
-  public static extern global::System.IntPtr CNWSObjectEventHandler_m_sScriptName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSObjectEventHandler___")]
-  public static extern global::System.IntPtr new_CNWSObjectEventHandler();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWSObjectEventHandler___")]
-  public static extern void delete_CNWSObjectEventHandler(global::System.Runtime.InteropServices.HandleRef jarg1);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPVPEntry_m_oidPC_set___")]
   public static extern void CNWSPVPEntry_m_oidPC_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
@@ -25308,6 +26757,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSPersonalReputation___")]
   public static extern global::System.IntPtr new_CNWSPersonalReputation();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPersonalReputation__OpAssign___")]
+  public static extern global::System.IntPtr CNWSPersonalReputation__OpAssign(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWSPersonalReputation___")]
   public static extern void delete_CNWSPersonalReputation(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -25801,6 +27253,18 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlaceable_AcquireItemsFromObject__SWIG_1___")]
   public static extern uint CNWSPlaceable_AcquireItemsFromObject__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlaceable_GetFirstName___")]
+  public static extern global::System.IntPtr CNWSPlaceable_GetFirstName(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlaceable_GetDescription___")]
+  public static extern global::System.IntPtr CNWSPlaceable_GetDescription(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlaceable_GetScriptName___")]
+  public static extern global::System.IntPtr CNWSPlaceable_GetScriptName(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlaceable_GetDialogResref___")]
+  public static extern global::System.IntPtr CNWSPlaceable_GetDialogResref(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlaceable_OpenInventory___")]
   public static extern void CNWSPlaceable_OpenInventory(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
@@ -25828,6 +27292,12 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlaceable_AIActionCastSpell___")]
   public static extern uint CNWSPlaceable_AIActionCastSpell(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlaceable_GetEffectSpellId___")]
+  public static extern uint CNWSPlaceable_GetEffectSpellId(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlaceable_SetEffectSpellId___")]
+  public static extern void CNWSPlaceable_SetEffectSpellId(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlaceable_GetLightIsOn___")]
   public static extern int CNWSPlaceable_GetLightIsOn(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -25849,44 +27319,8 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlaceable_CalculateActionPoints___")]
   public static extern void CNWSPlaceable_CalculateActionPoints(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlaceable_GetFirstName___")]
-  public static extern global::System.IntPtr CNWSPlaceable_GetFirstName(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlaceable_GetDescription___")]
-  public static extern global::System.IntPtr CNWSPlaceable_GetDescription(global::System.Runtime.InteropServices.HandleRef jarg1);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlaceable__Destructor___")]
   public static extern void CNWSPlaceable__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExponentialSmoother_m_span_set___")]
-  public static extern void ExponentialSmoother_m_span_set(global::System.Runtime.InteropServices.HandleRef jarg1, double jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExponentialSmoother_m_span_get___")]
-  public static extern double ExponentialSmoother_m_span_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExponentialSmoother_m_rate_set___")]
-  public static extern void ExponentialSmoother_m_rate_set(global::System.Runtime.InteropServices.HandleRef jarg1, double jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExponentialSmoother_m_rate_get___")]
-  public static extern double ExponentialSmoother_m_rate_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExponentialSmoother_m_last_set___")]
-  public static extern void ExponentialSmoother_m_last_set(global::System.Runtime.InteropServices.HandleRef jarg1, double jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExponentialSmoother_m_last_get___")]
-  public static extern double ExponentialSmoother_m_last_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExponentialSmoother_m_prev_set___")]
-  public static extern void ExponentialSmoother_m_prev_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExponentialSmoother_m_prev_get___")]
-  public static extern global::System.IntPtr ExponentialSmoother_m_prev_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_ExponentialSmoother___")]
-  public static extern global::System.IntPtr new_ExponentialSmoother();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_ExponentialSmoother___")]
-  public static extern void delete_ExponentialSmoother(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlayer_NuiState_WindowState_m_token_set___")]
   public static extern void CNWSPlayer_NuiState_WindowState_m_token_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
@@ -25931,8 +27365,11 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlayer_NuiState_WindowState_m_userdata_get___")]
   public static extern global::System.IntPtr CNWSPlayer_NuiState_WindowState_m_userdata_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSPlayer_NuiState_WindowState___")]
-  public static extern global::System.IntPtr new_CNWSPlayer_NuiState_WindowState();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSPlayer_NuiState_WindowState__SWIG_0___")]
+  public static extern global::System.IntPtr new_CNWSPlayer_NuiState_WindowState__SWIG_0();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSPlayer_NuiState_WindowState__SWIG_1___")]
+  public static extern global::System.IntPtr new_CNWSPlayer_NuiState_WindowState__SWIG_1(int jarg1, [global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWSPlayer_NuiState_WindowState___")]
   public static extern void delete_CNWSPlayer_NuiState_WindowState(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -26402,17 +27839,17 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlayerCharSheetGUI_m_bForceInitialCharSheetUpdate_get___")]
   public static extern int CNWSPlayerCharSheetGUI_m_bForceInitialCharSheetUpdate_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlayerCharSheetGUI_ComputeCharacterSheetUpdateRequired___")]
-  public static extern uint CNWSPlayerCharSheetGUI_ComputeCharacterSheetUpdateRequired(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlayerCharSheetGUI_SetCreatureDisplayed___")]
-  public static extern void CNWSPlayerCharSheetGUI_SetCreatureDisplayed(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSPlayerCharSheetGUI___")]
   public static extern global::System.IntPtr new_CNWSPlayerCharSheetGUI();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWSPlayerCharSheetGUI___")]
   public static extern void delete_CNWSPlayerCharSheetGUI(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlayerCharSheetGUI_ComputeCharacterSheetUpdateRequired___")]
+  public static extern uint CNWSPlayerCharSheetGUI_ComputeCharacterSheetUpdateRequired(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlayerCharSheetGUI_SetCreatureDisplayed___")]
+  public static extern void CNWSPlayerCharSheetGUI_SetCreatureDisplayed(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlayerContainerGUI_m_oidOpen_set___")]
   public static extern void CNWSPlayerContainerGUI_m_oidOpen_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
@@ -27260,6 +28697,12 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlayerTURD_LoadTURD___")]
   public static extern int CNWSPlayerTURD_LoadTURD(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlayerTURD_GetFirstName___")]
+  public static extern global::System.IntPtr CNWSPlayerTURD_GetFirstName(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlayerTURD_GetLastName___")]
+  public static extern global::System.IntPtr CNWSPlayerTURD_GetLastName(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSPlayerTURD_SetReputation___")]
   public static extern void CNWSPlayerTURD_SetReputation(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
@@ -27428,9 +28871,6 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVar__OpAssign___")]
   public static extern global::System.IntPtr CNWSScriptVar__OpAssign(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVar_Reset___")]
-  public static extern void CNWSScriptVar_Reset(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVar_HasInt___")]
   public static extern bool CNWSScriptVar_HasInt(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -27455,6 +28895,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVar_IsEmpty___")]
   public static extern bool CNWSScriptVar_IsEmpty(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVar_Reset___")]
+  public static extern void CNWSScriptVar_Reset(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWSScriptVar___")]
   public static extern void delete_CNWSScriptVar(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -27469,6 +28912,42 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVarTable_m_pCreature_get___")]
   public static extern global::System.IntPtr CNWSScriptVarTable_m_pCreature_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVarTable_VARTYPE_INTEGER_get___")]
+  public static extern uint CNWSScriptVarTable_VARTYPE_INTEGER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVarTable_VARTYPE_FLOAT_get___")]
+  public static extern uint CNWSScriptVarTable_VARTYPE_FLOAT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVarTable_VARTYPE_STRING_get___")]
+  public static extern uint CNWSScriptVarTable_VARTYPE_STRING_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVarTable_VARTYPE_OBJECT_get___")]
+  public static extern uint CNWSScriptVarTable_VARTYPE_OBJECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVarTable_VARTYPE_LOCATION_get___")]
+  public static extern uint CNWSScriptVarTable_VARTYPE_LOCATION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVarTable_VARTYPE_CSWY_get___")]
+  public static extern uint CNWSScriptVarTable_VARTYPE_CSWY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVarTable_VARTYPE_JSON_get___")]
+  public static extern uint CNWSScriptVarTable_VARTYPE_JSON_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVarTable_MatchIndex___")]
+  public static extern global::System.IntPtr CNWSScriptVarTable_MatchIndex(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint jarg3, int jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVarTable_DeleteIndex___")]
+  public static extern void CNWSScriptVarTable_DeleteIndex(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSScriptVarTable__SWIG_0___")]
+  public static extern global::System.IntPtr new_CNWSScriptVarTable__SWIG_0();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSScriptVarTable__SWIG_1___")]
+  public static extern global::System.IntPtr new_CNWSScriptVarTable__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVarTable__OpAssign___")]
+  public static extern global::System.IntPtr CNWSScriptVarTable__OpAssign(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVarTable_GetInt___")]
   public static extern int CNWSScriptVarTable_GetInt(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -27541,15 +29020,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVarTable_SaveVarTable___")]
   public static extern void CNWSScriptVarTable_SaveVarTable(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVarTable_MatchIndex___")]
-  public static extern global::System.IntPtr CNWSScriptVarTable_MatchIndex(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint jarg3, int jarg4);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSScriptVarTable_DeleteIndex___")]
-  public static extern void CNWSScriptVarTable_DeleteIndex(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSScriptVarTable___")]
-  public static extern global::System.IntPtr new_CNWSScriptVarTable();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWSScriptVarTable___")]
   public static extern void delete_CNWSScriptVarTable(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -27718,6 +29188,12 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSSoundObject_GetPeopleInSoundRange___")]
   public static extern global::System.IntPtr CNWSSoundObject_GetPeopleInSoundRange(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSSoundObject_SendToAllPlayersInArea___")]
+  public static extern void CNWSSoundObject_SendToAllPlayersInArea(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSSoundObject_DestroyForAllPlayersInArea___")]
+  public static extern void CNWSSoundObject_DestroyForAllPlayersInArea(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSSoundObject__Destructor___")]
   public static extern void CNWSSoundObject__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -27944,6 +29420,24 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSStore_m_lstWillOnlyBuy_get___")]
   public static extern global::System.IntPtr CNWSStore_m_lstWillOnlyBuy_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSStore_INVENTORY_ARMOUR_LIST_get___")]
+  public static extern int CNWSStore_INVENTORY_ARMOUR_LIST_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSStore_INVENTORY_MISC_LIST_get___")]
+  public static extern int CNWSStore_INVENTORY_MISC_LIST_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSStore_INVENTORY_POTIONS_LIST_get___")]
+  public static extern int CNWSStore_INVENTORY_POTIONS_LIST_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSStore_INVENTORY_RINGS_LIST_get___")]
+  public static extern int CNWSStore_INVENTORY_RINGS_LIST_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSStore_INVENTORY_WEAPONS_LIST_get___")]
+  public static extern int CNWSStore_INVENTORY_WEAPONS_LIST_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSStore_INVENTORY_MAX_LISTS_get___")]
+  public static extern int CNWSStore_INVENTORY_MAX_LISTS_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSStore__SWIG_0___")]
   public static extern global::System.IntPtr new_CNWSStore__SWIG_0(uint jarg1);
 
@@ -27985,6 +29479,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSStore_EventHandler___")]
   public static extern void CNWSStore_EventHandler(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint jarg3, global::System.IntPtr jarg4, uint jarg5, uint jarg6);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSStore_GetScriptName___")]
+  public static extern global::System.IntPtr CNWSStore_GetScriptName(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSStore_GetIsRestrictedBuyItem___")]
   public static extern int CNWSStore_GetIsRestrictedBuyItem(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
@@ -28214,6 +29711,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSTransition_m_oidCachedTransitionTarget_get___")]
   public static extern uint CNWSTransition_m_oidCachedTransitionTarget_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSTransition___")]
+  public static extern global::System.IntPtr new_CNWSTransition();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSTransition_LookupTarget___")]
   public static extern global::System.IntPtr CNWSTransition_LookupTarget(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -28234,9 +29734,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSTransition_SaveToGff___")]
   public static extern void CNWSTransition_SaveToGff(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWSTransition___")]
-  public static extern global::System.IntPtr new_CNWSTransition();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWSTransition___")]
   public static extern void delete_CNWSTransition(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -28748,6 +30245,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandApplyEffectOnObject___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandApplyEffectOnObject(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandAreaGrassManagement___")]
+  public static extern int CNWSVirtualMachineCommands_ExecuteCommandAreaGrassManagement(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandAreaManagement___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandAreaManagement(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
 
@@ -28943,6 +30443,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandEffectDisappearAppear___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandEffectDisappearAppear(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandEffectEnemyAttackBonus___")]
+  public static extern int CNWSVirtualMachineCommands_ExecuteCommandEffectEnemyAttackBonus(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandEffectEthereal___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandEffectEthereal(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
 
@@ -29132,6 +30635,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandGetAreaLightDirection___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandGetAreaLightDirection(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandGetAreaNoRestFlag___")]
+  public static extern int CNWSVirtualMachineCommands_ExecuteCommandGetAreaNoRestFlag(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandGetAreaSize___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandGetAreaSize(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
 
@@ -29140,6 +30646,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandGetAssociateType___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandGetAssociateType(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandGetAttacksPerRound___")]
+  public static extern int CNWSVirtualMachineCommands_ExecuteCommandGetAttacksPerRound(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandGetAttackTarget___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandGetAttackTarget(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
@@ -29164,6 +30673,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandGetBlockingDoor___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandGetBlockingDoor(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandGetBodyBag___")]
+  public static extern int CNWSVirtualMachineCommands_ExecuteCommandGetBodyBag(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandGetCalendarYear___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandGetCalendarYear(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
@@ -29470,6 +30982,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandGetIsDay___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandGetIsDay(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandGetIsDestroyableInformation___")]
+  public static extern int CNWSVirtualMachineCommands_ExecuteCommandGetIsDestroyableInformation(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandGetIsDoorActionPossible___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandGetIsDoorActionPossible(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
@@ -29782,6 +31297,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandGetPlayerBuildInfoStr___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandGetPlayerBuildInfoStr(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandGetPlayerLatency___")]
+  public static extern int CNWSVirtualMachineCommands_ExecuteCommandGetPlayerLatency(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandGetPCLevellingUp___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandGetPCLevellingUp(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
@@ -30161,6 +31679,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandResistSpell___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandResistSpell(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandResistSpellVariants___")]
+  public static extern int CNWSVirtualMachineCommands_ExecuteCommandResistSpellVariants(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandResMan___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandResMan(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
 
@@ -30188,6 +31709,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandSendMessageToPCByStrRef___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandSendMessageToPCByStrRef(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandSetAge___")]
+  public static extern int CNWSVirtualMachineCommands_ExecuteCommandSetAge(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandSetAILevel___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandSetAILevel(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
 
@@ -30196,6 +31720,12 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandSetAreaLightDirection___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandSetAreaLightDirection(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandSetAreaNoRestFlag___")]
+  public static extern int CNWSVirtualMachineCommands_ExecuteCommandSetAreaNoRestFlag(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandSetAreaTileBorderDisabled___")]
+  public static extern int CNWSVirtualMachineCommands_ExecuteCommandSetAreaTileBorderDisabled(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandSetAreaTransitionBMP___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandSetAreaTransitionBMP(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
@@ -30208,6 +31738,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandSetBaseAttackBonus___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandSetBaseAttackBonus(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandSetBodyBag___")]
+  public static extern int CNWSVirtualMachineCommands_ExecuteCommandSetBodyBag(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSVirtualMachineCommands_ExecuteCommandSetCalendar___")]
   public static extern int CNWSVirtualMachineCommands_ExecuteCommandSetCalendar(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
@@ -31727,6 +33260,12 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTileSurfaceMesh_m_pcIntraTileGenSuccessorsLocalInfo_get___")]
   public static extern global::System.IntPtr CNWTileSurfaceMesh_m_pcIntraTileGenSuccessorsLocalInfo_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTileSurfaceMesh_m_nLOSMaterials_set___")]
+  public static extern void CNWTileSurfaceMesh_m_nLOSMaterials_set(long jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTileSurfaceMesh_m_nLOSMaterials_get___")]
+  public static extern long CNWTileSurfaceMesh_m_nLOSMaterials_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWTileSurfaceMesh___")]
   public static extern global::System.IntPtr new_CNWTileSurfaceMesh();
 
@@ -31892,6 +33431,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTileSurfaceMesh_TestLineForWalkableOnTile__SWIG_1___")]
   public static extern int CNWTileSurfaceMesh_TestLineForWalkableOnTile__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2, float jarg3, float jarg4, float jarg5, float* jarg6, float* jarg7, global::System.Runtime.InteropServices.HandleRef jarg8, global::System.Runtime.InteropServices.HandleRef jarg9);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTileSurfaceMesh_GetLOSMaterials___")]
+  public static extern long CNWTileSurfaceMesh_GetLOSMaterials();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTileSurfaceMesh_PolyHit___")]
   public static extern int CNWTileSurfaceMesh_PolyHit(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3, global::System.Runtime.InteropServices.HandleRef jarg4, global::System.Runtime.InteropServices.HandleRef jarg5, global::System.Runtime.InteropServices.HandleRef jarg6, float jarg7, global::System.Runtime.InteropServices.HandleRef jarg8);
 
@@ -31972,6 +33514,12 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTileSurfaceMeshHashTableEntry_m_fRecentAttemptedDepth_get___")]
   public static extern float CNWTileSurfaceMeshHashTableEntry_m_fRecentAttemptedDepth_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTileSurfaceMeshHashTableEntry_HASH_TABLE_SIZE_get___")]
+  public static extern int CNWTileSurfaceMeshHashTableEntry_HASH_TABLE_SIZE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWTileSurfaceMeshHashTableEntry_HASH_TABLE_MASK_get___")]
+  public static extern int CNWTileSurfaceMeshHashTableEntry_HASH_TABLE_MASK_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWTileSurfaceMeshHashTableEntry___")]
   public static extern global::System.IntPtr new_CNWTileSurfaceMeshHashTableEntry();
@@ -32159,6 +33707,45 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWVisibilityNode___")]
   public static extern void delete_CNWVisibilityNode(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetAddress_m_addr_set___")]
+  public static extern void CNetAddress_m_addr_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetAddress_m_addr_get___")]
+  public static extern global::System.IntPtr CNetAddress_m_addr_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNetAddress__SWIG_0___")]
+  public static extern global::System.IntPtr new_CNetAddress__SWIG_0();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNetAddress__SWIG_1___")]
+  public static extern global::System.IntPtr new_CNetAddress__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetAddress_ToNetworkByteOrder___")]
+  public static extern uint CNetAddress_ToNetworkByteOrder(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNetAddress___")]
+  public static extern void delete_CNetAddress(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetConnectionId_INVALID_get___")]
+  public static extern global::System.IntPtr CNetConnectionId_INVALID_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetConnectionId_MASTERSERVER_get___")]
+  public static extern global::System.IntPtr CNetConnectionId_MASTERSERVER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetConnectionId_BROADCAST_get___")]
+  public static extern global::System.IntPtr CNetConnectionId_BROADCAST_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetConnectionId_SINGLEPLAYER_get___")]
+  public static extern global::System.IntPtr CNetConnectionId_SINGLEPLAYER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNetConnectionId__SWIG_0___")]
+  public static extern global::System.IntPtr new_CNetConnectionId__SWIG_0();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNetConnectionId__SWIG_1___")]
+  public static extern global::System.IntPtr new_CNetConnectionId__SWIG_1(uint jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNetConnectionId___")]
+  public static extern void delete_CNetConnectionId(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_m_nInstance_get___")]
   public static extern int CNetLayer_m_nInstance_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -32167,6 +33754,147 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_m_pcNetLayerInternal_get___")]
   public static extern global::System.IntPtr CNetLayer_m_pcNetLayerInternal_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_PERMISSION_UNKNOWN_get___")]
+  public static extern uint CNetLayer_PERMISSION_UNKNOWN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_SEND_LOW_PRIORITY_get___")]
+  public static extern uint CNetLayer_SEND_LOW_PRIORITY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_SEND_FLUSH_CACHE_get___")]
+  public static extern uint CNetLayer_SEND_FLUSH_CACHE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_SEND_COMPRESSED_DATA_get___")]
+  public static extern uint CNetLayer_SEND_COMPRESSED_DATA_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_SEND_COMPRESSED_BY_NETLAYER_get___")]
+  public static extern uint CNetLayer_SEND_COMPRESSED_BY_NETLAYER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_SEND_SINGLE_RECIPIENT_get___")]
+  public static extern uint CNetLayer_SEND_SINGLE_RECIPIENT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_MAX_PLAYERS_get___")]
+  public static extern uint CNetLayer_MAX_PLAYERS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_DEFAULT_PLAYERS_get___")]
+  public static extern uint CNetLayer_DEFAULT_PLAYERS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_PLAYERID_INVALIDID_get___")]
+  public static extern uint CNetLayer_PLAYERID_INVALIDID_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_PLAYERID_ALL_CLIENTS_get___")]
+  public static extern uint CNetLayer_PLAYERID_ALL_CLIENTS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_PLAYERID_SERVER_get___")]
+  public static extern uint CNetLayer_PLAYERID_SERVER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_PLAYERID_ALL_PLAYERS_get___")]
+  public static extern uint CNetLayer_PLAYERID_ALL_PLAYERS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_PLAYERID_ALL_GAMEMASTERS_get___")]
+  public static extern uint CNetLayer_PLAYERID_ALL_GAMEMASTERS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_PLAYERID_ALL_SERVERADMINS_get___")]
+  public static extern uint CNetLayer_PLAYERID_ALL_SERVERADMINS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_APPLICATION_CLIENT_get___")]
+  public static extern uint CNetLayer_APPLICATION_CLIENT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_APPLICATION_SERVER_get___")]
+  public static extern uint CNetLayer_APPLICATION_SERVER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_UNKNOWN_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_UNKNOWN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_SERVER_VERSIONMISMATCH_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_SERVER_VERSIONMISMATCH_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_PASSWORD_INCORRECT_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_PASSWORD_INCORRECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_SERVER_NOT_MULTIPLAYER_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_SERVER_NOT_MULTIPLAYER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_SERVER_FULL_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_SERVER_FULL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_PLAYER_NAME_IN_USE_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_PLAYER_NAME_IN_USE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_PLAYER_NAME_REFUSED_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_PLAYER_NAME_REFUSED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_REPLY_TIMEOUT_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_REPLY_TIMEOUT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_CD_KEY_IN_USE_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_CD_KEY_IN_USE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_BANNED_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_BANNED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_EXPANSION_PACK_WRONG_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_EXPANSION_PACK_WRONG_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_CDKEY_UNAUTHORIZED_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_CDKEY_UNAUTHORIZED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_DM_CONNECTION_REFUSED_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_DM_CONNECTION_REFUSED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_ADMIN_CONNECTION_REFUSED_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_ADMIN_CONNECTION_REFUSED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_LANGUAGE_VERSIONMISMATCH_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_LANGUAGE_VERSIONMISMATCH_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_MASTERSERVER_CD_IN_USE_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_MASTERSERVER_CD_IN_USE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_LOGIN_DENIED_MASTERSERVER_NOT_RESPONDING_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_LOGIN_DENIED_MASTERSERVER_NOT_RESPONDING_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_DEFAULT_PLAYER_NAME_MISSING_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_DEFAULT_PLAYER_NAME_MISSING_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECT_ERR_CRYPTO_HANDSHAKE_FAILED_get___")]
+  public static extern byte CNetLayer_CONNECT_ERR_CRYPTO_HANDSHAKE_FAILED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECTTYPE_PLAYER_get___")]
+  public static extern byte CNetLayer_CONNECTTYPE_PLAYER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECTTYPE_GAMEMASTER_get___")]
+  public static extern byte CNetLayer_CONNECTTYPE_GAMEMASTER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECTTYPE_SERVERADMIN_get___")]
+  public static extern byte CNetLayer_CONNECTTYPE_SERVERADMIN_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_CONNECTTYPE_FAILEDPASSWORD_get___")]
+  public static extern byte CNetLayer_CONNECTTYPE_FAILEDPASSWORD_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_DEFAULT_UDP_SERVER_PORT_get___")]
+  public static extern uint CNetLayer_DEFAULT_UDP_SERVER_PORT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_UDP_SERVER_PORT_ENUMERATION_START_get___")]
+  public static extern uint CNetLayer_UDP_SERVER_PORT_ENUMERATION_START_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_UDP_SERVER_PORT_ENUMERATION_END_get___")]
+  public static extern uint CNetLayer_UDP_SERVER_PORT_ENUMERATION_END_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_ADDRESS_TRANSLATION_PENDING_get___")]
+  public static extern uint CNetLayer_ADDRESS_TRANSLATION_PENDING_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_ENUMERATE_SESSIONS_SECTION_FAVORITES_get___")]
+  public static extern uint CNetLayer_ENUMERATE_SESSIONS_SECTION_FAVORITES_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_ENUMERATE_SESSIONS_SECTION_HISTORY_get___")]
+  public static extern uint CNetLayer_ENUMERATE_SESSIONS_SECTION_HISTORY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_ENUMERATE_SESSIONS_SECTION_INTERNET_get___")]
+  public static extern uint CNetLayer_ENUMERATE_SESSIONS_SECTION_INTERNET_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_ENUMERATE_SESSIONS_SECTION_BUDDIES_get___")]
+  public static extern uint CNetLayer_ENUMERATE_SESSIONS_SECTION_BUDDIES_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNetLayer___")]
   public static extern global::System.IntPtr new_CNetLayer(int jarg1);
@@ -32266,6 +33994,30 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_EndAddressTranslation___")]
   public static extern void CNetLayer_EndAddressTranslation(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_StartEnumerateSessions__SWIG_0___")]
+  public static extern int CNetLayer_StartEnumerateSessions__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, uint* jarg2, int jarg3, global::System.Runtime.InteropServices.HandleRef jarg4, int jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_StartEnumerateSessions__SWIG_1___")]
+  public static extern int CNetLayer_StartEnumerateSessions__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, uint* jarg2, int jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_StartEnumerateSessions__SWIG_2___")]
+  public static extern int CNetLayer_StartEnumerateSessions__SWIG_2(global::System.Runtime.InteropServices.HandleRef jarg1, uint* jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_StartEnumerateSessions__SWIG_3___")]
+  public static extern int CNetLayer_StartEnumerateSessions__SWIG_3(global::System.Runtime.InteropServices.HandleRef jarg1, uint* jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_StartEnumerateSessions__SWIG_4___")]
+  public static extern int CNetLayer_StartEnumerateSessions__SWIG_4(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, int jarg3, global::System.Runtime.InteropServices.HandleRef jarg4, int jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_StartEnumerateSessions__SWIG_5___")]
+  public static extern int CNetLayer_StartEnumerateSessions__SWIG_5(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, int jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_StartEnumerateSessions__SWIG_6___")]
+  public static extern int CNetLayer_StartEnumerateSessions__SWIG_6(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_StartEnumerateSessions__SWIG_7___")]
+  public static extern int CNetLayer_StartEnumerateSessions__SWIG_7(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_StartEnumerateSessionsSection___")]
   public static extern int CNetLayer_StartEnumerateSessionsSection(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
@@ -32375,6 +34127,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_UpdateStatusLoop___")]
   public static extern int CNetLayer_UpdateStatusLoop(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_GetPlayerAddressData___")]
+  public static extern global::System.IntPtr CNetLayer_GetPlayerAddressData(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_StoreMessage___")]
   public static extern void CNetLayer_StoreMessage(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2, uint jarg3);
 
@@ -32389,6 +34144,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_GetServerNetworkAddress___")]
   public static extern global::System.IntPtr CNetLayer_GetServerNetworkAddress(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_SetCurrentMasterServerInternetAddress___")]
+  public static extern void CNetLayer_SetCurrentMasterServerInternetAddress(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_ShutDownClientInterfaceWithReason__SWIG_0___")]
   public static extern void CNetLayer_ShutDownClientInterfaceWithReason__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
@@ -32430,7 +34188,7 @@ public unsafe class NWNXLibPINVOKE {
   public static extern int CNetLayer_GetEnumerateSpecificOverRelay(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_SetEnumerateSpecificOverRelay___")]
-  public static extern void CNetLayer_SetEnumerateSpecificOverRelay(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, global::System.IntPtr jarg3);
+  public static extern void CNetLayer_SetEnumerateSpecificOverRelay(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, byte* jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer_GetRouterPortMapDescription___")]
   public static extern global::System.IntPtr CNetLayer_GetRouterPortMapDescription(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -32440,6 +34198,942 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayer__Destructor___")]
   public static extern void CNetLayer__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_IntendedConnectionData_m_nConnectionType_set___")]
+  public static extern void CNetLayerInternal_IntendedConnectionData_m_nConnectionType_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_IntendedConnectionData_m_nConnectionType_get___")]
+  public static extern byte CNetLayerInternal_IntendedConnectionData_m_nConnectionType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_IntendedConnectionData_m_nPlayerLanguage_set___")]
+  public static extern void CNetLayerInternal_IntendedConnectionData_m_nPlayerLanguage_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_IntendedConnectionData_m_nPlayerLanguage_get___")]
+  public static extern int CNetLayerInternal_IntendedConnectionData_m_nPlayerLanguage_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_IntendedConnectionData_m_sPlayerName_set___")]
+  public static extern void CNetLayerInternal_IntendedConnectionData_m_sPlayerName_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_IntendedConnectionData_m_sPlayerName_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_IntendedConnectionData_m_sPlayerName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_IntendedConnectionData_m_sCDKey_set___")]
+  public static extern void CNetLayerInternal_IntendedConnectionData_m_sCDKey_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_IntendedConnectionData_m_sCDKey_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_IntendedConnectionData_m_sCDKey_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_IntendedConnectionData_m_sLegacyCDKey_set___")]
+  public static extern void CNetLayerInternal_IntendedConnectionData_m_sLegacyCDKey_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_IntendedConnectionData_m_sLegacyCDKey_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_IntendedConnectionData_m_sLegacyCDKey_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNetLayerInternal_IntendedConnectionData___")]
+  public static extern global::System.IntPtr new_CNetLayerInternal_IntendedConnectionData();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNetLayerInternal_IntendedConnectionData___")]
+  public static extern void delete_CNetLayerInternal_IntendedConnectionData(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nInstance_get___")]
+  public static extern int CNetLayerInternal_m_nInstance_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pConnectData_set___")]
+  public static extern void CNetLayerInternal_m_pConnectData_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pConnectData_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_pConnectData_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_sConnectExpectCryptoPublicKeyBase64_set___")]
+  public static extern void CNetLayerInternal_m_sConnectExpectCryptoPublicKeyBase64_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_sConnectExpectCryptoPublicKeyBase64_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_sConnectExpectCryptoPublicKeyBase64_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pcExoApp_set___")]
+  public static extern void CNetLayerInternal_m_pcExoApp_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pcExoApp_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_pcExoApp_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pcExoNet_set___")]
+  public static extern void CNetLayerInternal_m_pcExoNet_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pcExoNet_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_pcExoNet_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bInitialized_set___")]
+  public static extern void CNetLayerInternal_m_bInitialized_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bInitialized_get___")]
+  public static extern int CNetLayerInternal_m_bInitialized_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_aWindows_set___")]
+  public static extern void CNetLayerInternal_m_aWindows_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_aWindows_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_aWindows_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pcPlayerInfo_set___")]
+  public static extern void CNetLayerInternal_m_pcPlayerInfo_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pcPlayerInfo_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_pcPlayerInfo_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pebFrameStorage_set___")]
+  public static extern void CNetLayerInternal_m_pebFrameStorage_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pebFrameStorage_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_pebFrameStorage_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pCompressBuffer_set___")]
+  public static extern void CNetLayerInternal_m_pCompressBuffer_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pCompressBuffer_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_pCompressBuffer_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pDecompressBuffer_set___")]
+  public static extern void CNetLayerInternal_m_pDecompressBuffer_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pDecompressBuffer_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_pDecompressBuffer_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nCRC32_set___")]
+  public static extern void CNetLayerInternal_m_nCRC32_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nCRC32_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_nCRC32_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pPacketizeBuffer_set___")]
+  public static extern void CNetLayerInternal_m_pPacketizeBuffer_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pPacketizeBuffer_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_pPacketizeBuffer_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bServerMode_set___")]
+  public static extern void CNetLayerInternal_m_bServerMode_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bServerMode_get___")]
+  public static extern int CNetLayerInternal_m_bServerMode_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_sSessionName_set___")]
+  public static extern void CNetLayerInternal_m_sSessionName_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_sSessionName_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_sSessionName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_sPlayerPassword_set___")]
+  public static extern void CNetLayerInternal_m_sPlayerPassword_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_sPlayerPassword_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_sPlayerPassword_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_sGameMasterPassword_set___")]
+  public static extern void CNetLayerInternal_m_sGameMasterPassword_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_sGameMasterPassword_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_sGameMasterPassword_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_sServerAdminPassword_set___")]
+  public static extern void CNetLayerInternal_m_sServerAdminPassword_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_sServerAdminPassword_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_sServerAdminPassword_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nSessionMaxPlayers_set___")]
+  public static extern void CNetLayerInternal_m_nSessionMaxPlayers_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nSessionMaxPlayers_get___")]
+  public static extern uint CNetLayerInternal_m_nSessionMaxPlayers_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bEnumerateSessions_set___")]
+  public static extern void CNetLayerInternal_m_bEnumerateSessions_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bEnumerateSessions_get___")]
+  public static extern int CNetLayerInternal_m_bEnumerateSessions_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bEnumerateSpecific_set___")]
+  public static extern void CNetLayerInternal_m_bEnumerateSpecific_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bEnumerateSpecific_get___")]
+  public static extern int CNetLayerInternal_m_bEnumerateSpecific_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bEnumerateSpecificOverRelay_set___")]
+  public static extern void CNetLayerInternal_m_bEnumerateSpecificOverRelay_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bEnumerateSpecificOverRelay_get___")]
+  public static extern int CNetLayerInternal_m_bEnumerateSpecificOverRelay_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pEnumerateSpecificOverRelayToken_set___")]
+  public static extern void CNetLayerInternal_m_pEnumerateSpecificOverRelayToken_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pEnumerateSpecificOverRelayToken_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_pEnumerateSpecificOverRelayToken_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bEnumerateLocal_set___")]
+  public static extern void CNetLayerInternal_m_bEnumerateLocal_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bEnumerateLocal_get___")]
+  public static extern int CNetLayerInternal_m_bEnumerateLocal_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nLastEnumerateSessions_set___")]
+  public static extern void CNetLayerInternal_m_nLastEnumerateSessions_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nLastEnumerateSessions_get___")]
+  public static extern uint CNetLayerInternal_m_nLastEnumerateSessions_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nLastEnumerateSessionsList_set___")]
+  public static extern void CNetLayerInternal_m_nLastEnumerateSessionsList_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nLastEnumerateSessionsList_get___")]
+  public static extern uint CNetLayerInternal_m_nLastEnumerateSessionsList_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nLastPurgeConnections_set___")]
+  public static extern void CNetLayerInternal_m_nLastPurgeConnections_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nLastPurgeConnections_get___")]
+  public static extern uint CNetLayerInternal_m_nLastPurgeConnections_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bEnumerateSessionsPerFrame_set___")]
+  public static extern void CNetLayerInternal_m_bEnumerateSessionsPerFrame_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bEnumerateSessionsPerFrame_get___")]
+  public static extern int CNetLayerInternal_m_bEnumerateSessionsPerFrame_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pcSessionInfo_set___")]
+  public static extern void CNetLayerInternal_m_pcSessionInfo_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_pcSessionInfo_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_pcSessionInfo_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nMaxSessionCnt_set___")]
+  public static extern void CNetLayerInternal_m_nMaxSessionCnt_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nMaxSessionCnt_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_nMaxSessionCnt_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nSessionInfoSize_set___")]
+  public static extern void CNetLayerInternal_m_nSessionInfoSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nSessionInfoSize_get___")]
+  public static extern uint CNetLayerInternal_m_nSessionInfoSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nSessionInfoSectionSize_set___")]
+  public static extern void CNetLayerInternal_m_nSessionInfoSectionSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nSessionInfoSectionSize_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_nSessionInfoSectionSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bSessionInfoChanged_set___")]
+  public static extern void CNetLayerInternal_m_bSessionInfoChanged_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bSessionInfoChanged_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_bSessionInfoChanged_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bConnected_set___")]
+  public static extern void CNetLayerInternal_m_bConnected_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bConnected_get___")]
+  public static extern int CNetLayerInternal_m_bConnected_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nServerBuildVersion_set___")]
+  public static extern void CNetLayerInternal_m_nServerBuildVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nServerBuildVersion_get___")]
+  public static extern int CNetLayerInternal_m_nServerBuildVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nServerPatchRevision_set___")]
+  public static extern void CNetLayerInternal_m_nServerPatchRevision_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nServerPatchRevision_get___")]
+  public static extern int CNetLayerInternal_m_nServerPatchRevision_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nServerPatchPostfix_set___")]
+  public static extern void CNetLayerInternal_m_nServerPatchPostfix_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nServerPatchPostfix_get___")]
+  public static extern int CNetLayerInternal_m_nServerPatchPostfix_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bConnectToSession_set___")]
+  public static extern void CNetLayerInternal_m_bConnectToSession_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bConnectToSession_get___")]
+  public static extern int CNetLayerInternal_m_bConnectToSession_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_sConnectPassword_set___")]
+  public static extern void CNetLayerInternal_m_sConnectPassword_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_sConnectPassword_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_sConnectPassword_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nConnectType_set___")]
+  public static extern void CNetLayerInternal_m_nConnectType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nConnectType_get___")]
+  public static extern uint CNetLayerInternal_m_nConnectType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bConnectReplyReceived_set___")]
+  public static extern void CNetLayerInternal_m_bConnectReplyReceived_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bConnectReplyReceived_get___")]
+  public static extern int CNetLayerInternal_m_bConnectReplyReceived_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bConnectReplyValue_set___")]
+  public static extern void CNetLayerInternal_m_bConnectReplyValue_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bConnectReplyValue_get___")]
+  public static extern int CNetLayerInternal_m_bConnectReplyValue_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nConnectReplyErrorCode_set___")]
+  public static extern void CNetLayerInternal_m_nConnectReplyErrorCode_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nConnectReplyErrorCode_get___")]
+  public static extern uint CNetLayerInternal_m_nConnectReplyErrorCode_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nConnectConnectionId_set___")]
+  public static extern void CNetLayerInternal_m_nConnectConnectionId_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nConnectConnectionId_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_nConnectConnectionId_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nConnectTimeout_set___")]
+  public static extern void CNetLayerInternal_m_nConnectTimeout_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nConnectTimeout_get___")]
+  public static extern uint CNetLayerInternal_m_nConnectTimeout_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nServerWindow_set___")]
+  public static extern void CNetLayerInternal_m_nServerWindow_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nServerWindow_get___")]
+  public static extern uint CNetLayerInternal_m_nServerWindow_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nClientPermittedPlayer_set___")]
+  public static extern void CNetLayerInternal_m_nClientPermittedPlayer_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nClientPermittedPlayer_get___")]
+  public static extern uint CNetLayerInternal_m_nClientPermittedPlayer_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nClientPermittedGameMaster_set___")]
+  public static extern void CNetLayerInternal_m_nClientPermittedGameMaster_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nClientPermittedGameMaster_get___")]
+  public static extern uint CNetLayerInternal_m_nClientPermittedGameMaster_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nClientPermittedServerAdmin_set___")]
+  public static extern void CNetLayerInternal_m_nClientPermittedServerAdmin_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nClientPermittedServerAdmin_get___")]
+  public static extern uint CNetLayerInternal_m_nClientPermittedServerAdmin_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_lBadPasswordAttempts_set___")]
+  public static extern void CNetLayerInternal_m_lBadPasswordAttempts_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_lBadPasswordAttempts_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_lBadPasswordAttempts_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nDisconnectStrref_set___")]
+  public static extern void CNetLayerInternal_m_nDisconnectStrref_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nDisconnectStrref_get___")]
+  public static extern uint CNetLayerInternal_m_nDisconnectStrref_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_sDisconnectReason_set___")]
+  public static extern void CNetLayerInternal_m_sDisconnectReason_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_sDisconnectReason_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_sDisconnectReason_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nFavListSize_set___")]
+  public static extern void CNetLayerInternal_m_nFavListSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nFavListSize_get___")]
+  public static extern uint CNetLayerInternal_m_nFavListSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_asFavList_set___")]
+  public static extern void CNetLayerInternal_m_asFavList_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_asFavList_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_asFavList_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nFavListEnumerated_set___")]
+  public static extern void CNetLayerInternal_m_nFavListEnumerated_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nFavListEnumerated_get___")]
+  public static extern uint CNetLayerInternal_m_nFavListEnumerated_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nFavListFramesToNextEnumeration_set___")]
+  public static extern void CNetLayerInternal_m_nFavListFramesToNextEnumeration_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nFavListFramesToNextEnumeration_get___")]
+  public static extern uint CNetLayerInternal_m_nFavListFramesToNextEnumeration_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nHistListSize_set___")]
+  public static extern void CNetLayerInternal_m_nHistListSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nHistListSize_get___")]
+  public static extern uint CNetLayerInternal_m_nHistListSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_asHistList_set___")]
+  public static extern void CNetLayerInternal_m_asHistList_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_asHistList_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_asHistList_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nHistListEnumerated_set___")]
+  public static extern void CNetLayerInternal_m_nHistListEnumerated_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nHistListEnumerated_get___")]
+  public static extern uint CNetLayerInternal_m_nHistListEnumerated_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nHistListFramesToNextEnumeration_set___")]
+  public static extern void CNetLayerInternal_m_nHistListFramesToNextEnumeration_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nHistListFramesToNextEnumeration_get___")]
+  public static extern uint CNetLayerInternal_m_nHistListFramesToNextEnumeration_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nBuddyListSize_set___")]
+  public static extern void CNetLayerInternal_m_nBuddyListSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nBuddyListSize_get___")]
+  public static extern uint CNetLayerInternal_m_nBuddyListSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_asBuddyList_set___")]
+  public static extern void CNetLayerInternal_m_asBuddyList_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_asBuddyList_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_asBuddyList_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nBuddyListEnumerated_set___")]
+  public static extern void CNetLayerInternal_m_nBuddyListEnumerated_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nBuddyListEnumerated_get___")]
+  public static extern uint CNetLayerInternal_m_nBuddyListEnumerated_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nBuddyListFramesToNextEnumeration_set___")]
+  public static extern void CNetLayerInternal_m_nBuddyListFramesToNextEnumeration_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nBuddyListFramesToNextEnumeration_get___")]
+  public static extern uint CNetLayerInternal_m_nBuddyListFramesToNextEnumeration_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nInternetListSize_set___")]
+  public static extern void CNetLayerInternal_m_nInternetListSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nInternetListSize_get___")]
+  public static extern uint CNetLayerInternal_m_nInternetListSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_asInternetList_set___")]
+  public static extern void CNetLayerInternal_m_asInternetList_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_asInternetList_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_asInternetList_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nInternetListEnumerated_set___")]
+  public static extern void CNetLayerInternal_m_nInternetListEnumerated_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nInternetListEnumerated_get___")]
+  public static extern uint CNetLayerInternal_m_nInternetListEnumerated_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nInternetListFramesToNextEnumeration_set___")]
+  public static extern void CNetLayerInternal_m_nInternetListFramesToNextEnumeration_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nInternetListFramesToNextEnumeration_get___")]
+  public static extern uint CNetLayerInternal_m_nInternetListFramesToNextEnumeration_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nMaxSlidingWindow_set___")]
+  public static extern void CNetLayerInternal_m_nMaxSlidingWindow_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nMaxSlidingWindow_get___")]
+  public static extern uint CNetLayerInternal_m_nMaxSlidingWindow_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_sMstServerPassword_set___")]
+  public static extern void CNetLayerInternal_m_sMstServerPassword_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_sMstServerPassword_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_sMstServerPassword_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nSinglePlayerSlidingWindow_set___")]
+  public static extern void CNetLayerInternal_m_nSinglePlayerSlidingWindow_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nSinglePlayerSlidingWindow_get___")]
+  public static extern uint CNetLayerInternal_m_nSinglePlayerSlidingWindow_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nLanguage_set___")]
+  public static extern void CNetLayerInternal_m_nLanguage_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_nLanguage_get___")]
+  public static extern int CNetLayerInternal_m_nLanguage_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bAnyWindowHasQueuedMessages_set___")]
+  public static extern void CNetLayerInternal_m_bAnyWindowHasQueuedMessages_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bAnyWindowHasQueuedMessages_get___")]
+  public static extern int CNetLayerInternal_m_bAnyWindowHasQueuedMessages_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bDisallowLoginWhileMasterServerIsNotResponding_set___")]
+  public static extern void CNetLayerInternal_m_bDisallowLoginWhileMasterServerIsNotResponding_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bDisallowLoginWhileMasterServerIsNotResponding_get___")]
+  public static extern int CNetLayerInternal_m_bDisallowLoginWhileMasterServerIsNotResponding_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bValidateLoginWhileMasterServerIsNotResponding_set___")]
+  public static extern void CNetLayerInternal_m_bValidateLoginWhileMasterServerIsNotResponding_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_bValidateLoginWhileMasterServerIsNotResponding_get___")]
+  public static extern int CNetLayerInternal_m_bValidateLoginWhileMasterServerIsNotResponding_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_cSpecificInternetAddress_set___")]
+  public static extern void CNetLayerInternal_m_cSpecificInternetAddress_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_m_cSpecificInternetAddress_get___")]
+  public static extern global::System.IntPtr CNetLayerInternal_m_cSpecificInternetAddress_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_COMPRESS_BUFFERSIZE_get___")]
+  public static extern uint CNetLayerInternal_COMPRESS_BUFFERSIZE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_MESSAGE_MINIMUM_COMPRESS_SIZE_get___")]
+  public static extern uint CNetLayerInternal_MESSAGE_MINIMUM_COMPRESS_SIZE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_MESSAGE_COMPRESSION_LEVEL_get___")]
+  public static extern uint CNetLayerInternal_MESSAGE_COMPRESSION_LEVEL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_ENUM_SESSIONS_INTERVAL_get___")]
+  public static extern uint CNetLayerInternal_ENUM_SESSIONS_INTERVAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_ENUM_SESSIONS_LIST_INTERVAL_get___")]
+  public static extern uint CNetLayerInternal_ENUM_SESSIONS_LIST_INTERVAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_PURGE_CONNECTIONS_INTERVAL_get___")]
+  public static extern uint CNetLayerInternal_PURGE_CONNECTIONS_INTERVAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_CONNECTION_PENDING_get___")]
+  public static extern uint CNetLayerInternal_CONNECTION_PENDING_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SLIDING_WINDOW_INVALIDID_get___")]
+  public static extern uint CNetLayerInternal_SLIDING_WINDOW_INVALIDID_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_TIME_PURGE_ADDRESSES_get___")]
+  public static extern uint CNetLayerInternal_TIME_PURGE_ADDRESSES_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_AUTH_REASON_MSTSERVER_get___")]
+  public static extern byte CNetLayerInternal_AUTH_REASON_MSTSERVER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNetLayerInternal___")]
+  public static extern global::System.IntPtr new_CNetLayerInternal(int jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNetLayerInternal___")]
+  public static extern void delete_CNetLayerInternal(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_Initialize___")]
+  public static extern int CNetLayerInternal_Initialize(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetExoApp___")]
+  public static extern global::System.IntPtr CNetLayerInternal_GetExoApp(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_ShutDown___")]
+  public static extern int CNetLayerInternal_ShutDown(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_StartUDP___")]
+  public static extern int CNetLayerInternal_StartUDP(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_EndUDP___")]
+  public static extern int CNetLayerInternal_EndUDP(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SetServerLanguage___")]
+  public static extern void CNetLayerInternal_SetServerLanguage(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_StartServerMode___")]
+  public static extern int CNetLayerInternal_StartServerMode(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetPasswordRequired___")]
+  public static extern int CNetLayerInternal_GetPasswordRequired(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetPlayerPassword___")]
+  public static extern global::System.IntPtr CNetLayerInternal_GetPlayerPassword(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SetPlayerPassword___")]
+  public static extern int CNetLayerInternal_SetPlayerPassword(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetGameMasterPassword___")]
+  public static extern global::System.IntPtr CNetLayerInternal_GetGameMasterPassword(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SetGameMasterPassword___")]
+  public static extern int CNetLayerInternal_SetGameMasterPassword(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetServerAdminPassword___")]
+  public static extern global::System.IntPtr CNetLayerInternal_GetServerAdminPassword(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SetServerAdminPassword___")]
+  public static extern int CNetLayerInternal_SetServerAdminPassword(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_EndServerMode___")]
+  public static extern int CNetLayerInternal_EndServerMode(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetServerConnected___")]
+  public static extern int CNetLayerInternal_GetServerConnected(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetPlayerAddress__SWIG_0___")]
+  public static extern global::System.IntPtr CNetLayerInternal_GetPlayerAddress__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetPlayerAddress__SWIG_1___")]
+  public static extern global::System.IntPtr CNetLayerInternal_GetPlayerAddress__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetPlayerAddressRelayed___")]
+  public static extern int CNetLayerInternal_GetPlayerAddressRelayed(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_DisconnectPlayer__SWIG_0___")]
+  public static extern int CNetLayerInternal_DisconnectPlayer__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint jarg3, int jarg4, int jarg5, global::System.Runtime.InteropServices.HandleRef jarg6);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_DisconnectPlayer__SWIG_1___")]
+  public static extern int CNetLayerInternal_DisconnectPlayer__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint jarg3, int jarg4, int jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_DisconnectPlayer__SWIG_2___")]
+  public static extern int CNetLayerInternal_DisconnectPlayer__SWIG_2(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint jarg3, int jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_DisconnectPlayer__SWIG_3___")]
+  public static extern int CNetLayerInternal_DisconnectPlayer__SWIG_3(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_DisconnectPlayer__SWIG_4___")]
+  public static extern int CNetLayerInternal_DisconnectPlayer__SWIG_4(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_StartAddressTranslation___")]
+  public static extern void CNetLayerInternal_StartAddressTranslation(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetAddressTranslationResult___")]
+  public static extern int CNetLayerInternal_GetAddressTranslationResult(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_EndAddressTranslation___")]
+  public static extern void CNetLayerInternal_EndAddressTranslation(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_StartEnumerateSessions___")]
+  public static extern int CNetLayerInternal_StartEnumerateSessions(global::System.Runtime.InteropServices.HandleRef jarg1, uint* jarg2, int jarg3, global::System.Runtime.InteropServices.HandleRef jarg4, int jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_StartEnumerateSessionsSection___")]
+  public static extern int CNetLayerInternal_StartEnumerateSessionsSection(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_EndEnumerateSessionsSection___")]
+  public static extern int CNetLayerInternal_EndEnumerateSessionsSection(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_EnumerateSessionsLoop___")]
+  public static extern int CNetLayerInternal_EnumerateSessionsLoop(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetSessionSectionStart___")]
+  public static extern uint CNetLayerInternal_GetSessionSectionStart(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetSessionSection___")]
+  public static extern uint CNetLayerInternal_GetSessionSection(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_ResetEnumerateSessionsList___")]
+  public static extern void CNetLayerInternal_ResetEnumerateSessionsList(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendBNESDirectMessageToAddress___")]
+  public static extern int CNetLayerInternal_SendBNESDirectMessageToAddress(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_EnumerateSessionsList___")]
+  public static extern uint CNetLayerInternal_EnumerateSessionsList(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_EndEnumerateSessions___")]
+  public static extern int CNetLayerInternal_EndEnumerateSessions(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_CleanUpEnumerateSpecific___")]
+  public static extern void CNetLayerInternal_CleanUpEnumerateSpecific(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SetupConnectIdentity___")]
+  public static extern void CNetLayerInternal_SetupConnectIdentity(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3, uint jarg4, global::System.Runtime.InteropServices.HandleRef jarg5, global::System.Runtime.InteropServices.HandleRef jarg6);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_StartConnectToSession___")]
+  public static extern int CNetLayerInternal_StartConnectToSession(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4, global::System.Runtime.InteropServices.HandleRef jarg5, uint jarg6, uint jarg7, global::System.Runtime.InteropServices.HandleRef jarg8, global::System.Runtime.InteropServices.HandleRef jarg9, global::System.Runtime.InteropServices.HandleRef jarg10);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_RequestExtendedServerInfo__SWIG_0___")]
+  public static extern int CNetLayerInternal_RequestExtendedServerInfo__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, int jarg3, int jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_RequestExtendedServerInfo__SWIG_1___")]
+  public static extern int CNetLayerInternal_RequestExtendedServerInfo__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_RequestExtendedServerInfo__SWIG_2___")]
+  public static extern int CNetLayerInternal_RequestExtendedServerInfo__SWIG_2(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_StartPing___")]
+  public static extern int CNetLayerInternal_StartPing(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_EndPing___")]
+  public static extern int CNetLayerInternal_EndPing(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetSessionInfo___")]
+  public static extern global::System.IntPtr CNetLayerInternal_GetSessionInfo(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_EndConnectToSession___")]
+  public static extern int CNetLayerInternal_EndConnectToSession(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetConnectionError___")]
+  public static extern uint CNetLayerInternal_GetConnectionError(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetLocalPrivileges___")]
+  public static extern uint CNetLayerInternal_GetLocalPrivileges(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_DisconnectFromSession___")]
+  public static extern int CNetLayerInternal_DisconnectFromSession(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_DropConnectionToServer___")]
+  public static extern int CNetLayerInternal_DropConnectionToServer(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_IsConnectedToLocalhost___")]
+  public static extern int CNetLayerInternal_IsConnectedToLocalhost(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SetPlayerConnected___")]
+  public static extern void CNetLayerInternal_SetPlayerConnected(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendMessageToPlayer___")]
+  public static extern int CNetLayerInternal_SendMessageToPlayer(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, byte* jarg3, uint jarg4, uint jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_ProcessReceivedFrames__SWIG_0___")]
+  public static extern void CNetLayerInternal_ProcessReceivedFrames__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_ProcessReceivedFrames__SWIG_1___")]
+  public static extern void CNetLayerInternal_ProcessReceivedFrames__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_UpdateStatusLoop___")]
+  public static extern int CNetLayerInternal_UpdateStatusLoop(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_UncompressMessage___")]
+  public static extern int CNetLayerInternal_UncompressMessage(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, byte* jarg3, uint jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_NonWindowMessages___")]
+  public static extern int CNetLayerInternal_NonWindowMessages(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte* jarg3, uint jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendBNDMMessage__SWIG_0___")]
+  public static extern void CNetLayerInternal_SendBNDMMessage__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendBNDMMessage__SWIG_1___")]
+  public static extern void CNetLayerInternal_SendBNDMMessage__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendBNDPMessage__SWIG_0___")]
+  public static extern void CNetLayerInternal_SendBNDPMessage__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendBNDPMessage__SWIG_1___")]
+  public static extern void CNetLayerInternal_SendBNDPMessage__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendBNDPMessage__SWIG_2___")]
+  public static extern void CNetLayerInternal_SendBNDPMessage__SWIG_2(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendBNKAnyMessage___")]
+  public static extern int CNetLayerInternal_SendBNKAnyMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3, byte* jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNK1Message___")]
+  public static extern int CNetLayerInternal_HandleBNK1Message(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNK2Message___")]
+  public static extern int CNetLayerInternal_HandleBNK2Message(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNK3Message___")]
+  public static extern int CNetLayerInternal_HandleBNK3Message(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNK4Message___")]
+  public static extern int CNetLayerInternal_HandleBNK4Message(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNK0Message___")]
+  public static extern int CNetLayerInternal_HandleBNK0Message(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendBNCSMessage___")]
+  public static extern int CNetLayerInternal_SendBNCSMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte jarg3, int jarg4, global::System.Runtime.InteropServices.HandleRef jarg5, global::System.Runtime.InteropServices.HandleRef jarg6, global::System.Runtime.InteropServices.HandleRef jarg7);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNCSMessage___")]
+  public static extern int CNetLayerInternal_HandleBNCSMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendBNCRMessage__SWIG_0___")]
+  public static extern int CNetLayerInternal_SendBNCRMessage__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte jarg3, uint jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendBNCRMessage__SWIG_1___")]
+  public static extern int CNetLayerInternal_SendBNCRMessage__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNCRMessage___")]
+  public static extern int CNetLayerInternal_HandleBNCRMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendBNVSMessage__SWIG_0___")]
+  public static extern int CNetLayerInternal_SendBNVSMessage__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendBNVSMessage__SWIG_1___")]
+  public static extern int CNetLayerInternal_SendBNVSMessage__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNVSMessage___")]
+  public static extern int CNetLayerInternal_HandleBNVSMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendBNVRMessage___")]
+  public static extern int CNetLayerInternal_SendBNVRMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNVRMessage___")]
+  public static extern int CNetLayerInternal_HandleBNVRMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNESMessage___")]
+  public static extern int CNetLayerInternal_HandleBNESMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNERMessage___")]
+  public static extern int CNetLayerInternal_HandleBNERMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNXIMessage___")]
+  public static extern int CNetLayerInternal_HandleBNXIMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNXRMessage___")]
+  public static extern int CNetLayerInternal_HandleBNXRMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendBNLMMessage___")]
+  public static extern int CNetLayerInternal_SendBNLMMessage(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNLMMessage___")]
+  public static extern int CNetLayerInternal_HandleBNLMMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNLRMessage___")]
+  public static extern int CNetLayerInternal_HandleBNLRMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendBNDSMessage___")]
+  public static extern int CNetLayerInternal_SendBNDSMessage(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNDSMessage___")]
+  public static extern int CNetLayerInternal_HandleBNDSMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNDRMessage___")]
+  public static extern int CNetLayerInternal_HandleBNDRMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNDMMessage___")]
+  public static extern int CNetLayerInternal_HandleBNDMMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_HandleBNDPMessage___")]
+  public static extern int CNetLayerInternal_HandleBNDPMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_ConnectionIdToSlidingWindow___")]
+  public static extern int CNetLayerInternal_ConnectionIdToSlidingWindow(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint* jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_PlayerIdToSlidingWindow___")]
+  public static extern int CNetLayerInternal_PlayerIdToSlidingWindow(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint* jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_PlayerIdToConnectionId___")]
+  public static extern int CNetLayerInternal_PlayerIdToConnectionId(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SetSlidingWindow___")]
+  public static extern int CNetLayerInternal_SetSlidingWindow(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint* jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendMessageToAddress___")]
+  public static extern int CNetLayerInternal_SendMessageToAddress(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte* jarg3, uint jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_PurgeConnections___")]
+  public static extern int CNetLayerInternal_PurgeConnections(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetServerNetworkAddress___")]
+  public static extern global::System.IntPtr CNetLayerInternal_GetServerNetworkAddress(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetServerPlayerCount___")]
+  public static extern uint CNetLayerInternal_GetServerPlayerCount(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_FindPlayerName___")]
+  public static extern int CNetLayerInternal_FindPlayerName(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetWindowSendIdByReceiveId___")]
+  public static extern int CNetLayerInternal_GetWindowSendIdByReceiveId(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SetCurrentMasterServerInternetAddress___")]
+  public static extern void CNetLayerInternal_SetCurrentMasterServerInternetAddress(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_ShutDownClientInterfaceWithReason__SWIG_0___")]
+  public static extern void CNetLayerInternal_ShutDownClientInterfaceWithReason__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_ShutDownClientInterfaceWithReason__SWIG_1___")]
+  public static extern void CNetLayerInternal_ShutDownClientInterfaceWithReason__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_CRCBuildTable___")]
+  public static extern void CNetLayerInternal_CRCBuildTable(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_CRCBlock___")]
+  public static extern uint CNetLayerInternal_CRCBlock(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2, uint jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_CRCEncodeFrame___")]
+  public static extern void CNetLayerInternal_CRCEncodeFrame(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2, uint jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_CRCVerifyFrame___")]
+  public static extern int CNetLayerInternal_CRCVerifyFrame(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2, uint jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_PlacePacketInSendQueues___")]
+  public static extern int CNetLayerInternal_PlacePacketInSendQueues(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, int jarg3, byte* jarg4, uint jarg5, int jarg6);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_ConnectToSessionLoop___")]
+  public static extern uint CNetLayerInternal_ConnectToSessionLoop(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_PacketizeSendMessageToPlayer___")]
+  public static extern int CNetLayerInternal_PacketizeSendMessageToPlayer(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, byte* jarg3, uint jarg4, uint jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_PacketizeSmallMessageToPlayer___")]
+  public static extern int CNetLayerInternal_PacketizeSmallMessageToPlayer(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, byte* jarg3, uint jarg4, uint jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SetSessionInfoChanged___")]
+  public static extern void CNetLayerInternal_SetSessionInfoChanged(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_ClearSessionInfoChanged___")]
+  public static extern void CNetLayerInternal_ClearSessionInfoChanged(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetSessionMaxPlayers___")]
+  public static extern uint CNetLayerInternal_GetSessionMaxPlayers(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SetSessionMaxPlayers___")]
+  public static extern void CNetLayerInternal_SetSessionMaxPlayers(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetSessionName___")]
+  public static extern global::System.IntPtr CNetLayerInternal_GetSessionName(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SetSessionName___")]
+  public static extern void CNetLayerInternal_SetSessionName(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetUDPPort___")]
+  public static extern uint CNetLayerInternal_GetUDPPort(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetPlayerAddressData___")]
+  public static extern global::System.IntPtr CNetLayerInternal_GetPlayerAddressData(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SetNetworkAddressData__SWIG_0___")]
+  public static extern global::System.IntPtr CNetLayerInternal_SetNetworkAddressData__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3, byte* jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SetNetworkAddressData__SWIG_1___")]
+  public static extern global::System.IntPtr CNetLayerInternal_SetNetworkAddressData__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SetNetworkAddressData__SWIG_2___")]
+  public static extern global::System.IntPtr CNetLayerInternal_SetNetworkAddressData__SWIG_2(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendDirectMessage___")]
+  public static extern int CNetLayerInternal_SendDirectMessage(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte* jarg3, uint jarg4, uint jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_StoreMessage___")]
+  public static extern void CNetLayerInternal_StoreMessage(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2, uint jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_OpenStandardConnection___")]
+  public static extern int CNetLayerInternal_OpenStandardConnection(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetMessageFromStandardConnection___")]
+  public static extern int CNetLayerInternal_GetMessageFromStandardConnection(global::System.Runtime.InteropServices.HandleRef jarg1, int* jarg2, global::System.IntPtr jarg3, int* jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SendMessageToStandardConnection___")]
+  public static extern int CNetLayerInternal_SendMessageToStandardConnection(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, byte* jarg3, int jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_CloseStandardConnection___")]
+  public static extern int CNetLayerInternal_CloseStandardConnection(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_ValidatePlayerAgainstLastSuccessfulLogin___")]
+  public static extern int CNetLayerInternal_ValidatePlayerAgainstLastSuccessfulLogin(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetRouterPortMapDescription___")]
+  public static extern global::System.IntPtr CNetLayerInternal_GetRouterPortMapDescription(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetAdvertisedNWSyncData___")]
+  public static extern global::System.IntPtr CNetLayerInternal_GetAdvertisedNWSyncData(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_ServerSatisfiesBuild___")]
+  public static extern int CNetLayerInternal_ServerSatisfiesBuild(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3, int jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_CheckMasterServerTimeouts___")]
+  public static extern void CNetLayerInternal_CheckMasterServerTimeouts(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_SetSteamLobbyMetaData___")]
+  public static extern void CNetLayerInternal_SetSteamLobbyMetaData(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerInternal_GetSessionSectionSize___")]
+  public static extern uint CNetLayerInternal_GetSessionSectionSize(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerPlayerCDKeyInfo_sPublic_set___")]
   public static extern void CNetLayerPlayerCDKeyInfo_sPublic_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -32621,6 +35315,12 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerPlayerInfo_m_sCommitHash_get___")]
   public static extern global::System.IntPtr CNetLayerPlayerInfo_m_sCommitHash_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerPlayerInfo_MAX_BUFFER_LENGTH_get___")]
+  public static extern int CNetLayerPlayerInfo_MAX_BUFFER_LENGTH_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerPlayerInfo_MASTER_SERVER_TIMEOUT_get___")]
+  public static extern uint CNetLayerPlayerInfo_MASTER_SERVER_TIMEOUT_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNetLayerPlayerInfo___")]
   public static extern global::System.IntPtr new_CNetLayerPlayerInfo();
 
@@ -32738,6 +35438,12 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerSessionInfo_m_nwsyncData_get___")]
   public static extern global::System.IntPtr CNetLayerSessionInfo_m_nwsyncData_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerSessionInfo_m_sAdvancedVersionString_set___")]
+  public static extern void CNetLayerSessionInfo_m_sAdvancedVersionString_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerSessionInfo_m_sAdvancedVersionString_get___")]
+  public static extern global::System.IntPtr CNetLayerSessionInfo_m_sAdvancedVersionString_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNetLayerSessionInfo___")]
   public static extern global::System.IntPtr new_CNetLayerSessionInfo();
 
@@ -32781,10 +35487,10 @@ public unsafe class NWNXLibPINVOKE {
   public static extern uint CNetLayerWindow_m_nPlayerId_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerWindow_m_nConnectionId_set___")]
-  public static extern void CNetLayerWindow_m_nConnectionId_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  public static extern void CNetLayerWindow_m_nConnectionId_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerWindow_m_nConnectionId_get___")]
-  public static extern uint CNetLayerWindow_m_nConnectionId_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  public static extern global::System.IntPtr CNetLayerWindow_m_nConnectionId_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerWindow_m_nAckExpected_set___")]
   public static extern void CNetLayerWindow_m_nAckExpected_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
@@ -33026,6 +35732,39 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerWindow_m_pDecompressionStream_get___")]
   public static extern global::System.IntPtr CNetLayerWindow_m_pDecompressionStream_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerWindow_MAX_SEQUENCE_get___")]
+  public static extern uint CNetLayerWindow_MAX_SEQUENCE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerWindow_NUM_BUFFERS_get___")]
+  public static extern uint CNetLayerWindow_NUM_BUFFERS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerWindow_MAX_TIMEOUT_LOWRES_COUNT_get___")]
+  public static extern uint CNetLayerWindow_MAX_TIMEOUT_LOWRES_COUNT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerWindow_DEFAULT_ACK_TIMEOUT_get___")]
+  public static extern uint CNetLayerWindow_DEFAULT_ACK_TIMEOUT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerWindow_DEFAULT_FAUX_NAGLE_TIMEOUT_get___")]
+  public static extern uint CNetLayerWindow_DEFAULT_FAUX_NAGLE_TIMEOUT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerWindow_DEFAULT_PACKET_TIMEOUT_get___")]
+  public static extern uint CNetLayerWindow_DEFAULT_PACKET_TIMEOUT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerWindow_DEFAULT_PLAYER_TIMEOUT_get___")]
+  public static extern uint CNetLayerWindow_DEFAULT_PLAYER_TIMEOUT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerWindow_PACKETS_TIMEDOUT_BEFORE_CUT_get___")]
+  public static extern uint CNetLayerWindow_PACKETS_TIMEDOUT_BEFORE_CUT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerWindow_PACKETS_SENT_BEFORE_DOUBLE_get___")]
+  public static extern uint CNetLayerWindow_PACKETS_SENT_BEFORE_DOUBLE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerWindow_FAUX_NAGLE_SIZE_FIRST_SPLIT_get___")]
+  public static extern uint CNetLayerWindow_FAUX_NAGLE_SIZE_FIRST_SPLIT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerWindow_FAUX_NAGLE_SIZE_SECOND_SPLIT_get___")]
+  public static extern uint CNetLayerWindow_FAUX_NAGLE_SIZE_SECOND_SPLIT_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNetLayerWindow___")]
   public static extern global::System.IntPtr new_CNetLayerWindow();
 
@@ -33103,6 +35842,36 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetLayerWindow__Destructor___")]
   public static extern void CNetLayerWindow__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetPeer_m_address_set___")]
+  public static extern void CNetPeer_m_address_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetPeer_m_address_get___")]
+  public static extern global::System.IntPtr CNetPeer_m_address_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNetPeer__SWIG_0___")]
+  public static extern global::System.IntPtr new_CNetPeer__SWIG_0();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNetPeer__SWIG_1___")]
+  public static extern global::System.IntPtr new_CNetPeer__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNetPeer___")]
+  public static extern void delete_CNetPeer(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetPort_m_port_set___")]
+  public static extern void CNetPort_m_port_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetPort_m_port_get___")]
+  public static extern ushort CNetPort_m_port_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNetPort___")]
+  public static extern global::System.IntPtr new_CNetPort();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetPort_ToNetworkByteOrder___")]
+  public static extern ushort CNetPort_ToNetworkByteOrder(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNetPort___")]
+  public static extern void delete_CNetPort(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CPathfindInfoIntraTileSuccessors_fXTransit_set___")]
   public static extern void CPathfindInfoIntraTileSuccessors_fXTransit_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
@@ -34016,6 +36785,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CRes2DA__Destructor___")]
   public static extern void CRes2DA__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CResARE___")]
+  public static extern global::System.IntPtr new_CResARE();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CResARE___")]
   public static extern void delete_CResARE(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -34211,23 +36983,8 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CResGFFStruct___")]
   public static extern void delete_CResGFFStruct(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGenericFileHeader_m_nFileType_set___")]
-  public static extern void CResGenericFileHeader_m_nFileType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGenericFileHeader_m_nFileType_get___")]
-  public static extern uint CResGenericFileHeader_m_nFileType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGenericFileHeader_m_nVersion_set___")]
-  public static extern void CResGenericFileHeader_m_nVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResGenericFileHeader_m_nVersion_get___")]
-  public static extern uint CResGenericFileHeader_m_nVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CResGenericFileHeader___")]
-  public static extern global::System.IntPtr new_CResGenericFileHeader();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CResGenericFileHeader___")]
-  public static extern void delete_CResGenericFileHeader(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CResIFO___")]
+  public static extern global::System.IntPtr new_CResIFO();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CResIFO___")]
   public static extern void delete_CResIFO(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -34493,14 +37250,17 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResRef_GetLength___")]
   public static extern byte CResRef_GetLength(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResRef_size___")]
+  public static extern uint CResRef_size(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResRef_c_str___")]
+  public static extern byte* CResRef_c_str(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResRef_InitFromCharArray__SWIG_0___")]
   public static extern void CResRef_InitFromCharArray__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2, int jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResRef_InitFromCharArray__SWIG_1___")]
   public static extern void CResRef_InitFromCharArray__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CResRef__SWIG_5___")]
-  public static extern global::System.IntPtr new_CResRef__SWIG_5(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CResRef___")]
   public static extern void delete_CResRef(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -34573,48 +37333,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResSET__Destructor___")]
   public static extern void CResSET__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStructHeader_m_nType_set___")]
-  public static extern void CResStructHeader_m_nType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStructHeader_m_nType_get___")]
-  public static extern uint CResStructHeader_m_nType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStructHeader_m_nFields_set___")]
-  public static extern void CResStructHeader_m_nFields_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStructHeader_m_nFields_get___")]
-  public static extern uint CResStructHeader_m_nFields_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CResStructHeader___")]
-  public static extern global::System.IntPtr new_CResStructHeader();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CResStructHeader___")]
-  public static extern void delete_CResStructHeader(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStructLookUp_m_nType_set___")]
-  public static extern void CResStructLookUp_m_nType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStructLookUp_m_nType_get___")]
-  public static extern uint CResStructLookUp_m_nType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStructLookUp_m_nSize_set___")]
-  public static extern void CResStructLookUp_m_nSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStructLookUp_m_nSize_get___")]
-  public static extern uint CResStructLookUp_m_nSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStructLookUp_m_nOffset_set___")]
-  public static extern void CResStructLookUp_m_nOffset_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CResStructLookUp_m_nOffset_get___")]
-  public static extern uint CResStructLookUp_m_nOffset_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CResStructLookUp___")]
-  public static extern global::System.IntPtr new_CResStructLookUp();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CResStructLookUp___")]
-  public static extern void delete_CResStructLookUp(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CResTLK___")]
   public static extern global::System.IntPtr new_CResTLK();
@@ -34702,60 +37420,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CResetOption___")]
   public static extern void delete_CResetOption(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CSCRIPTCOMPILER_OPTIMIZE_DEAD_FUNCTIONS_get___")]
-  public static extern int CSCRIPTCOMPILER_OPTIMIZE_DEAD_FUNCTIONS_get();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CSCRIPTCOMPILER_OPTIMIZE_MELD_INSTRUCTIONS_get___")]
-  public static extern int CSCRIPTCOMPILER_OPTIMIZE_MELD_INSTRUCTIONS_get();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CSCRIPTCOMPILER_OPTIMIZE_DEAD_BRANCHES_get___")]
-  public static extern int CSCRIPTCOMPILER_OPTIMIZE_DEAD_BRANCHES_get();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CSCRIPTCOMPILER_OPTIMIZE_NOTHING_get___")]
-  public static extern int CSCRIPTCOMPILER_OPTIMIZE_NOTHING_get();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CSCRIPTCOMPILER_OPTIMIZE_SAFE_get___")]
-  public static extern int CSCRIPTCOMPILER_OPTIMIZE_SAFE_get();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CSCRIPTCOMPILER_OPTIMIZE_AGGRESSIVE_get___")]
-  public static extern int CSCRIPTCOMPILER_OPTIMIZE_AGGRESSIVE_get();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CSCRIPTCOMPILER_OPTIMIZE_EXPERIMENTAL_get___")]
-  public static extern int CSCRIPTCOMPILER_OPTIMIZE_EXPERIMENTAL_get();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CScriptCompilerAPI___")]
-  public static extern global::System.IntPtr new_CScriptCompilerAPI();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompilerAPI_ResManUpdateResourceDirectory_set___")]
-  public static extern void CScriptCompilerAPI_ResManUpdateResourceDirectory_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompilerAPI_ResManUpdateResourceDirectory_get___")]
-  public static extern global::System.IntPtr CScriptCompilerAPI_ResManUpdateResourceDirectory_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompilerAPI_ResManWriteToFile_set___")]
-  public static extern void CScriptCompilerAPI_ResManWriteToFile_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompilerAPI_ResManWriteToFile_get___")]
-  public static extern global::System.IntPtr CScriptCompilerAPI_ResManWriteToFile_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompilerAPI_ResManLoadScriptSourceFile_set___")]
-  public static extern void CScriptCompilerAPI_ResManLoadScriptSourceFile_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompilerAPI_ResManLoadScriptSourceFile_get___")]
-  public static extern global::System.IntPtr CScriptCompilerAPI_ResManLoadScriptSourceFile_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompilerAPI_TlkResolve_set___")]
-  public static extern void CScriptCompilerAPI_TlkResolve_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompilerAPI_TlkResolve_get___")]
-  public static extern global::System.IntPtr CScriptCompilerAPI_TlkResolve_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CScriptCompilerAPI___")]
-  public static extern void delete_CScriptCompilerAPI(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_MakeDefaultAPI___")]
-  public static extern global::System.IntPtr CScriptCompiler_MakeDefaultAPI();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_m_cAPI_set___")]
   public static extern void CScriptCompiler_m_cAPI_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -35585,6 +38249,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_m_nCapturedErrorStrRef_get___")]
   public static extern uint CScriptCompiler_m_nCapturedErrorStrRef_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_MakeDefaultAPI___")]
+  public static extern global::System.IntPtr CScriptCompiler_MakeDefaultAPI();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CScriptCompiler__SWIG_0___")]
   public static extern global::System.IntPtr new_CScriptCompiler__SWIG_0(ushort jarg1, ushort jarg2, ushort jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
 
@@ -35602,6 +38269,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_SetGenerateDebuggerOutput___")]
   public static extern void CScriptCompiler_SetGenerateDebuggerOutput(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_SetOptimizationFlags___")]
+  public static extern void CScriptCompiler_SetOptimizationFlags(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_SetAutomaticCleanUpAfterCompiles___")]
   public static extern void CScriptCompiler_SetAutomaticCleanUpAfterCompiles(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
@@ -35629,6 +38299,12 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_ClearCompiledScriptCode___")]
   public static extern void CScriptCompiler_ClearCompiledScriptCode(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_WriteFinalCodeToFile___")]
+  public static extern int CScriptCompiler_WriteFinalCodeToFile(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_WriteDebuggerOutputToFile___")]
+  public static extern int CScriptCompiler_WriteDebuggerOutputToFile(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_Initialize___")]
   public static extern void CScriptCompiler_Initialize(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -35816,11 +38492,11 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_WriteByteSwap32___")]
   public static extern void CScriptCompiler_WriteByteSwap32(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2, int jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_ReadByteSwap32___")]
-  public static extern int CScriptCompiler_ReadByteSwap32(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_ReadByteSwap16___")]
   public static extern short CScriptCompiler_ReadByteSwap16(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_ReadByteSwap32___")]
+  public static extern int CScriptCompiler_ReadByteSwap32(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_EmitInstruction__SWIG_0___")]
   public static extern byte* CScriptCompiler_EmitInstruction__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2, byte jarg3, int jarg4);
@@ -35864,14 +38540,8 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_GenerateFinalCodeFromParseTree___")]
   public static extern int CScriptCompiler_GenerateFinalCodeFromParseTree(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_WriteFinalCodeToFile___")]
-  public static extern int CScriptCompiler_WriteFinalCodeToFile(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_GenerateDebuggerTypeAbbreviation___")]
   public static extern global::System.IntPtr CScriptCompiler_GenerateDebuggerTypeAbbreviation(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_WriteDebuggerOutputToFile___")]
-  public static extern int CScriptCompiler_WriteDebuggerOutputToFile(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_HashManagerAdd___")]
   public static extern uint CScriptCompiler_HashManagerAdd(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint jarg3);
@@ -35999,14 +38669,38 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_WriteResolvedOutput___")]
   public static extern int CScriptCompiler_WriteResolvedOutput(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_SetOptimizationFlags___")]
-  public static extern void CScriptCompiler_SetOptimizationFlags(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler_GetOptimizationFlags___")]
-  public static extern uint CScriptCompiler_GetOptimizationFlags(global::System.Runtime.InteropServices.HandleRef jarg1);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompiler__Destructor___")]
   public static extern void CScriptCompiler__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompilerAPI_ResManUpdateResourceDirectory_set___")]
+  public static extern void CScriptCompilerAPI_ResManUpdateResourceDirectory_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompilerAPI_ResManUpdateResourceDirectory_get___")]
+  public static extern global::System.IntPtr CScriptCompilerAPI_ResManUpdateResourceDirectory_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompilerAPI_ResManWriteToFile_set___")]
+  public static extern void CScriptCompilerAPI_ResManWriteToFile_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompilerAPI_ResManWriteToFile_get___")]
+  public static extern global::System.IntPtr CScriptCompilerAPI_ResManWriteToFile_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompilerAPI_ResManLoadScriptSourceFile_set___")]
+  public static extern void CScriptCompilerAPI_ResManLoadScriptSourceFile_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompilerAPI_ResManLoadScriptSourceFile_get___")]
+  public static extern global::System.IntPtr CScriptCompilerAPI_ResManLoadScriptSourceFile_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompilerAPI_TlkResolve_set___")]
+  public static extern void CScriptCompilerAPI_TlkResolve_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompilerAPI_TlkResolve_get___")]
+  public static extern global::System.IntPtr CScriptCompilerAPI_TlkResolve_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CScriptCompilerAPI___")]
+  public static extern global::System.IntPtr new_CScriptCompilerAPI();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CScriptCompilerAPI___")]
+  public static extern void delete_CScriptCompilerAPI(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptCompilerIdListEntry_m_psIdentifier_set___")]
   public static extern void CScriptCompilerIdListEntry_m_psIdentifier_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -36548,6 +39242,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptLocation_CopyScriptLocation___")]
   public static extern void CScriptLocation_CopyScriptLocation(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptLocation__Equals___")]
+  public static extern int CScriptLocation__Equals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptLocation_SaveLocation___")]
   public static extern int CScriptLocation_SaveLocation(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
@@ -36556,6 +39253,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptLocation_IsEmpty___")]
   public static extern int CScriptLocation_IsEmpty(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptLocation_Clear___")]
+  public static extern void CScriptLocation_Clear(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CScriptLocation___")]
   public static extern void delete_CScriptLocation(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -36665,6 +39365,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CScriptParseTreeNode___")]
   public static extern global::System.IntPtr new_CScriptParseTreeNode();
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptParseTreeNode_Clean___")]
+  public static extern void CScriptParseTreeNode_Clean(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CScriptParseTreeNode___")]
   public static extern void delete_CScriptParseTreeNode(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -36682,6 +39385,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CScriptParseTreeNodeBlock___")]
   public static extern global::System.IntPtr new_CScriptParseTreeNodeBlock();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CScriptParseTreeNodeBlock_CleanBlockEntries___")]
+  public static extern void CScriptParseTreeNodeBlock_CleanBlockEntries(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CScriptParseTreeNodeBlock___")]
   public static extern void delete_CScriptParseTreeNodeBlock(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -36959,6 +39665,93 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_m_pHelpRepAdj_get___")]
   public static extern global::System.IntPtr CServerAIMaster_m_pHelpRepAdj_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_TIMED_EVENT_get___")]
+  public static extern uint CServerAIMaster_EVENT_TIMED_EVENT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_ENTERED_TRIGGER_get___")]
+  public static extern uint CServerAIMaster_EVENT_ENTERED_TRIGGER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_LEFT_TRIGGER_get___")]
+  public static extern uint CServerAIMaster_EVENT_LEFT_TRIGGER_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_APPLY_EFFECT_get___")]
+  public static extern uint CServerAIMaster_EVENT_APPLY_EFFECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_REMOVE_EFFECT_get___")]
+  public static extern uint CServerAIMaster_EVENT_REMOVE_EFFECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_REMOVE_FROM_AREA_get___")]
+  public static extern uint CServerAIMaster_EVENT_REMOVE_FROM_AREA_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_OPEN_OBJECT_get___")]
+  public static extern uint CServerAIMaster_EVENT_OPEN_OBJECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_CLOSE_OBJECT_get___")]
+  public static extern uint CServerAIMaster_EVENT_CLOSE_OBJECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_SPELL_IMPACT_get___")]
+  public static extern uint CServerAIMaster_EVENT_SPELL_IMPACT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_PLAY_ANIMATION_get___")]
+  public static extern uint CServerAIMaster_EVENT_PLAY_ANIMATION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_SIGNAL_EVENT_get___")]
+  public static extern uint CServerAIMaster_EVENT_SIGNAL_EVENT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_DESTROY_OBJECT_get___")]
+  public static extern uint CServerAIMaster_EVENT_DESTROY_OBJECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_UNLOCK_OBJECT_get___")]
+  public static extern uint CServerAIMaster_EVENT_UNLOCK_OBJECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_LOCK_OBJECT_get___")]
+  public static extern uint CServerAIMaster_EVENT_LOCK_OBJECT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_ON_MELEE_ATTACKED_get___")]
+  public static extern uint CServerAIMaster_EVENT_ON_MELEE_ATTACKED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_SPAWN_BODY_BAG_get___")]
+  public static extern uint CServerAIMaster_EVENT_SPAWN_BODY_BAG_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_FORCED_ACTION_get___")]
+  public static extern uint CServerAIMaster_EVENT_FORCED_ACTION_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_ITEM_ON_HIT_SPELL_IMPACT_get___")]
+  public static extern uint CServerAIMaster_EVENT_ITEM_ON_HIT_SPELL_IMPACT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_BROADCAST_AOO_get___")]
+  public static extern uint CServerAIMaster_EVENT_BROADCAST_AOO_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_BROADCAST_SAFE_PROJECTILE_get___")]
+  public static extern uint CServerAIMaster_EVENT_BROADCAST_SAFE_PROJECTILE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_FEEDBACK_MESSAGE_get___")]
+  public static extern uint CServerAIMaster_EVENT_FEEDBACK_MESSAGE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_ABILITY_EFFECT_APPLIED_get___")]
+  public static extern uint CServerAIMaster_EVENT_ABILITY_EFFECT_APPLIED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_DECREMENT_STACKSIZE_get___")]
+  public static extern uint CServerAIMaster_EVENT_DECREMENT_STACKSIZE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_SUMMON_CREATURE_get___")]
+  public static extern uint CServerAIMaster_EVENT_SUMMON_CREATURE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_ACQUIRE_ITEM_get___")]
+  public static extern uint CServerAIMaster_EVENT_ACQUIRE_ITEM_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_WHIRLWIND_ATTACK_get___")]
+  public static extern uint CServerAIMaster_EVENT_WHIRLWIND_ATTACK_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_BOOT_PC_get___")]
+  public static extern uint CServerAIMaster_EVENT_BOOT_PC_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_EVENT_DESTROY_AREA_get___")]
+  public static extern uint CServerAIMaster_EVENT_DESTROY_AREA_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerAIMaster_AI_UPDATE_TIME_HI_RES_get___")]
+  public static extern ulong CServerAIMaster_AI_UPDATE_TIME_HI_RES_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CServerAIMaster___")]
   public static extern global::System.IntPtr new_CServerAIMaster();
 
@@ -37097,14 +39890,17 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_GetModuleDescription___")]
   public static extern global::System.IntPtr CServerExoApp_GetModuleDescription(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_GetExtendedServerInfo___")]
-  public static extern void CServerExoApp_GetExtendedServerInfo(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_GetExtendedServerInfo__SWIG_0___")]
+  public static extern void CServerExoApp_GetExtendedServerInfo__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_GetModule___")]
   public static extern global::System.IntPtr CServerExoApp_GetModule(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_GetModuleName___")]
   public static extern global::System.IntPtr CServerExoApp_GetModuleName(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_SaveGame___")]
+  public static extern int CServerExoApp_SaveGame(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4, global::System.Runtime.InteropServices.HandleRef jarg5, int jarg6, global::System.Runtime.InteropServices.HandleRef jarg7);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_LoadGame__SWIG_0___")]
   public static extern int CServerExoApp_LoadGame__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4, global::System.Runtime.InteropServices.HandleRef jarg5);
@@ -37289,8 +40085,20 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_UnloadModule___")]
   public static extern int CServerExoApp_UnloadModule(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_LoadModule___")]
-  public static extern int CServerExoApp_LoadModule(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4, global::System.Runtime.InteropServices.HandleRef jarg5, int jarg6, global::System.Runtime.InteropServices.HandleRef jarg7);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_LoadModule__SWIG_0___")]
+  public static extern int CServerExoApp_LoadModule__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4, global::System.Runtime.InteropServices.HandleRef jarg5, int jarg6, global::System.Runtime.InteropServices.HandleRef jarg7);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_LoadModule__SWIG_1___")]
+  public static extern int CServerExoApp_LoadModule__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4, global::System.Runtime.InteropServices.HandleRef jarg5, int jarg6);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_LoadModule__SWIG_2___")]
+  public static extern int CServerExoApp_LoadModule__SWIG_2(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4, global::System.Runtime.InteropServices.HandleRef jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_LoadModule__SWIG_3___")]
+  public static extern int CServerExoApp_LoadModule__SWIG_3(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_LoadModule__SWIG_4___")]
+  public static extern int CServerExoApp_LoadModule__SWIG_4(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_RunModule___")]
   public static extern int CServerExoApp_RunModule(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -37385,11 +40193,23 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_InitiateModuleForPlayer___")]
   public static extern void CServerExoApp_InitiateModuleForPlayer(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_ShutDownToMainMenu___")]
+  public static extern void CServerExoApp_ShutDownToMainMenu(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_GetExtendedServerInfo__SWIG_1___")]
+  public static extern global::System.IntPtr CServerExoApp_GetExtendedServerInfo__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_GetConnectionLib___")]
   public static extern global::System.IntPtr CServerExoApp_GetConnectionLib(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_GetCampaignDB___")]
   public static extern global::System.IntPtr CServerExoApp_GetCampaignDB(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_GetPlayerAddressData___")]
+  public static extern global::System.IntPtr CServerExoApp_GetPlayerAddressData(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_GetFPS___")]
+  public static extern float CServerExoApp_GetFPS(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_GetFactionOfObject___")]
   public static extern int CServerExoApp_GetFactionOfObject(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, int* jarg3);
@@ -37414,6 +40234,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_GetApplicationId___")]
   public static extern uint CServerExoApp_GetApplicationId(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_SetApplicationIdsMatch___")]
+  public static extern void CServerExoApp_SetApplicationIdsMatch(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_IsOnExclusionList___")]
   public static extern int CServerExoApp_IsOnExclusionList(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
@@ -37466,6 +40289,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_GetIsMultiPlayer___")]
   public static extern int CServerExoApp_GetIsMultiPlayer(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_GetCDKey___")]
+  public static extern global::System.IntPtr CServerExoApp_GetCDKey(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_SetGamePostedToInternet___")]
   public static extern void CServerExoApp_SetGamePostedToInternet(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
@@ -37474,6 +40300,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_StripColorTokens___")]
   public static extern int CServerExoApp_StripColorTokens(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_SetWeGotDisconnected___")]
+  public static extern void CServerExoApp_SetWeGotDisconnected(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp_GetCreatureDeathLogging___")]
   public static extern int CServerExoApp_GetCreatureDeathLogging(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -37564,18 +40393,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoApp__Destructor___")]
   public static extern void CServerExoApp__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_AdvertLUT_m_map_set___")]
-  public static extern void AdvertLUT_m_map_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_AdvertLUT_m_map_get___")]
-  public static extern global::System.IntPtr AdvertLUT_m_map_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_AdvertLUT___")]
-  public static extern global::System.IntPtr new_AdvertLUT();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_AdvertLUT___")]
-  public static extern void delete_AdvertLUT(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_ScratchMessageBuffer_set___")]
   public static extern void CServerExoAppInternal_ScratchMessageBuffer_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
@@ -38045,6 +40862,57 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_m_nwsyncAdvertLUT_get___")]
   public static extern global::System.IntPtr CServerExoAppInternal_m_nwsyncAdvertLUT_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_DISCONNECTSTRREF_SERVERSIDE_get___")]
+  public static extern uint CServerExoAppInternal_DISCONNECTSTRREF_SERVERSIDE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_DISCONNECTSTRREF_CLIENTSIDE_get___")]
+  public static extern uint CServerExoAppInternal_DISCONNECTSTRREF_CLIENTSIDE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_SHUTDOWN_TIMER_CLIENTCHARS_get___")]
+  public static extern ulong CServerExoAppInternal_SHUTDOWN_TIMER_CLIENTCHARS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_SHUTDOWN_TIMER_SERVERCHARS_get___")]
+  public static extern ulong CServerExoAppInternal_SHUTDOWN_TIMER_SERVERCHARS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_SHUTDOWN_TIMER_WARNING1_get___")]
+  public static extern ulong CServerExoAppInternal_SHUTDOWN_TIMER_WARNING1_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_SHUTDOWN_TIMER_WARNING2_get___")]
+  public static extern ulong CServerExoAppInternal_SHUTDOWN_TIMER_WARNING2_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_LOGIN_FAIL_NOTALLOWLOCALVAULT_get___")]
+  public static extern uint CServerExoAppInternal_LOGIN_FAIL_NOTALLOWLOCALVAULT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_LOGIN_FAIL_NOTALLOWSERVERVAULT_get___")]
+  public static extern uint CServerExoAppInternal_LOGIN_FAIL_NOTALLOWSERVERVAULT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_LOGIN_FAIL_NOTALLOWEDTOUSECHAR_get___")]
+  public static extern uint CServerExoAppInternal_LOGIN_FAIL_NOTALLOWEDTOUSECHAR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_LOGIN_FAIL_NOTALLOWEDITEM_get___")]
+  public static extern uint CServerExoAppInternal_LOGIN_FAIL_NOTALLOWEDITEM_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_LOGIN_FAIL_NOTALLOWEDGOLD_get___")]
+  public static extern uint CServerExoAppInternal_LOGIN_FAIL_NOTALLOWEDGOLD_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_LOGIN_FAIL_NOTALLOWEDEXPERIENCE_get___")]
+  public static extern uint CServerExoAppInternal_LOGIN_FAIL_NOTALLOWEDEXPERIENCE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_LOGIN_FAIL_NOTALLOWEDINVULNERABILITY_get___")]
+  public static extern uint CServerExoAppInternal_LOGIN_FAIL_NOTALLOWEDINVULNERABILITY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_LOGIN_FAIL_NOTALLOWEDLEVEL_get___")]
+  public static extern uint CServerExoAppInternal_LOGIN_FAIL_NOTALLOWEDLEVEL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_LOGIN_FAIL_NOTABLETOSAVECHAR_get___")]
+  public static extern uint CServerExoAppInternal_LOGIN_FAIL_NOTABLETOSAVECHAR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_s_pServerExoAppInternal_set___")]
+  public static extern void CServerExoAppInternal_s_pServerExoAppInternal_set(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_s_pServerExoAppInternal_get___")]
+  public static extern global::System.IntPtr CServerExoAppInternal_s_pServerExoAppInternal_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CServerExoAppInternal___")]
   public static extern global::System.IntPtr new_CServerExoAppInternal();
 
@@ -38128,6 +40996,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_GetClientObjectByPlayerId___")]
   public static extern global::System.IntPtr CServerExoAppInternal_GetClientObjectByPlayerId(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_SaveGame___")]
+  public static extern int CServerExoAppInternal_SaveGame(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4, global::System.Runtime.InteropServices.HandleRef jarg5, int jarg6, global::System.Runtime.InteropServices.HandleRef jarg7);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_CopyModuleToCurrentGame___")]
   public static extern int CServerExoAppInternal_CopyModuleToCurrentGame(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, ushort jarg4);
@@ -38234,6 +41105,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_GetModuleLanguage___")]
   public static extern int CServerExoAppInternal_GetModuleLanguage(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_GetPlayerAddressData___")]
+  public static extern global::System.IntPtr CServerExoAppInternal_GetPlayerAddressData(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_GetExtendedServerInfo___")]
   public static extern void CServerExoAppInternal_GetExtendedServerInfo(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
@@ -38252,8 +41126,20 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_UnloadModule___")]
   public static extern int CServerExoAppInternal_UnloadModule(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_LoadModule___")]
-  public static extern int CServerExoAppInternal_LoadModule(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4, global::System.Runtime.InteropServices.HandleRef jarg5, int jarg6, global::System.Runtime.InteropServices.HandleRef jarg7);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_LoadModule__SWIG_0___")]
+  public static extern int CServerExoAppInternal_LoadModule__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4, global::System.Runtime.InteropServices.HandleRef jarg5, int jarg6, global::System.Runtime.InteropServices.HandleRef jarg7);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_LoadModule__SWIG_1___")]
+  public static extern int CServerExoAppInternal_LoadModule__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4, global::System.Runtime.InteropServices.HandleRef jarg5, int jarg6);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_LoadModule__SWIG_2___")]
+  public static extern int CServerExoAppInternal_LoadModule__SWIG_2(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4, global::System.Runtime.InteropServices.HandleRef jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_LoadModule__SWIG_3___")]
+  public static extern int CServerExoAppInternal_LoadModule__SWIG_3(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_LoadModule__SWIG_4___")]
+  public static extern int CServerExoAppInternal_LoadModule__SWIG_4(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerExoAppInternal_GetModuleExists___")]
   public static extern int CServerExoAppInternal_GetModuleExists(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -38597,6 +41483,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CServerInfo___")]
   public static extern global::System.IntPtr new_CServerInfo();
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CServerInfo___")]
+  public static extern void delete_CServerInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerInfo_SetDifficultyLevel__SWIG_0___")]
   public static extern void CServerInfo_SetDifficultyLevel__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
 
@@ -38605,9 +41494,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerInfo_FindOptionIndex___")]
   public static extern int CServerInfo_FindOptionIndex(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CServerInfo___")]
-  public static extern void delete_CServerInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerNetOptions_m_nGameRegion_set___")]
   public static extern void CServerNetOptions_m_nGameRegion_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
@@ -38639,6 +41525,18 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CServerNetOptions___")]
   public static extern void delete_CServerNetOptions(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerOptionLookup_szCategory_set___")]
+  public static extern void CServerOptionLookup_szCategory_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerOptionLookup_szCategory_get___")]
+  public static extern byte* CServerOptionLookup_szCategory_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerOptionLookup_szOptionName_set___")]
+  public static extern void CServerOptionLookup_szOptionName_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerOptionLookup_szOptionName_get___")]
+  public static extern byte* CServerOptionLookup_szOptionName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerOptionLookup_pData_set___")]
   public static extern void CServerOptionLookup_pData_set(global::System.Runtime.InteropServices.HandleRef jarg1, int* jarg2);
 
@@ -38651,8 +41549,11 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CServerOptionLookup_nType_get___")]
   public static extern int CServerOptionLookup_nType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CServerOptionLookup___")]
-  public static extern global::System.IntPtr new_CServerOptionLookup();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CServerOptionLookup__SWIG_0___")]
+  public static extern global::System.IntPtr new_CServerOptionLookup__SWIG_0(byte* jarg1, byte* jarg2, int* jarg3, int jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CServerOptionLookup__SWIG_1___")]
+  public static extern global::System.IntPtr new_CServerOptionLookup__SWIG_1();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CServerOptionLookup___")]
   public static extern void delete_CServerOptionLookup(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -38759,18 +41660,6 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CStoreCustomer___")]
   public static extern void delete_CStoreCustomer(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CStringFieldIDType_sz_set___")]
-  public static extern void CStringFieldIDType_sz_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CStringFieldIDType_sz_get___")]
-  public static extern global::System.IntPtr CStringFieldIDType_sz_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CStringFieldIDType___")]
-  public static extern global::System.IntPtr new_CStringFieldIDType();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CStringFieldIDType___")]
-  public static extern void delete_CStringFieldIDType(global::System.Runtime.InteropServices.HandleRef jarg1);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkFile_m_header_set___")]
   public static extern void CTlkFile_m_header_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
@@ -38782,6 +41671,15 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkFile_m_cache_get___")]
   public static extern global::System.IntPtr CTlkFile_m_cache_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkFile_TLK_FILE_TYPE_get___")]
+  public static extern uint CTlkFile_TLK_FILE_TYPE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkFile_TLK_FILE_VERSION_set___")]
+  public static extern void CTlkFile_TLK_FILE_VERSION_set(byte* jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkFile_TLK_FILE_VERSION_get___")]
+  public static extern byte* CTlkFile_TLK_FILE_VERSION_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CTlkFile__SWIG_0___")]
   public static extern global::System.IntPtr new_CTlkFile__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -38873,14 +41771,80 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_m_overrides_get___")]
   public static extern global::System.IntPtr CTlkTable_m_overrides_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_s_szDialogFontName_set___")]
+  public static extern void CTlkTable_s_szDialogFontName_set(byte* jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_s_szDialogFontName_get___")]
+  public static extern byte* CTlkTable_s_szDialogFontName_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_s_szFontName_Dialog_Default_set___")]
+  public static extern void CTlkTable_s_szFontName_Dialog_Default_set(byte* jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_s_szFontName_Dialog_Default_get___")]
+  public static extern byte* CTlkTable_s_szFontName_Dialog_Default_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_s_szFontName_Dialog_Large_set___")]
+  public static extern void CTlkTable_s_szFontName_Dialog_Large_set(byte* jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_s_szFontName_Dialog_Large_get___")]
+  public static extern byte* CTlkTable_s_szFontName_Dialog_Large_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_s_szFontName_Default_set___")]
+  public static extern void CTlkTable_s_szFontName_Default_set(byte* jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_s_szFontName_Default_get___")]
+  public static extern byte* CTlkTable_s_szFontName_Default_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_STRING_ID_MASK_get___")]
+  public static extern uint CTlkTable_STRING_ID_MASK_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_STRING_ID_MASK_ALTERNATE_get___")]
+  public static extern uint CTlkTable_STRING_ID_MASK_ALTERNATE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_INIT_FILESARRAY_SLOTS_get___")]
+  public static extern byte CTlkTable_INIT_FILESARRAY_SLOTS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_FILESARRAY_GROW_SIZE_get___")]
+  public static extern byte CTlkTable_FILESARRAY_GROW_SIZE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_SND_PRESENT_get___")]
+  public static extern ushort CTlkTable_SND_PRESENT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_TEXT_PRESENT_get___")]
+  public static extern ushort CTlkTable_TEXT_PRESENT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_SNDLENGTH_PRESENT_get___")]
+  public static extern ushort CTlkTable_SNDLENGTH_PRESENT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_CUSTOMTOKEN_RESERVED_END_get___")]
+  public static extern int CTlkTable_CUSTOMTOKEN_RESERVED_END_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_GENDER_MALE_get___")]
+  public static extern byte CTlkTable_GENDER_MALE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_GENDER_FEMALE_get___")]
+  public static extern byte CTlkTable_GENDER_FEMALE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_GetTokenValue___")]
+  public static extern void CTlkTable_GetTokenValue(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_FetchInternal___")]
+  public static extern int CTlkTable_FetchInternal(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_CloseFile___")]
+  public static extern void CTlkTable_CloseFile(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_OpenFile__SWIG_0___")]
+  public static extern int CTlkTable_OpenFile__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.IntPtr jarg3);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CTlkTable___")]
   public static extern global::System.IntPtr new_CTlkTable();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CTlkTable___")]
   public static extern void delete_CTlkTable(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_OpenFile__SWIG_0___")]
-  public static extern int CTlkTable_OpenFile__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_OpenFile__SWIG_1___")]
+  public static extern int CTlkTable_OpenFile__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_OpenFileAlternate___")]
   public static extern int CTlkTable_OpenFileAlternate(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -38917,18 +41881,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_Reload___")]
   public static extern int CTlkTable_Reload(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_GetTokenValue___")]
-  public static extern void CTlkTable_GetTokenValue(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_FetchInternal___")]
-  public static extern int CTlkTable_FetchInternal(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, int jarg4);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_CloseFile___")]
-  public static extern void CTlkTable_CloseFile(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable_OpenFile__SWIG_1___")]
-  public static extern int CTlkTable_OpenFile__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkTable__Destructor___")]
   public static extern void CTlkTable__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -39053,6 +42005,21 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTwoDimArrays_m_nUser2daCacheSize_get___")]
   public static extern byte CTwoDimArrays_m_nUser2daCacheSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTwoDimArrays_LoadIPRPCostTables___")]
+  public static extern int CTwoDimArrays_LoadIPRPCostTables(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTwoDimArrays_UnLoadIPRPCostTables___")]
+  public static extern int CTwoDimArrays_UnLoadIPRPCostTables(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTwoDimArrays_LoadEpicSaves___")]
+  public static extern int CTwoDimArrays_LoadEpicSaves(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTwoDimArrays_LoadEpicAttacks___")]
+  public static extern int CTwoDimArrays_LoadEpicAttacks(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTwoDimArrays_Update2DACache___")]
+  public static extern void CTwoDimArrays_Update2DACache(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTwoDimArrays_GetEpicFortSaveBonus___")]
   public static extern byte CTwoDimArrays_GetEpicFortSaveBonus(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
 
@@ -39088,21 +42055,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTwoDimArrays_GetIPRPCostTable___")]
   public static extern global::System.IntPtr CTwoDimArrays_GetIPRPCostTable(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTwoDimArrays_LoadIPRPCostTables___")]
-  public static extern int CTwoDimArrays_LoadIPRPCostTables(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTwoDimArrays_UnLoadIPRPCostTables___")]
-  public static extern int CTwoDimArrays_UnLoadIPRPCostTables(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTwoDimArrays_LoadEpicSaves___")]
-  public static extern int CTwoDimArrays_LoadEpicSaves(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTwoDimArrays_LoadEpicAttacks___")]
-  public static extern int CTwoDimArrays_LoadEpicAttacks(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTwoDimArrays_Update2DACache___")]
-  public static extern void CTwoDimArrays_Update2DACache(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, int jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTwoDimArrays_GetAppearanceTable___")]
   public static extern global::System.IntPtr CTwoDimArrays_GetAppearanceTable(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -39398,6 +42350,66 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTwoDimArrays__Destructor___")]
   public static extern void CTwoDimArrays__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_ab_set___")]
+  public static extern void CUUID_ab_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_ab_get___")]
+  public static extern ulong CUUID_ab_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_cd_set___")]
+  public static extern void CUUID_cd_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_cd_get___")]
+  public static extern ulong CUUID_cd_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CUUID___")]
+  public static extern global::System.IntPtr new_CUUID();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_empty___")]
+  public static extern bool CUUID_empty(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_clear___")]
+  public static extern void CUUID_clear(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID__OpEquals___")]
+  public static extern bool CUUID__OpEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID__OpNotEquals___")]
+  public static extern bool CUUID__OpNotEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID__OpLessThan___")]
+  public static extern bool CUUID__OpLessThan(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_pretty___")]
+  [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
+  public static extern string CUUID_pretty(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_base62___")]
+  [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
+  public static extern string CUUID_base62(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_str___")]
+  [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
+  public static extern string CUUID_str(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_uuid0___")]
+  public static extern global::System.IntPtr CUUID_uuid0();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_uuid1___")]
+  public static extern global::System.IntPtr CUUID_uuid1();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_uuid4___")]
+  public static extern global::System.IntPtr CUUID_uuid4();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_rebuild__SWIG_0___")]
+  public static extern global::System.IntPtr CUUID_rebuild__SWIG_0(ulong jarg1, ulong jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_rebuild__SWIG_1___")]
+  public static extern global::System.IntPtr CUUID_rebuild__SWIG_1([global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CUUID___")]
+  public static extern void delete_CUUID(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachine_m_nResTypeSource_set___")]
   public static extern void CVirtualMachine_m_nResTypeSource_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
 
@@ -39530,9 +42542,6 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachine_m_bDebuggerSpawned_get___")]
   public static extern int CVirtualMachine_m_bDebuggerSpawned_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachine_m_nInstructionLimit_set___")]
-  public static extern void CVirtualMachine_m_nInstructionLimit_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachine_m_nInstructionLimit_get___")]
   public static extern uint CVirtualMachine_m_nInstructionLimit_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -39635,6 +42644,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachine_ExecuteCode__SWIG_1___")]
   public static extern int CVirtualMachine_ExecuteCode__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, int* jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachine_GetDebuggerInstance___")]
+  public static extern global::System.IntPtr CVirtualMachine_GetDebuggerInstance(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachine_DeleteScript___")]
   public static extern int CVirtualMachine_DeleteScript(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
@@ -39676,9 +42688,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachine_LoadScriptSituation_Internal___")]
   public static extern int CVirtualMachine_LoadScriptSituation_Internal(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachine_GetDebuggerInstance___")]
-  public static extern global::System.IntPtr CVirtualMachine_GetDebuggerInstance(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachine__Destructor___")]
   public static extern void CVirtualMachine__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -39974,6 +42983,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineDebuggerInstance_GenerateLineNumberFromInstructionPointer__SWIG_1___")]
   public static extern int CVirtualMachineDebuggerInstance_GenerateLineNumberFromInstructionPointer__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineDebuggerInstance_LoadDebugInfo___")]
+  public static extern int CVirtualMachineDebuggerInstance_LoadDebugInfo(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineDebuggerInstance_VerifyDebugInfo___")]
   public static extern int CVirtualMachineDebuggerInstance_VerifyDebugInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -39988,9 +43000,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineDebuggerInstance_LoadDebugInfoLine___")]
   public static extern byte* CVirtualMachineDebuggerInstance_LoadDebugInfoLine(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2, uint jarg3, uint jarg4, uint* jarg5);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineDebuggerInstance_LoadDebugInfo___")]
-  public static extern int CVirtualMachineDebuggerInstance_LoadDebugInfo(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineDebuggerInstance_LoadScriptLine___")]
   public static extern byte* CVirtualMachineDebuggerInstance_LoadScriptLine(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2, uint jarg3, uint jarg4, uint* jarg5, int jarg6);
@@ -40097,54 +43106,6 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CVirtualMachineDebuggingContext___")]
   public static extern void delete_CVirtualMachineDebuggingContext(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_pStack_set___")]
-  public static extern void CVirtualMachineScript_m_pStack_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_pStack_get___")]
-  public static extern global::System.IntPtr CVirtualMachineScript_m_pStack_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_nStackSize_set___")]
-  public static extern void CVirtualMachineScript_m_nStackSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_nStackSize_get___")]
-  public static extern int CVirtualMachineScript_m_nStackSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_nInstructPtr_set___")]
-  public static extern void CVirtualMachineScript_m_nInstructPtr_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_nInstructPtr_get___")]
-  public static extern int CVirtualMachineScript_m_nInstructPtr_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_nSecondaryInstructPtr_set___")]
-  public static extern void CVirtualMachineScript_m_nSecondaryInstructPtr_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_nSecondaryInstructPtr_get___")]
-  public static extern int CVirtualMachineScript_m_nSecondaryInstructPtr_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_sScriptName_set___")]
-  public static extern void CVirtualMachineScript_m_sScriptName_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_sScriptName_get___")]
-  public static extern global::System.IntPtr CVirtualMachineScript_m_sScriptName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_pCode_set___")]
-  public static extern void CVirtualMachineScript_m_pCode_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_pCode_get___")]
-  public static extern global::System.IntPtr CVirtualMachineScript_m_pCode_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_pNDB_set___")]
-  public static extern void CVirtualMachineScript_m_pNDB_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_pNDB_get___")]
-  public static extern global::System.IntPtr CVirtualMachineScript_m_pNDB_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_nScriptEventID_set___")]
-  public static extern void CVirtualMachineScript_m_nScriptEventID_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_nScriptEventID_get___")]
-  public static extern int CVirtualMachineScript_m_nScriptEventID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_JmpData_Target_nVMInstPtr_set___")]
   public static extern void CVirtualMachineScript_JmpData_Target_nVMInstPtr_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
@@ -40198,6 +43159,54 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CVirtualMachineScript_JmpData___")]
   public static extern void delete_CVirtualMachineScript_JmpData(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_pStack_set___")]
+  public static extern void CVirtualMachineScript_m_pStack_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_pStack_get___")]
+  public static extern global::System.IntPtr CVirtualMachineScript_m_pStack_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_nStackSize_set___")]
+  public static extern void CVirtualMachineScript_m_nStackSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_nStackSize_get___")]
+  public static extern int CVirtualMachineScript_m_nStackSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_nInstructPtr_set___")]
+  public static extern void CVirtualMachineScript_m_nInstructPtr_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_nInstructPtr_get___")]
+  public static extern int CVirtualMachineScript_m_nInstructPtr_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_nSecondaryInstructPtr_set___")]
+  public static extern void CVirtualMachineScript_m_nSecondaryInstructPtr_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_nSecondaryInstructPtr_get___")]
+  public static extern int CVirtualMachineScript_m_nSecondaryInstructPtr_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_sScriptName_set___")]
+  public static extern void CVirtualMachineScript_m_sScriptName_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_sScriptName_get___")]
+  public static extern global::System.IntPtr CVirtualMachineScript_m_sScriptName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_pCode_set___")]
+  public static extern void CVirtualMachineScript_m_pCode_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_pCode_get___")]
+  public static extern global::System.IntPtr CVirtualMachineScript_m_pCode_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_pNDB_set___")]
+  public static extern void CVirtualMachineScript_m_pNDB_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_pNDB_get___")]
+  public static extern global::System.IntPtr CVirtualMachineScript_m_pNDB_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_nScriptEventID_set___")]
+  public static extern void CVirtualMachineScript_m_nScriptEventID_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_nScriptEventID_get___")]
+  public static extern int CVirtualMachineScript_m_nScriptEventID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineScript_m_cLongJmpData_set___")]
   public static extern void CVirtualMachineScript_m_cLongJmpData_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -40277,56 +43286,32 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineStack_ClearStack___")]
   public static extern void CVirtualMachineStack_ClearStack(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineStack_SetVirtualMachine___")]
+  public static extern void CVirtualMachineStack_SetVirtualMachine(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineStack_GetBasePointer___")]
+  public static extern int CVirtualMachineStack_GetBasePointer(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineStack_SetBasePointer___")]
+  public static extern void CVirtualMachineStack_SetBasePointer(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineStack_GetStackPointer___")]
   public static extern int CVirtualMachineStack_GetStackPointer(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineStack_SetStackPointer___")]
   public static extern void CVirtualMachineStack_SetStackPointer(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineStack_GetStackNode___")]
+  public static extern global::System.IntPtr CVirtualMachineStack_GetStackNode(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineStack_GetStackNodeType___")]
+  public static extern byte CVirtualMachineStack_GetStackNodeType(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineStack_SetStackNodeType___")]
+  public static extern void CVirtualMachineStack_SetStackNodeType(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, byte jarg3);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CVirtualMachineStack__Destructor___")]
   public static extern void CVirtualMachineStack__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWalkHitInfo_m_nFailureReason_set___")]
-  public static extern void CWalkHitInfo_m_nFailureReason_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWalkHitInfo_m_nFailureReason_get___")]
-  public static extern int CWalkHitInfo_m_nFailureReason_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWalkHitInfo_m_vIntersectedAt_set___")]
-  public static extern void CWalkHitInfo_m_vIntersectedAt_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWalkHitInfo_m_vIntersectedAt_get___")]
-  public static extern global::System.IntPtr CWalkHitInfo_m_vIntersectedAt_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWalkHitInfo_m_vNormalOfIntersectedLine_set___")]
-  public static extern void CWalkHitInfo_m_vNormalOfIntersectedLine_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWalkHitInfo_m_vNormalOfIntersectedLine_get___")]
-  public static extern global::System.IntPtr CWalkHitInfo_m_vNormalOfIntersectedLine_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWalkHitInfo_m_vVertex1_set___")]
-  public static extern void CWalkHitInfo_m_vVertex1_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWalkHitInfo_m_vVertex1_get___")]
-  public static extern global::System.IntPtr CWalkHitInfo_m_vVertex1_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWalkHitInfo_m_vVertex2_set___")]
-  public static extern void CWalkHitInfo_m_vVertex2_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWalkHitInfo_m_vVertex2_get___")]
-  public static extern global::System.IntPtr CWalkHitInfo_m_vVertex2_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWalkHitInfo_m_nIntersectionType_set___")]
-  public static extern void CWalkHitInfo_m_nIntersectionType_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWalkHitInfo_m_nIntersectionType_get___")]
-  public static extern int CWalkHitInfo_m_nIntersectionType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CWalkHitInfo___")]
-  public static extern global::System.IntPtr new_CWalkHitInfo();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CWalkHitInfo___")]
-  public static extern void delete_CWalkHitInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldJournalEntry_szText_set___")]
   public static extern void CWorldJournalEntry_szText_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -40448,6 +43433,99 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_m_nSecondsPerDay_get___")]
   public static extern uint CWorldTimer_m_nSecondsPerDay_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MIN_YEAR_get___")]
+  public static extern uint CWorldTimer_MIN_YEAR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_DEFAULT_YEAR_get___")]
+  public static extern uint CWorldTimer_DEFAULT_YEAR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MAX_YEAR_get___")]
+  public static extern uint CWorldTimer_MAX_YEAR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MAX_YEAR_LIMIT_get___")]
+  public static extern uint CWorldTimer_MAX_YEAR_LIMIT_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MIN_MONTH_get___")]
+  public static extern uint CWorldTimer_MIN_MONTH_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_DEFAULT_MONTH_get___")]
+  public static extern uint CWorldTimer_DEFAULT_MONTH_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MAX_MONTH_get___")]
+  public static extern uint CWorldTimer_MAX_MONTH_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MIN_DAY_get___")]
+  public static extern uint CWorldTimer_MIN_DAY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_DEFAULT_DAY_get___")]
+  public static extern uint CWorldTimer_DEFAULT_DAY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MAX_DAY_get___")]
+  public static extern uint CWorldTimer_MAX_DAY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MIN_HOUR_get___")]
+  public static extern uint CWorldTimer_MIN_HOUR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_DEFAULT_HOUR_get___")]
+  public static extern uint CWorldTimer_DEFAULT_HOUR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MAX_HOUR_get___")]
+  public static extern uint CWorldTimer_MAX_HOUR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MIN_MINUTE_get___")]
+  public static extern uint CWorldTimer_MIN_MINUTE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_DEFAULT_MINUTE_get___")]
+  public static extern uint CWorldTimer_DEFAULT_MINUTE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MAX_MINUTE_get___")]
+  public static extern uint CWorldTimer_MAX_MINUTE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MIN_SECOND_get___")]
+  public static extern uint CWorldTimer_MIN_SECOND_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_DEFAULT_SECOND_get___")]
+  public static extern uint CWorldTimer_DEFAULT_SECOND_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MAX_SECOND_get___")]
+  public static extern uint CWorldTimer_MAX_SECOND_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MIN_MILLISECOND_get___")]
+  public static extern uint CWorldTimer_MIN_MILLISECOND_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_DEFAULT_MILLISECOND_get___")]
+  public static extern uint CWorldTimer_DEFAULT_MILLISECOND_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MAX_MILLISECOND_get___")]
+  public static extern uint CWorldTimer_MAX_MILLISECOND_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MONTHS_IN_YEAR_get___")]
+  public static extern uint CWorldTimer_MONTHS_IN_YEAR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_DAYS_IN_MONTH_get___")]
+  public static extern uint CWorldTimer_DAYS_IN_MONTH_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_DAYS_IN_YEAR_get___")]
+  public static extern uint CWorldTimer_DAYS_IN_YEAR_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_HOURS_IN_DAY_get___")]
+  public static extern uint CWorldTimer_HOURS_IN_DAY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_SECONDS_IN_MINUTE_get___")]
+  public static extern uint CWorldTimer_SECONDS_IN_MINUTE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MILLISECONDS_IN_SECOND_get___")]
+  public static extern uint CWorldTimer_MILLISECONDS_IN_SECOND_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MILLISECONDS_IN_MINUTE_get___")]
+  public static extern uint CWorldTimer_MILLISECONDS_IN_MINUTE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_MICROSECONDS_IN_MILLISECOND_get___")]
+  public static extern uint CWorldTimer_MICROSECONDS_IN_MILLISECOND_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer_WORLD_TIME_INVALID_get___")]
+  public static extern uint CWorldTimer_WORLD_TIME_INVALID_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CWorldTimer___")]
   public static extern global::System.IntPtr new_CWorldTimer();
 
@@ -40568,35 +43646,14 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CWorldTimer__Destructor___")]
   public static extern void CWorldTimer__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CachedRulesetEntry_s_set___")]
-  public static extern void CachedRulesetEntry_s_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CachedRulesetEntry_s_get___")]
-  public static extern global::System.IntPtr CachedRulesetEntry_s_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CachedRulesetEntry_i_set___")]
-  public static extern void CachedRulesetEntry_i_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CachedRulesetEntry_i_get___")]
-  public static extern int CachedRulesetEntry_i_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CachedRulesetEntry_f_set___")]
-  public static extern void CachedRulesetEntry_f_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CachedRulesetEntry_f_get___")]
-  public static extern float CachedRulesetEntry_f_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CachedRulesetEntry___")]
-  public static extern global::System.IntPtr new_CachedRulesetEntry();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CachedRulesetEntry___")]
-  public static extern void delete_CachedRulesetEntry(global::System.Runtime.InteropServices.HandleRef jarg1);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CassowarySolverEngineStructure___")]
   public static extern global::System.IntPtr new_CassowarySolverEngineStructure();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CassowarySolverEngineStructure___")]
   public static extern void delete_CassowarySolverEngineStructure(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CassowarySolverEngineStructure_GetNextIdPtr___")]
+  public static extern global::System.IntPtr CassowarySolverEngineStructure_GetNextIdPtr();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CassowarySolverEngineStructure_GetId___")]
   public static extern ulong CassowarySolverEngineStructure_GetId(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -40610,6 +43667,12 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CassowarySolverEngineStructure_Unlink___")]
   public static extern void CassowarySolverEngineStructure_Unlink(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CassowarySolverEngineStructure_GetDebugString___")]
+  public static extern global::System.IntPtr CassowarySolverEngineStructure_GetDebugString(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CassowarySolverEngineStructure_GetDebugVariables___")]
+  public static extern global::System.IntPtr CassowarySolverEngineStructure_GetDebugVariables(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CassowarySolverEngineStructure_SaveToGFF___")]
   public static extern void CassowarySolverEngineStructure_SaveToGFF(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
@@ -40619,367 +43682,633 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CassowarySolverEngineStructure__Destructor___")]
   public static extern void CassowarySolverEngineStructure__Destructor(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_MigrationDef_m_label_set___")]
-  public static extern void Definition_MigrationDef_m_label_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_Steal___")]
+  public static extern global::System.IntPtr DataBlock_Steal(global::System.IntPtr jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_MigrationDef_m_label_get___")]
-  public static extern byte* Definition_MigrationDef_m_label_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_FromBase64___")]
+  public static extern global::System.IntPtr DataBlock_FromBase64([global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_MigrationDef_m_sql_set___")]
-  public static extern void Definition_MigrationDef_m_sql_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataBlock__SWIG_0___")]
+  public static extern global::System.IntPtr new_DataBlock__SWIG_0(uint jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_MigrationDef_m_sql_get___")]
-  public static extern byte* Definition_MigrationDef_m_sql_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataBlock__SWIG_1___")]
+  public static extern global::System.IntPtr new_DataBlock__SWIG_1();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Definition_MigrationDef___")]
-  public static extern global::System.IntPtr new_Definition_MigrationDef();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataBlock__SWIG_2___")]
+  public static extern global::System.IntPtr new_DataBlock__SWIG_2(global::System.IntPtr jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_Definition_MigrationDef___")]
-  public static extern void delete_Definition_MigrationDef(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataBlock__SWIG_3___")]
+  public static extern global::System.IntPtr new_DataBlock__SWIG_3(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Definition__SWIG_0___")]
-  public static extern global::System.IntPtr new_Definition__SWIG_0();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataBlock__SWIG_4___")]
+  public static extern global::System.IntPtr new_DataBlock__SWIG_4([global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Definition__SWIG_1___")]
-  public static extern global::System.IntPtr new_Definition__SWIG_1(long jarg1, byte* jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_Data___")]
+  public static extern global::System.IntPtr DataBlock_Data(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_m_user_version_set___")]
-  public static extern void Definition_m_user_version_set(global::System.Runtime.InteropServices.HandleRef jarg1, long jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_AllocateAtLeast___")]
+  public static extern void DataBlock_AllocateAtLeast(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_m_user_version_get___")]
-  public static extern long Definition_m_user_version_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_MarkUsed___")]
+  public static extern void DataBlock_MarkUsed(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_m_schema_set___")]
-  public static extern void Definition_m_schema_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_Prepend__SWIG_0___")]
+  public static extern void DataBlock_Prepend__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2, uint jarg3, uint jarg4);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_m_schema_get___")]
-  public static extern byte* Definition_m_schema_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_Prepend__SWIG_1___")]
+  public static extern void DataBlock_Prepend__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2, uint jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_m_migrations_set___")]
-  public static extern void Definition_m_migrations_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_Append__SWIG_0___")]
+  public static extern void DataBlock_Append__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2, uint jarg3, uint jarg4);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_m_migrations_get___")]
-  public static extern global::System.IntPtr Definition_m_migrations_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_Append__SWIG_1___")]
+  public static extern void DataBlock_Append__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2, uint jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_Definition___")]
-  public static extern void delete_Definition(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_Compact___")]
+  public static extern void DataBlock_Compact(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_label_get___")]
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_DataBlock___")]
+  public static extern void delete_DataBlock(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlockStream_m_block_set___")]
+  public static extern void DataBlockStream_m_block_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlockStream_m_block_get___")]
+  public static extern global::System.IntPtr DataBlockStream_m_block_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataBlockStream__SWIG_0___")]
+  public static extern global::System.IntPtr new_DataBlockStream__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataBlockStream__SWIG_1___")]
+  public static extern global::System.IntPtr new_DataBlockStream__SWIG_1();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlockStream_Write___")]
+  public static extern long DataBlockStream_Write(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2, uint jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlockStream_Flush___")]
+  public static extern void DataBlockStream_Flush(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_DataBlockStream___")]
+  public static extern void delete_DataBlockStream(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataReadStream_DataStreamError___")]
+  public static extern global::System.IntPtr new_DataReadStream_DataStreamError([global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_DataReadStream_DataStreamError___")]
+  public static extern void delete_DataReadStream_DataStreamError(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataReadStream_ReadOverflowError___")]
+  public static extern global::System.IntPtr new_DataReadStream_ReadOverflowError();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_DataReadStream_ReadOverflowError___")]
+  public static extern void delete_DataReadStream_ReadOverflowError(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataReadStream_m_readahead_set___")]
+  public static extern void DataReadStream_m_readahead_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataReadStream_m_readahead_get___")]
+  public static extern uint DataReadStream_m_readahead_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_DataReadStream___")]
+  public static extern void delete_DataReadStream(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataReadStream_GetAvailableBytesNonBlocking___")]
+  public static extern uint DataReadStream_GetAvailableBytesNonBlocking(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataReadStream_Read___")]
+  public static extern global::System.IntPtr DataReadStream_Read(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, bool jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataReadStream_ReadAll___")]
+  public static extern global::System.IntPtr DataReadStream_ReadAll(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_DataStream___")]
+  public static extern void delete_DataStream(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataStream_HasErrored___")]
+  public static extern bool DataStream_HasErrored(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataStream_GetErrorMessage___")]
   [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
-  public static extern string Database_m_label_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  public static extern string DataStream_GetErrorMessage(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_path_get___")]
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataStream_HasKnownLength___")]
+  public static extern bool DataStream_HasKnownLength(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataStream_GetLength___")]
+  public static extern uint DataStream_GetLength(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataStream_Seek___")]
+  public static extern bool DataStream_Seek(global::System.Runtime.InteropServices.HandleRef jarg1, long jarg2, int jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataStream_Tell___")]
+  public static extern uint DataStream_Tell(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataStream_IsEOS___")]
+  public static extern bool DataStream_IsEOS(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataStream_SeekOffsetClamped___")]
+  public static extern void DataStream_SeekOffsetClamped(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, long jarg3, int jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Shared_m_data_set___")]
+  public static extern void DataView_Shared_m_data_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Shared_m_data_get___")]
+  public static extern global::System.IntPtr DataView_Shared_m_data_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Shared_m_used_set___")]
+  public static extern void DataView_Shared_m_used_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Shared_m_used_get___")]
+  public static extern uint DataView_Shared_m_used_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Shared_m_allocated_set___")]
+  public static extern void DataView_Shared_m_allocated_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Shared_m_allocated_get___")]
+  public static extern uint DataView_Shared_m_allocated_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Shared_m_owned_set___")]
+  public static extern void DataView_Shared_m_owned_set(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Shared_m_owned_get___")]
+  public static extern bool DataView_Shared_m_owned_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataView_Shared___")]
+  public static extern global::System.IntPtr new_DataView_Shared(global::System.IntPtr jarg1, uint jarg2, uint jarg3, bool jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_DataView_Shared___")]
+  public static extern void delete_DataView_Shared(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_m_shared_set___")]
+  public static extern void DataView_m_shared_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_m_shared_get___")]
+  public static extern global::System.IntPtr DataView_m_shared_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_m_parent_set___")]
+  public static extern void DataView_m_parent_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_m_parent_get___")]
+  public static extern global::System.IntPtr DataView_m_parent_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_EmptyRef___")]
+  public static extern global::System.IntPtr DataView_EmptyRef();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataView___")]
+  public static extern global::System.IntPtr new_DataView(global::System.IntPtr jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Data___")]
+  public static extern global::System.IntPtr DataView_Data(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Used___")]
+  public static extern uint DataView_Used(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Allocated___")]
+  public static extern uint DataView_Allocated(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_View___")]
+  public static extern global::System.IntPtr DataView_View(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_MakeCopy___")]
+  public static extern global::System.IntPtr DataView_MakeCopy(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_empty___")]
+  public static extern bool DataView_empty(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_ToBase64___")]
   [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
-  public static extern string Database_m_path_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  public static extern string DataView_ToBase64(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_writeable_get___")]
-  public static extern bool Database_m_writeable_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_ToHex___")]
+  [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
+  public static extern string DataView_ToHex(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_delete_after_close_set___")]
-  public static extern void Database_m_delete_after_close_set(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_DataView___")]
+  public static extern void delete_DataView(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_delete_after_close_get___")]
-  public static extern bool Database_m_delete_after_close_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataViewStream_m_view_set___")]
+  public static extern void DataViewStream_m_view_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_authorizer_enabled_set___")]
-  public static extern void Database_m_authorizer_enabled_set(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataViewStream_m_view_get___")]
+  public static extern global::System.IntPtr DataViewStream_m_view_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_authorizer_enabled_get___")]
-  public static extern bool Database_m_authorizer_enabled_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataViewStream_m_offset_set___")]
+  public static extern void DataViewStream_m_offset_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_table_access_authorizer_set___")]
-  public static extern void Database_m_table_access_authorizer_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataViewStream_m_offset_get___")]
+  public static extern uint DataViewStream_m_offset_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_table_access_authorizer_get___")]
-  public static extern global::System.IntPtr Database_m_table_access_authorizer_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataViewStream__SWIG_0___")]
+  public static extern global::System.IntPtr new_DataViewStream__SWIG_0(global::System.IntPtr jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_transaction_set___")]
-  public static extern void Database_m_transaction_set(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataViewStream__SWIG_1___")]
+  public static extern global::System.IntPtr new_DataViewStream__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_transaction_get___")]
-  public static extern bool Database_m_transaction_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataViewStream_HasErrored___")]
+  public static extern bool DataViewStream_HasErrored(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Database__SWIG_0___")]
-  public static extern global::System.IntPtr new_Database__SWIG_0([global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg1, [global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataViewStream_GetErrorMessage___")]
+  [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
+  public static extern string DataViewStream_GetErrorMessage(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Database__SWIG_1___")]
-  public static extern global::System.IntPtr new_Database__SWIG_1([global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg1, [global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataViewStream_Read___")]
+  public static extern global::System.IntPtr DataViewStream_Read(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, bool jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Database__SWIG_2___")]
-  public static extern global::System.IntPtr new_Database__SWIG_2([global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg1, [global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataViewStream_IsEOS___")]
+  public static extern bool DataViewStream_IsEOS(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_Database___")]
-  public static extern void delete_Database(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataViewStream_HasKnownLength___")]
+  public static extern bool DataViewStream_HasKnownLength(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_Setup___")]
-  public static extern void Database_Setup(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataViewStream_GetLength___")]
+  public static extern uint DataViewStream_GetLength(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nFileType_set___")]
-  public static extern void ENCAPSULATED_HEADER_nFileType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataViewStream_Seek___")]
+  public static extern bool DataViewStream_Seek(global::System.Runtime.InteropServices.HandleRef jarg1, long jarg2, int jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nFileType_get___")]
-  public static extern uint ENCAPSULATED_HEADER_nFileType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataViewStream_Tell___")]
+  public static extern uint DataViewStream_Tell(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nFileVersion_set___")]
-  public static extern void ENCAPSULATED_HEADER_nFileVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataViewStream_GetAvailableBytesNonBlocking___")]
+  public static extern uint DataViewStream_GetAvailableBytesNonBlocking(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nFileVersion_get___")]
-  public static extern uint ENCAPSULATED_HEADER_nFileVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_DataViewStream___")]
+  public static extern void delete_DataViewStream(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nNumLanguages_set___")]
-  public static extern void ENCAPSULATED_HEADER_nNumLanguages_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_DataWriteStream___")]
+  public static extern void delete_DataWriteStream(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nNumLanguages_get___")]
-  public static extern uint ENCAPSULATED_HEADER_nNumLanguages_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataWriteStream_Write___")]
+  public static extern long DataWriteStream_Write(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2, uint jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nLocalizedStringSize_set___")]
-  public static extern void ENCAPSULATED_HEADER_nLocalizedStringSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataWriteStream_Flush___")]
+  public static extern void DataWriteStream_Flush(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nLocalizedStringSize_get___")]
-  public static extern uint ENCAPSULATED_HEADER_nLocalizedStringSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nFileType_set___")]
+  public static extern void EncapsulatedHeader_st_nFileType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nEntries_set___")]
-  public static extern void ENCAPSULATED_HEADER_nEntries_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nFileType_get___")]
+  public static extern uint EncapsulatedHeader_st_nFileType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nEntries_get___")]
-  public static extern uint ENCAPSULATED_HEADER_nEntries_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nFileVersion_set___")]
+  public static extern void EncapsulatedHeader_st_nFileVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nOffsetToLocalizedString_set___")]
-  public static extern void ENCAPSULATED_HEADER_nOffsetToLocalizedString_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nFileVersion_get___")]
+  public static extern uint EncapsulatedHeader_st_nFileVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nOffsetToLocalizedString_get___")]
-  public static extern uint ENCAPSULATED_HEADER_nOffsetToLocalizedString_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nNumLanguages_set___")]
+  public static extern void EncapsulatedHeader_st_nNumLanguages_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nOffsetToKeyList_set___")]
-  public static extern void ENCAPSULATED_HEADER_nOffsetToKeyList_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nNumLanguages_get___")]
+  public static extern uint EncapsulatedHeader_st_nNumLanguages_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nOffsetToKeyList_get___")]
-  public static extern uint ENCAPSULATED_HEADER_nOffsetToKeyList_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nLocalizedStringSize_set___")]
+  public static extern void EncapsulatedHeader_st_nLocalizedStringSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nOffsetToResourceList_set___")]
-  public static extern void ENCAPSULATED_HEADER_nOffsetToResourceList_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nLocalizedStringSize_get___")]
+  public static extern uint EncapsulatedHeader_st_nLocalizedStringSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nOffsetToResourceList_get___")]
-  public static extern uint ENCAPSULATED_HEADER_nOffsetToResourceList_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nEntries_set___")]
+  public static extern void EncapsulatedHeader_st_nEntries_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nBuildYear_set___")]
-  public static extern void ENCAPSULATED_HEADER_nBuildYear_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nEntries_get___")]
+  public static extern uint EncapsulatedHeader_st_nEntries_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nBuildYear_get___")]
-  public static extern uint ENCAPSULATED_HEADER_nBuildYear_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nOffsetToLocalizedString_set___")]
+  public static extern void EncapsulatedHeader_st_nOffsetToLocalizedString_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nBuildDay_set___")]
-  public static extern void ENCAPSULATED_HEADER_nBuildDay_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nOffsetToLocalizedString_get___")]
+  public static extern uint EncapsulatedHeader_st_nOffsetToLocalizedString_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nBuildDay_get___")]
-  public static extern uint ENCAPSULATED_HEADER_nBuildDay_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nOffsetToKeyList_set___")]
+  public static extern void EncapsulatedHeader_st_nOffsetToKeyList_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nDescriptionStringRef_set___")]
-  public static extern void ENCAPSULATED_HEADER_nDescriptionStringRef_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nOffsetToKeyList_get___")]
+  public static extern uint EncapsulatedHeader_st_nOffsetToKeyList_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_nDescriptionStringRef_get___")]
-  public static extern uint ENCAPSULATED_HEADER_nDescriptionStringRef_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nOffsetToResourceList_set___")]
+  public static extern void EncapsulatedHeader_st_nOffsetToResourceList_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_pMD5_set___")]
-  public static extern void ENCAPSULATED_HEADER_pMD5_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nOffsetToResourceList_get___")]
+  public static extern uint EncapsulatedHeader_st_nOffsetToResourceList_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_pMD5_get___")]
-  public static extern global::System.IntPtr ENCAPSULATED_HEADER_pMD5_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nBuildYear_set___")]
+  public static extern void EncapsulatedHeader_st_nBuildYear_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_pUnused_set___")]
-  public static extern void ENCAPSULATED_HEADER_pUnused_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nBuildYear_get___")]
+  public static extern uint EncapsulatedHeader_st_nBuildYear_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_HEADER_pUnused_get___")]
-  public static extern global::System.IntPtr ENCAPSULATED_HEADER_pUnused_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nBuildDay_set___")]
+  public static extern void EncapsulatedHeader_st_nBuildDay_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_ENCAPSULATED_HEADER___")]
-  public static extern global::System.IntPtr new_ENCAPSULATED_HEADER();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nBuildDay_get___")]
+  public static extern uint EncapsulatedHeader_st_nBuildDay_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_ENCAPSULATED_HEADER___")]
-  public static extern void delete_ENCAPSULATED_HEADER(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nDescriptionStringRef_set___")]
+  public static extern void EncapsulatedHeader_st_nDescriptionStringRef_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_resRef_set___")]
-  public static extern void ENCAPSULATED_KEYLISTENTRY_resRef_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedHeader_st_nDescriptionStringRef_get___")]
+  public static extern uint EncapsulatedHeader_st_nDescriptionStringRef_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_resRef_get___")]
-  public static extern global::System.IntPtr ENCAPSULATED_KEYLISTENTRY_resRef_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_EncapsulatedHeader_st___")]
+  public static extern global::System.IntPtr new_EncapsulatedHeader_st();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_nID_set___")]
-  public static extern void ENCAPSULATED_KEYLISTENTRY_nID_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_EncapsulatedHeader_st___")]
+  public static extern void delete_EncapsulatedHeader_st(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_nID_get___")]
-  public static extern uint ENCAPSULATED_KEYLISTENTRY_nID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedKeyListEntryE1_st_resRef_set___")]
+  public static extern void EncapsulatedKeyListEntryE1_st_resRef_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_nType_set___")]
-  public static extern void ENCAPSULATED_KEYLISTENTRY_nType_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedKeyListEntryE1_st_resRef_get___")]
+  public static extern global::System.IntPtr EncapsulatedKeyListEntryE1_st_resRef_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_nType_get___")]
-  public static extern ushort ENCAPSULATED_KEYLISTENTRY_nType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedKeyListEntryE1_st_nID_set___")]
+  public static extern void EncapsulatedKeyListEntryE1_st_nID_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_unused_set___")]
-  public static extern void ENCAPSULATED_KEYLISTENTRY_unused_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedKeyListEntryE1_st_nID_get___")]
+  public static extern uint EncapsulatedKeyListEntryE1_st_nID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_unused_get___")]
-  public static extern ushort ENCAPSULATED_KEYLISTENTRY_unused_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedKeyListEntryE1_st_nType_set___")]
+  public static extern void EncapsulatedKeyListEntryE1_st_nType_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_ENCAPSULATED_KEYLISTENTRY___")]
-  public static extern global::System.IntPtr new_ENCAPSULATED_KEYLISTENTRY();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedKeyListEntryE1_st_nType_get___")]
+  public static extern ushort EncapsulatedKeyListEntryE1_st_nType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_ENCAPSULATED_KEYLISTENTRY___")]
-  public static extern void delete_ENCAPSULATED_KEYLISTENTRY(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedKeyListEntryE1_st_unused_set___")]
+  public static extern void EncapsulatedKeyListEntryE1_st_unused_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_E1_resRef_set___")]
-  public static extern void ENCAPSULATED_KEYLISTENTRY_E1_resRef_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedKeyListEntryE1_st_unused_get___")]
+  public static extern ushort EncapsulatedKeyListEntryE1_st_unused_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_E1_resRef_get___")]
-  public static extern global::System.IntPtr ENCAPSULATED_KEYLISTENTRY_E1_resRef_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedKeyListEntryE1_st_sSha1_set___")]
+  public static extern void EncapsulatedKeyListEntryE1_st_sSha1_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_E1_nID_set___")]
-  public static extern void ENCAPSULATED_KEYLISTENTRY_E1_nID_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedKeyListEntryE1_st_sSha1_get___")]
+  public static extern global::System.IntPtr EncapsulatedKeyListEntryE1_st_sSha1_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_E1_nID_get___")]
-  public static extern uint ENCAPSULATED_KEYLISTENTRY_E1_nID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_EncapsulatedKeyListEntryE1_st___")]
+  public static extern global::System.IntPtr new_EncapsulatedKeyListEntryE1_st();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_E1_nType_set___")]
-  public static extern void ENCAPSULATED_KEYLISTENTRY_E1_nType_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_EncapsulatedKeyListEntryE1_st___")]
+  public static extern void delete_EncapsulatedKeyListEntryE1_st(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_E1_nType_get___")]
-  public static extern ushort ENCAPSULATED_KEYLISTENTRY_E1_nType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedResListEntryE1_st_nOffsetToResource_set___")]
+  public static extern void EncapsulatedResListEntryE1_st_nOffsetToResource_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_E1_unused_set___")]
-  public static extern void ENCAPSULATED_KEYLISTENTRY_E1_unused_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedResListEntryE1_st_nOffsetToResource_get___")]
+  public static extern uint EncapsulatedResListEntryE1_st_nOffsetToResource_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_E1_unused_get___")]
-  public static extern ushort ENCAPSULATED_KEYLISTENTRY_E1_unused_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedResListEntryE1_st_nResourceSize_set___")]
+  public static extern void EncapsulatedResListEntryE1_st_nResourceSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_E1_sSha1_set___")]
-  public static extern void ENCAPSULATED_KEYLISTENTRY_E1_sSha1_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedResListEntryE1_st_nResourceSize_get___")]
+  public static extern uint EncapsulatedResListEntryE1_st_nResourceSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_KEYLISTENTRY_E1_sSha1_get___")]
-  public static extern global::System.IntPtr ENCAPSULATED_KEYLISTENTRY_E1_sSha1_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedResListEntryE1_st_nCompressionType_set___")]
+  public static extern void EncapsulatedResListEntryE1_st_nCompressionType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_ENCAPSULATED_KEYLISTENTRY_E1___")]
-  public static extern global::System.IntPtr new_ENCAPSULATED_KEYLISTENTRY_E1();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedResListEntryE1_st_nCompressionType_get___")]
+  public static extern uint EncapsulatedResListEntryE1_st_nCompressionType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_ENCAPSULATED_KEYLISTENTRY_E1___")]
-  public static extern void delete_ENCAPSULATED_KEYLISTENTRY_E1(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedResListEntryE1_st_nUncompressedSize_set___")]
+  public static extern void EncapsulatedResListEntryE1_st_nUncompressedSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_RESLISTENTRY_nOffsetToResource_set___")]
-  public static extern void ENCAPSULATED_RESLISTENTRY_nOffsetToResource_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedResListEntryE1_st_nUncompressedSize_get___")]
+  public static extern uint EncapsulatedResListEntryE1_st_nUncompressedSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_RESLISTENTRY_nOffsetToResource_get___")]
-  public static extern uint ENCAPSULATED_RESLISTENTRY_nOffsetToResource_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_EncapsulatedResListEntryE1_st___")]
+  public static extern global::System.IntPtr new_EncapsulatedResListEntryE1_st();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_RESLISTENTRY_nResourceSize_set___")]
-  public static extern void ENCAPSULATED_RESLISTENTRY_nResourceSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_EncapsulatedResListEntryE1_st___")]
+  public static extern void delete_EncapsulatedResListEntryE1_st(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_RESLISTENTRY_nResourceSize_get___")]
-  public static extern uint ENCAPSULATED_RESLISTENTRY_nResourceSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedResListEntry_st_nOffsetToResource_set___")]
+  public static extern void EncapsulatedResListEntry_st_nOffsetToResource_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_ENCAPSULATED_RESLISTENTRY___")]
-  public static extern global::System.IntPtr new_ENCAPSULATED_RESLISTENTRY();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedResListEntry_st_nOffsetToResource_get___")]
+  public static extern uint EncapsulatedResListEntry_st_nOffsetToResource_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_ENCAPSULATED_RESLISTENTRY___")]
-  public static extern void delete_ENCAPSULATED_RESLISTENTRY(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedResListEntry_st_nResourceSize_set___")]
+  public static extern void EncapsulatedResListEntry_st_nResourceSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_RESLISTENTRY_E1_nOffsetToResource_set___")]
-  public static extern void ENCAPSULATED_RESLISTENTRY_E1_nOffsetToResource_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EncapsulatedResListEntry_st_nResourceSize_get___")]
+  public static extern uint EncapsulatedResListEntry_st_nResourceSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_RESLISTENTRY_E1_nOffsetToResource_get___")]
-  public static extern uint ENCAPSULATED_RESLISTENTRY_E1_nOffsetToResource_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_EncapsulatedResListEntry_st___")]
+  public static extern global::System.IntPtr new_EncapsulatedResListEntry_st();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_RESLISTENTRY_E1_nResourceSize_set___")]
-  public static extern void ENCAPSULATED_RESLISTENTRY_E1_nResourceSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_EncapsulatedResListEntry_st___")]
+  public static extern void delete_EncapsulatedResListEntry_st(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_RESLISTENTRY_E1_nResourceSize_get___")]
-  public static extern uint ENCAPSULATED_RESLISTENTRY_E1_nResourceSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Exo2DAHeader_st_nType_set___")]
+  public static extern void Exo2DAHeader_st_nType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_RESLISTENTRY_E1_nCompressionType_set___")]
-  public static extern void ENCAPSULATED_RESLISTENTRY_E1_nCompressionType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Exo2DAHeader_st_nType_get___")]
+  public static extern uint Exo2DAHeader_st_nType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_RESLISTENTRY_E1_nCompressionType_get___")]
-  public static extern uint ENCAPSULATED_RESLISTENTRY_E1_nCompressionType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Exo2DAHeader_st_nVersion_set___")]
+  public static extern void Exo2DAHeader_st_nVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_RESLISTENTRY_E1_nUncompressedSize_set___")]
-  public static extern void ENCAPSULATED_RESLISTENTRY_E1_nUncompressedSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Exo2DAHeader_st_nVersion_get___")]
+  public static extern uint Exo2DAHeader_st_nVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ENCAPSULATED_RESLISTENTRY_E1_nUncompressedSize_get___")]
-  public static extern uint ENCAPSULATED_RESLISTENTRY_E1_nUncompressedSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Exo2DAHeader_st___")]
+  public static extern global::System.IntPtr new_Exo2DAHeader_st();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_ENCAPSULATED_RESLISTENTRY_E1___")]
-  public static extern global::System.IntPtr new_ENCAPSULATED_RESLISTENTRY_E1();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_Exo2DAHeader_st___")]
+  public static extern void delete_Exo2DAHeader_st(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_ENCAPSULATED_RESLISTENTRY_E1___")]
-  public static extern void delete_ENCAPSULATED_RESLISTENTRY_E1(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExoLTRHeader_st_m_nType_set___")]
+  public static extern void ExoLTRHeader_st_m_nType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EXO2DAHEADER_nType_set___")]
-  public static extern void EXO2DAHEADER_nType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExoLTRHeader_st_m_nType_get___")]
+  public static extern uint ExoLTRHeader_st_m_nType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EXO2DAHEADER_nType_get___")]
-  public static extern uint EXO2DAHEADER_nType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExoLTRHeader_st_m_nVersion_set___")]
+  public static extern void ExoLTRHeader_st_m_nVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EXO2DAHEADER_nVersion_set___")]
-  public static extern void EXO2DAHEADER_nVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExoLTRHeader_st_m_nVersion_get___")]
+  public static extern uint ExoLTRHeader_st_m_nVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EXO2DAHEADER_nVersion_get___")]
-  public static extern uint EXO2DAHEADER_nVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExoLTRHeader_st_m_nNumLetters_set___")]
+  public static extern void ExoLTRHeader_st_m_nNumLetters_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_EXO2DAHEADER___")]
-  public static extern global::System.IntPtr new_EXO2DAHEADER();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExoLTRHeader_st_m_nNumLetters_get___")]
+  public static extern byte ExoLTRHeader_st_m_nNumLetters_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_EXO2DAHEADER___")]
-  public static extern void delete_EXO2DAHEADER(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_ExoLTRHeader_st___")]
+  public static extern global::System.IntPtr new_ExoLTRHeader_st();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EXOLOCSTRING_nID_set___")]
-  public static extern void EXOLOCSTRING_nID_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_ExoLTRHeader_st___")]
+  public static extern void delete_ExoLTRHeader_st(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EXOLOCSTRING_nID_get___")]
-  public static extern int EXOLOCSTRING_nID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExoLocString_st_nID_set___")]
+  public static extern void ExoLocString_st_nID_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EXOLOCSTRING_sString_set___")]
-  public static extern void EXOLOCSTRING_sString_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExoLocString_st_nID_get___")]
+  public static extern int ExoLocString_st_nID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EXOLOCSTRING_sString_get___")]
-  public static extern global::System.IntPtr EXOLOCSTRING_sString_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExoLocString_st_sString_set___")]
+  public static extern void ExoLocString_st_sString_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_EXOLOCSTRING___")]
-  public static extern global::System.IntPtr new_EXOLOCSTRING();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExoLocString_st_sString_get___")]
+  public static extern global::System.IntPtr ExoLocString_st_sString_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_EXOLOCSTRING___")]
-  public static extern void delete_EXOLOCSTRING(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_ExoLocString_st___")]
+  public static extern global::System.IntPtr new_ExoLocString_st();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EXOLTRHEADER_m_nType_set___")]
-  public static extern void EXOLTRHEADER_m_nType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_ExoLocString_st___")]
+  public static extern void delete_ExoLocString_st(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EXOLTRHEADER_m_nType_get___")]
-  public static extern uint EXOLTRHEADER_m_nType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_GetUnixTimestamp___")]
+  public static extern global::System.IntPtr GetUnixTimestamp();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EXOLTRHEADER_m_nVersion_set___")]
-  public static extern void EXOLTRHEADER_m_nVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExponentialSmoother_m_span_set___")]
+  public static extern void ExponentialSmoother_m_span_set(global::System.Runtime.InteropServices.HandleRef jarg1, double jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EXOLTRHEADER_m_nVersion_get___")]
-  public static extern uint EXOLTRHEADER_m_nVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExponentialSmoother_m_span_get___")]
+  public static extern double ExponentialSmoother_m_span_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EXOLTRHEADER_m_nNumLetters_set___")]
-  public static extern void EXOLTRHEADER_m_nNumLetters_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExponentialSmoother_m_rate_set___")]
+  public static extern void ExponentialSmoother_m_rate_set(global::System.Runtime.InteropServices.HandleRef jarg1, double jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_EXOLTRHEADER_m_nNumLetters_get___")]
-  public static extern byte EXOLTRHEADER_m_nNumLetters_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExponentialSmoother_m_rate_get___")]
+  public static extern double ExponentialSmoother_m_rate_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_EXOLTRHEADER___")]
-  public static extern global::System.IntPtr new_EXOLTRHEADER();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExponentialSmoother_m_last_set___")]
+  public static extern void ExponentialSmoother_m_last_set(global::System.Runtime.InteropServices.HandleRef jarg1, double jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_EXOLTRHEADER___")]
-  public static extern void delete_EXOLTRHEADER(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExponentialSmoother_m_last_get___")]
+  public static extern double ExponentialSmoother_m_last_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_HttpConnection_UpdateAll___")]
-  public static extern void HttpConnection_UpdateAll();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExponentialSmoother_m_prev_set___")]
+  public static extern void ExponentialSmoother_m_prev_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_HttpConnection___")]
-  public static extern global::System.IntPtr new_HttpConnection();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExponentialSmoother_m_prev_get___")]
+  public static extern global::System.IntPtr ExponentialSmoother_m_prev_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_HttpConnection___")]
-  public static extern void delete_HttpConnection(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_ExponentialSmoother__SWIG_0___")]
+  public static extern global::System.IntPtr new_ExponentialSmoother__SWIG_0(double jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_ExponentialSmoother__SWIG_1___")]
+  public static extern global::System.IntPtr new_ExponentialSmoother__SWIG_1();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_ExponentialSmoother___")]
+  public static extern void delete_ExponentialSmoother(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_m_empty_set___")]
+  public static extern void SHA1_m_empty_set(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_m_empty_get___")]
+  public static extern bool SHA1_m_empty_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_m_data_set___")]
+  public static extern void SHA1_m_data_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_m_data_get___")]
+  public static extern global::System.IntPtr SHA1_m_data_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_m_hex_set___")]
+  public static extern void SHA1_m_hex_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_m_hex_get___")]
+  public static extern global::System.IntPtr SHA1_m_hex_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_Clear___")]
+  public static extern void SHA1_Clear(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1__swap___")]
+  public static extern void SHA1__swap(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1__OpAssign__SWIG_0___")]
+  public static extern global::System.IntPtr SHA1__OpAssign__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_SHA1__SWIG_0___")]
+  public static extern global::System.IntPtr new_SHA1__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_Hex___")]
+  public static extern byte* SHA1_Hex(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_Data___")]
+  public static extern byte* SHA1_Data(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_IsEmpty___")]
+  public static extern bool SHA1_IsEmpty(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_BinaryLength___")]
+  public static extern uint SHA1_BinaryLength(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_HexLength___")]
+  public static extern uint SHA1_HexLength(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_SHA1__SWIG_2___")]
+  public static extern global::System.IntPtr new_SHA1__SWIG_2();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_SHA1__SWIG_3___")]
+  public static extern global::System.IntPtr new_SHA1__SWIG_3(byte* jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_SHA1__SWIG_4___")]
+  public static extern global::System.IntPtr new_SHA1__SWIG_4(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_Hash___")]
+  public static extern global::System.IntPtr SHA1_Hash(byte* jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1__OpEquals___")]
+  public static extern bool SHA1__OpEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1__OpNotEquals___")]
+  public static extern bool SHA1__OpNotEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1__OpLessThan___")]
+  public static extern bool SHA1__OpLessThan(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_SHA1___")]
+  public static extern void delete_SHA1(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_JsonEngineStructure___")]
+  public static extern void delete_JsonEngineStructure(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_JsonEngineStructure_GetNextIdPtr___")]
+  public static extern global::System.IntPtr JsonEngineStructure_GetNextIdPtr();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_JsonEngineStructure_GetId___")]
+  public static extern ulong JsonEngineStructure_GetId(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_JsonEngineStructure_IsEmpty___")]
+  public static extern bool JsonEngineStructure_IsEmpty(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_JsonEngineStructure_Clear___")]
+  public static extern void JsonEngineStructure_Clear(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_JsonEngineStructure_Unlink___")]
+  public static extern void JsonEngineStructure_Unlink(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_JsonEngineStructure_Get___")]
+  public static extern global::System.IntPtr JsonEngineStructure_Get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_JsonEngineStructure_Access___")]
+  public static extern global::System.IntPtr JsonEngineStructure_Access(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_JsonEngineStructure_AccessError___")]
+  public static extern global::System.IntPtr JsonEngineStructure_AccessError(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_JsonEngineStructure__SWIG_0___")]
+  public static extern global::System.IntPtr new_JsonEngineStructure__SWIG_0();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_JsonEngineStructure__SWIG_1___")]
+  public static extern global::System.IntPtr new_JsonEngineStructure__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_JsonEngineStructure__SWIG_2___")]
+  public static extern global::System.IntPtr new_JsonEngineStructure__SWIG_2(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_JsonEngineStructure_SaveToGFF___")]
+  public static extern void JsonEngineStructure_SaveToGFF(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_JsonEngineStructure_LoadFromGff___")]
+  public static extern void JsonEngineStructure_LoadFromGff(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_JsonEngineStructure_GetError___")]
+  public static extern global::System.IntPtr JsonEngineStructure_GetError(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_JsonEngineStructureShared_m_id_get___")]
   public static extern ulong JsonEngineStructureShared_m_id_get(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -40999,224 +44328,167 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_JsonEngineStructureShared___")]
   public static extern void delete_JsonEngineStructureShared(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_JsonEngineStructure__SWIG_0___")]
-  public static extern global::System.IntPtr new_JsonEngineStructure__SWIG_0();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_nFileType_set___")]
+  public static extern void KeyFileHeader_st_nFileType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_JsonEngineStructure__SWIG_1___")]
-  public static extern global::System.IntPtr new_JsonEngineStructure__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_nFileType_get___")]
+  public static extern uint KeyFileHeader_st_nFileType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_JsonEngineStructure___")]
-  public static extern void delete_JsonEngineStructure(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_nFileVersion_set___")]
+  public static extern void KeyFileHeader_st_nFileVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_JsonEngineStructure_GetId___")]
-  public static extern ulong JsonEngineStructure_GetId(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_nFileVersion_get___")]
+  public static extern uint KeyFileHeader_st_nFileVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_JsonEngineStructure_IsEmpty___")]
-  public static extern bool JsonEngineStructure_IsEmpty(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_nResFiles_set___")]
+  public static extern void KeyFileHeader_st_nResFiles_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_JsonEngineStructure_Clear___")]
-  public static extern void JsonEngineStructure_Clear(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_nResFiles_get___")]
+  public static extern uint KeyFileHeader_st_nResFiles_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_JsonEngineStructure_Unlink___")]
-  public static extern void JsonEngineStructure_Unlink(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_nKeys_set___")]
+  public static extern void KeyFileHeader_st_nKeys_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_nFileType_set___")]
-  public static extern void KEYFILE_HEADER_nFileType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_nKeys_get___")]
+  public static extern uint KeyFileHeader_st_nKeys_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_nFileType_get___")]
-  public static extern uint KEYFILE_HEADER_nFileType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_nOffsetToFileTable_set___")]
+  public static extern void KeyFileHeader_st_nOffsetToFileTable_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_nFileVersion_set___")]
-  public static extern void KEYFILE_HEADER_nFileVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_nOffsetToFileTable_get___")]
+  public static extern uint KeyFileHeader_st_nOffsetToFileTable_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_nFileVersion_get___")]
-  public static extern uint KEYFILE_HEADER_nFileVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_nOffsetToKeyTable_set___")]
+  public static extern void KeyFileHeader_st_nOffsetToKeyTable_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_nResFiles_set___")]
-  public static extern void KEYFILE_HEADER_nResFiles_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_nOffsetToKeyTable_get___")]
+  public static extern uint KeyFileHeader_st_nOffsetToKeyTable_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_nResFiles_get___")]
-  public static extern uint KEYFILE_HEADER_nResFiles_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_nBuildYear_set___")]
+  public static extern void KeyFileHeader_st_nBuildYear_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_nKeys_set___")]
-  public static extern void KEYFILE_HEADER_nKeys_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_nBuildYear_get___")]
+  public static extern uint KeyFileHeader_st_nBuildYear_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_nKeys_get___")]
-  public static extern uint KEYFILE_HEADER_nKeys_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_nBuildDay_set___")]
+  public static extern void KeyFileHeader_st_nBuildDay_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_nOffsetToFileTable_set___")]
-  public static extern void KEYFILE_HEADER_nOffsetToFileTable_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_nBuildDay_get___")]
+  public static extern uint KeyFileHeader_st_nBuildDay_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_nOffsetToFileTable_get___")]
-  public static extern uint KEYFILE_HEADER_nOffsetToFileTable_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_cOid_set___")]
+  public static extern void KeyFileHeader_st_cOid_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_nOffsetToKeyTable_set___")]
-  public static extern void KEYFILE_HEADER_nOffsetToKeyTable_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_cOid_get___")]
+  public static extern global::System.IntPtr KeyFileHeader_st_cOid_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_nOffsetToKeyTable_get___")]
-  public static extern uint KEYFILE_HEADER_nOffsetToKeyTable_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_pReserved_set___")]
+  public static extern void KeyFileHeader_st_pReserved_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_nBuildYear_set___")]
-  public static extern void KEYFILE_HEADER_nBuildYear_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileHeader_st_pReserved_get___")]
+  public static extern global::System.IntPtr KeyFileHeader_st_pReserved_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_nBuildYear_get___")]
-  public static extern uint KEYFILE_HEADER_nBuildYear_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_KeyFileHeader_st___")]
+  public static extern global::System.IntPtr new_KeyFileHeader_st();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_nBuildDay_set___")]
-  public static extern void KEYFILE_HEADER_nBuildDay_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_KeyFileHeader_st___")]
+  public static extern void delete_KeyFileHeader_st(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_nBuildDay_get___")]
-  public static extern uint KEYFILE_HEADER_nBuildDay_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileKeyEntryE1_st_resRef_set___")]
+  public static extern void KeyFileKeyEntryE1_st_resRef_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_cOid_set___")]
-  public static extern void KEYFILE_HEADER_cOid_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileKeyEntryE1_st_resRef_get___")]
+  public static extern global::System.IntPtr KeyFileKeyEntryE1_st_resRef_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_cOid_get___")]
-  public static extern global::System.IntPtr KEYFILE_HEADER_cOid_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileKeyEntryE1_st_nType_set___")]
+  public static extern void KeyFileKeyEntryE1_st_nType_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_pReserved_set___")]
-  public static extern void KEYFILE_HEADER_pReserved_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileKeyEntryE1_st_nType_get___")]
+  public static extern ushort KeyFileKeyEntryE1_st_nType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_HEADER_pReserved_get___")]
-  public static extern global::System.IntPtr KEYFILE_HEADER_pReserved_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileKeyEntryE1_st_nID_set___")]
+  public static extern void KeyFileKeyEntryE1_st_nID_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_KEYFILE_HEADER___")]
-  public static extern global::System.IntPtr new_KEYFILE_HEADER();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileKeyEntryE1_st_nID_get___")]
+  public static extern uint KeyFileKeyEntryE1_st_nID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_KEYFILE_HEADER___")]
-  public static extern void delete_KEYFILE_HEADER(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileKeyEntryE1_st_sSha1_set___")]
+  public static extern void KeyFileKeyEntryE1_st_sSha1_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_KEYENTRY_resRef_set___")]
-  public static extern void KEYFILE_KEYENTRY_resRef_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileKeyEntryE1_st_sSha1_get___")]
+  public static extern global::System.IntPtr KeyFileKeyEntryE1_st_sSha1_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_KEYENTRY_resRef_get___")]
-  public static extern global::System.IntPtr KEYFILE_KEYENTRY_resRef_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_KeyFileKeyEntryE1_st___")]
+  public static extern global::System.IntPtr new_KeyFileKeyEntryE1_st();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_KEYENTRY_nType_set___")]
-  public static extern void KEYFILE_KEYENTRY_nType_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_KeyFileKeyEntryE1_st___")]
+  public static extern void delete_KeyFileKeyEntryE1_st(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_KEYENTRY_nType_get___")]
-  public static extern ushort KEYFILE_KEYENTRY_nType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileResFileName_st_nFileSize_set___")]
+  public static extern void KeyFileResFileName_st_nFileSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_KEYENTRY_nID_set___")]
-  public static extern void KEYFILE_KEYENTRY_nID_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileResFileName_st_nFileSize_get___")]
+  public static extern uint KeyFileResFileName_st_nFileSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_KEYENTRY_nID_get___")]
-  public static extern uint KEYFILE_KEYENTRY_nID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileResFileName_st_nFileNameOffset_set___")]
+  public static extern void KeyFileResFileName_st_nFileNameOffset_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_KEYFILE_KEYENTRY___")]
-  public static extern global::System.IntPtr new_KEYFILE_KEYENTRY();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileResFileName_st_nFileNameOffset_get___")]
+  public static extern uint KeyFileResFileName_st_nFileNameOffset_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_KEYFILE_KEYENTRY___")]
-  public static extern void delete_KEYFILE_KEYENTRY(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileResFileName_st_nFileNameSize_set___")]
+  public static extern void KeyFileResFileName_st_nFileNameSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_KEYENTRY_E1_resRef_set___")]
-  public static extern void KEYFILE_KEYENTRY_E1_resRef_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileResFileName_st_nFileNameSize_get___")]
+  public static extern ushort KeyFileResFileName_st_nFileNameSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_KEYENTRY_E1_resRef_get___")]
-  public static extern global::System.IntPtr KEYFILE_KEYENTRY_E1_resRef_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileResFileName_st_bDrives_set___")]
+  public static extern void KeyFileResFileName_st_bDrives_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_KEYENTRY_E1_nType_set___")]
-  public static extern void KEYFILE_KEYENTRY_E1_nType_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileResFileName_st_bDrives_get___")]
+  public static extern ushort KeyFileResFileName_st_bDrives_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_KEYENTRY_E1_nType_get___")]
-  public static extern ushort KEYFILE_KEYENTRY_E1_nType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_KeyFileResFileName_st___")]
+  public static extern global::System.IntPtr new_KeyFileResFileName_st();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_KEYENTRY_E1_nID_set___")]
-  public static extern void KEYFILE_KEYENTRY_E1_nID_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_KeyFileResFileName_st___")]
+  public static extern void delete_KeyFileResFileName_st(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_KEYENTRY_E1_nID_get___")]
-  public static extern uint KEYFILE_KEYENTRY_E1_nID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_World_m_day_set___")]
+  public static extern void LerpFloat_TimeType_World_m_day_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_KEYENTRY_E1_sSha1_set___")]
-  public static extern void KEYFILE_KEYENTRY_E1_sSha1_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_World_m_day_get___")]
+  public static extern uint LerpFloat_TimeType_World_m_day_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_KEYENTRY_E1_sSha1_get___")]
-  public static extern global::System.IntPtr KEYFILE_KEYENTRY_E1_sSha1_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_World_m_time_set___")]
+  public static extern void LerpFloat_TimeType_World_m_time_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_KEYFILE_KEYENTRY_E1___")]
-  public static extern global::System.IntPtr new_KEYFILE_KEYENTRY_E1();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_World_m_time_get___")]
+  public static extern uint LerpFloat_TimeType_World_m_time_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_KEYFILE_KEYENTRY_E1___")]
-  public static extern void delete_KEYFILE_KEYENTRY_E1(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_LerpFloat_TimeType_World___")]
+  public static extern global::System.IntPtr new_LerpFloat_TimeType_World();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_RESFILENAME_nFileSize_set___")]
-  public static extern void KEYFILE_RESFILENAME_nFileSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_LerpFloat_TimeType_World___")]
+  public static extern void delete_LerpFloat_TimeType_World(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_RESFILENAME_nFileSize_get___")]
-  public static extern uint KEYFILE_RESFILENAME_nFileSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_m_real_set___")]
+  public static extern void LerpFloat_TimeType_m_real_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_RESFILENAME_nFileNameOffset_set___")]
-  public static extern void KEYFILE_RESFILENAME_nFileNameOffset_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_m_real_get___")]
+  public static extern ulong LerpFloat_TimeType_m_real_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_RESFILENAME_nFileNameOffset_get___")]
-  public static extern uint KEYFILE_RESFILENAME_nFileNameOffset_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_m_world_set___")]
+  public static extern void LerpFloat_TimeType_m_world_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_RESFILENAME_nFileNameSize_set___")]
-  public static extern void KEYFILE_RESFILENAME_nFileNameSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_m_world_get___")]
+  public static extern global::System.IntPtr LerpFloat_TimeType_m_world_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_RESFILENAME_nFileNameSize_get___")]
-  public static extern ushort KEYFILE_RESFILENAME_nFileNameSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_LerpFloat_TimeType___")]
+  public static extern global::System.IntPtr new_LerpFloat_TimeType();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_RESFILENAME_bDrives_set___")]
-  public static extern void KEYFILE_RESFILENAME_bDrives_set(global::System.Runtime.InteropServices.HandleRef jarg1, ushort jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KEYFILE_RESFILENAME_bDrives_get___")]
-  public static extern ushort KEYFILE_RESFILENAME_bDrives_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_KEYFILE_RESFILENAME___")]
-  public static extern global::System.IntPtr new_KEYFILE_RESFILENAME();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_KEYFILE_RESFILENAME___")]
-  public static extern void delete_KEYFILE_RESFILENAME(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_KXPacket___")]
-  public static extern global::System.IntPtr new_KXPacket();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_KXPacket___")]
-  public static extern void delete_KXPacket(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileData_month_set___")]
-  public static extern void KeyFileData_month_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileData_month_get___")]
-  public static extern int KeyFileData_month_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileData_day_set___")]
-  public static extern void KeyFileData_day_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileData_day_get___")]
-  public static extern int KeyFileData_day_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileData_year_set___")]
-  public static extern void KeyFileData_year_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileData_year_get___")]
-  public static extern int KeyFileData_year_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileData_build_set___")]
-  public static extern void KeyFileData_build_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileData_build_get___")]
-  public static extern int KeyFileData_build_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileData_program_set___")]
-  public static extern void KeyFileData_program_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileData_program_get___")]
-  public static extern global::System.IntPtr KeyFileData_program_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileData_description_set___")]
-  public static extern void KeyFileData_description_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_KeyFileData_description_get___")]
-  public static extern global::System.IntPtr KeyFileData_description_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_KeyFileData___")]
-  public static extern global::System.IntPtr new_KeyFileData();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_KeyFileData___")]
-  public static extern void delete_KeyFileData(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_LerpFloat_TimeType___")]
+  public static extern void delete_LerpFloat_TimeType(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_m_timer_type_set___")]
   public static extern void LerpFloat_m_timer_type_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
@@ -41266,48 +44538,6 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_m_repeats_remaining_get___")]
   public static extern int LerpFloat_m_repeats_remaining_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_World_m_day_set___")]
-  public static extern void LerpFloat_TimeType_World_m_day_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_World_m_day_get___")]
-  public static extern uint LerpFloat_TimeType_World_m_day_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_World_m_time_set___")]
-  public static extern void LerpFloat_TimeType_World_m_time_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_World_m_time_get___")]
-  public static extern uint LerpFloat_TimeType_World_m_time_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_LerpFloat_TimeType_World___")]
-  public static extern global::System.IntPtr new_LerpFloat_TimeType_World();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_World__OpLessThan___")]
-  public static extern bool LerpFloat_TimeType_World__OpLessThan(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_World__OpEquals___")]
-  public static extern bool LerpFloat_TimeType_World__OpEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_LerpFloat_TimeType_World___")]
-  public static extern void delete_LerpFloat_TimeType_World(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_m_real_set___")]
-  public static extern void LerpFloat_TimeType_m_real_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_m_real_get___")]
-  public static extern ulong LerpFloat_TimeType_m_real_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_m_world_set___")]
-  public static extern void LerpFloat_TimeType_m_world_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimeType_m_world_get___")]
-  public static extern global::System.IntPtr LerpFloat_TimeType_m_world_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_LerpFloat_TimeType___")]
-  public static extern global::System.IntPtr new_LerpFloat_TimeType();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_LerpFloat_TimeType___")]
-  public static extern void delete_LerpFloat_TimeType(global::System.Runtime.InteropServices.HandleRef jarg1);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_m_lerp_start_set___")]
   public static extern void LerpFloat_m_lerp_start_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
@@ -41350,20 +44580,11 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat__OpEquals___")]
   public static extern bool LerpFloat__OpEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_TimerType___")]
-  public static extern int LerpFloat_TimerType(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_LerpType___")]
-  public static extern int LerpFloat_LerpType(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_LerpDuration___")]
-  public static extern float LerpFloat_LerpDuration(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_IsIdentity___")]
+  public static extern bool LerpFloat_IsIdentity(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_Value___")]
   public static extern float LerpFloat_Value(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_ValueFrom___")]
-  public static extern float LerpFloat_ValueFrom(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_Progress___")]
   public static extern float LerpFloat_Progress(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -41373,6 +44594,12 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_WriteGFF___")]
   public static extern void LerpFloat_WriteGFF(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, byte* jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_ReadGFF___")]
+  public static extern global::System.IntPtr LerpFloat_ReadGFF(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, byte* jarg3, global::System.IntPtr jarg4, float jarg5);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_RefreshInternally___")]
+  public static extern void LerpFloat_RefreshInternally(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpFloat_AssignStatic___")]
   public static extern void LerpFloat_AssignStatic(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
@@ -41424,6 +44651,9 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpVector_Lerped___")]
   public static extern global::System.IntPtr LerpVector_Lerped(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_LerpVector_IsIdentity___")]
+  public static extern bool LerpVector_IsIdentity(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_LerpVector___")]
   public static extern void delete_LerpVector(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -41482,215 +44712,335 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_MaterialShaderParam___")]
   public static extern void delete_MaterialShaderParam(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWAREAHEADER_nAreaID_set___")]
-  public static extern void NWAREAHEADER_nAreaID_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWAreaHeader_st_nAreaID_set___")]
+  public static extern void NWAreaHeader_st_nAreaID_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWAREAHEADER_nAreaID_get___")]
-  public static extern int NWAREAHEADER_nAreaID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWAreaHeader_st_nAreaID_get___")]
+  public static extern int NWAreaHeader_st_nAreaID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWAREAHEADER_nCreatorID_set___")]
-  public static extern void NWAREAHEADER_nCreatorID_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWAreaHeader_st_nCreatorID_set___")]
+  public static extern void NWAreaHeader_st_nCreatorID_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWAREAHEADER_nCreatorID_get___")]
-  public static extern int NWAREAHEADER_nCreatorID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWAreaHeader_st_nCreatorID_get___")]
+  public static extern int NWAreaHeader_st_nCreatorID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWAREAHEADER_nVersion_set___")]
-  public static extern void NWAREAHEADER_nVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWAreaHeader_st_nVersion_set___")]
+  public static extern void NWAreaHeader_st_nVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWAREAHEADER_nVersion_get___")]
-  public static extern uint NWAREAHEADER_nVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWAreaHeader_st_nVersion_get___")]
+  public static extern uint NWAreaHeader_st_nVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_NWAREAHEADER___")]
-  public static extern global::System.IntPtr new_NWAREAHEADER();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_NWAreaHeader_st___")]
+  public static extern global::System.IntPtr new_NWAreaHeader_st();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_NWAREAHEADER___")]
-  public static extern void delete_NWAREAHEADER(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_NWAreaHeader_st___")]
+  public static extern void delete_NWAreaHeader_st(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_sVersion_set___")]
-  public static extern void NWERFHEADER_sVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_m_compressionAlgorithm_get___")]
+  public static extern global::System.IntPtr CompressedBufferHandler_m_compressionAlgorithm_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_sVersion_get___")]
-  public static extern global::System.IntPtr NWERFHEADER_sVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_m_lastError_set___")]
+  public static extern void CompressedBufferHandler_m_lastError_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nStringCount_set___")]
-  public static extern void NWERFHEADER_nStringCount_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_m_lastError_get___")]
+  public static extern global::System.IntPtr CompressedBufferHandler_m_lastError_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nStringCount_get___")]
-  public static extern uint NWERFHEADER_nStringCount_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_m_magicBytes_set___")]
+  public static extern void CompressedBufferHandler_m_magicBytes_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nTotalStringSize_set___")]
-  public static extern void NWERFHEADER_nTotalStringSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_m_magicBytes_get___")]
+  public static extern uint CompressedBufferHandler_m_magicBytes_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nTotalStringSize_get___")]
-  public static extern uint NWERFHEADER_nTotalStringSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_m_cp_zstd_set___")]
+  public static extern void CompressedBufferHandler_m_cp_zstd_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nEntryCount_set___")]
-  public static extern void NWERFHEADER_nEntryCount_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_m_cp_zstd_get___")]
+  public static extern global::System.IntPtr CompressedBufferHandler_m_cp_zstd_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nEntryCount_get___")]
-  public static extern uint NWERFHEADER_nEntryCount_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_m_cp_zlib_set___")]
+  public static extern void CompressedBufferHandler_m_cp_zlib_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nOffsetToStringList_set___")]
-  public static extern void NWERFHEADER_nOffsetToStringList_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_m_cp_zlib_get___")]
+  public static extern global::System.IntPtr CompressedBufferHandler_m_cp_zlib_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nOffsetToStringList_get___")]
-  public static extern uint NWERFHEADER_nOffsetToStringList_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_m_cp_null_set___")]
+  public static extern void CompressedBufferHandler_m_cp_null_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nOffsetToKeyList_set___")]
-  public static extern void NWERFHEADER_nOffsetToKeyList_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_m_cp_null_get___")]
+  public static extern global::System.IntPtr CompressedBufferHandler_m_cp_null_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nOffsetToKeyList_get___")]
-  public static extern uint NWERFHEADER_nOffsetToKeyList_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CompressedBufferHandler__SWIG_0___")]
+  public static extern global::System.IntPtr new_CompressedBufferHandler__SWIG_0(uint jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nOffsetToResourceList_set___")]
-  public static extern void NWERFHEADER_nOffsetToResourceList_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CompressedBufferHandler__SWIG_1___")]
+  public static extern global::System.IntPtr new_CompressedBufferHandler__SWIG_1(uint jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nOffsetToResourceList_get___")]
-  public static extern uint NWERFHEADER_nOffsetToResourceList_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_CompressToBuffer___")]
+  public static extern global::System.IntPtr CompressedBufferHandler_CompressToBuffer(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, ushort jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nBuildYear_set___")]
-  public static extern void NWERFHEADER_nBuildYear_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_DecompressFromBuffer___")]
+  public static extern global::System.IntPtr CompressedBufferHandler_DecompressFromBuffer(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nBuildYear_get___")]
-  public static extern uint NWERFHEADER_nBuildYear_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_VerifyCompressedBuffer___")]
+  public static extern bool CompressedBufferHandler_VerifyCompressedBuffer(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nBuildDay_set___")]
-  public static extern void NWERFHEADER_nBuildDay_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_CompressFile___")]
+  public static extern bool CompressedBufferHandler_CompressFile(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nBuildDay_get___")]
-  public static extern uint NWERFHEADER_nBuildDay_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_DecompressFile___")]
+  public static extern bool CompressedBufferHandler_DecompressFile(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nDescriptionStrRef_set___")]
-  public static extern void NWERFHEADER_nDescriptionStrRef_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_Slurp___")]
+  public static extern global::System.IntPtr CompressedBufferHandler_Slurp(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nDescriptionStrRef_get___")]
-  public static extern uint NWERFHEADER_nDescriptionStrRef_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressedBufferHandler_Barf___")]
+  public static extern bool CompressedBufferHandler_Barf(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nUnused_set___")]
-  public static extern void NWERFHEADER_nUnused_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CompressedBufferHandler___")]
+  public static extern void delete_CompressedBufferHandler(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHEADER_nUnused_get___")]
-  public static extern global::System.IntPtr NWERFHEADER_nUnused_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressionProvider_m_lastError_set___")]
+  public static extern void CompressionProvider_m_lastError_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_NWERFHEADER___")]
-  public static extern global::System.IntPtr new_NWERFHEADER();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressionProvider_m_lastError_get___")]
+  public static extern global::System.IntPtr CompressionProvider_m_lastError_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_NWERFHEADER___")]
-  public static extern void delete_NWERFHEADER(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressionProvider_MinCompressBufferSize___")]
+  public static extern uint CompressionProvider_MinCompressBufferSize(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULECUTSCENE_refName_set___")]
-  public static extern void NWMODULECUTSCENE_refName_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressionProvider_ShouldCompress___")]
+  public static extern bool CompressionProvider_ShouldCompress(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, ushort jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULECUTSCENE_refName_get___")]
-  public static extern global::System.IntPtr NWMODULECUTSCENE_refName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressionProvider_CompressBuffer___")]
+  public static extern global::System.IntPtr CompressionProvider_CompressBuffer(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, ushort jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULECUTSCENE_nID_set___")]
-  public static extern void NWMODULECUTSCENE_nID_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressionProvider_DecompressBuffer___")]
+  public static extern global::System.IntPtr CompressionProvider_DecompressBuffer(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULECUTSCENE_nID_get___")]
-  public static extern uint NWMODULECUTSCENE_nID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CompressionProvider_VerifyCompressedBuffer___")]
+  public static extern bool CompressionProvider_VerifyCompressedBuffer(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_NWMODULECUTSCENE___")]
-  public static extern global::System.IntPtr new_NWMODULECUTSCENE();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CompressionProvider___")]
+  public static extern void delete_CompressionProvider(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_NWMODULECUTSCENE___")]
-  public static extern void delete_NWMODULECUTSCENE(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NullCompressionProvider_MinCompressBufferSize___")]
+  public static extern uint NullCompressionProvider_MinCompressBufferSize(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEENTRYINFO_refArea_set___")]
-  public static extern void NWMODULEENTRYINFO_refArea_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NullCompressionProvider_ShouldCompress___")]
+  public static extern bool NullCompressionProvider_ShouldCompress(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, ushort jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEENTRYINFO_refArea_get___")]
-  public static extern global::System.IntPtr NWMODULEENTRYINFO_refArea_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NullCompressionProvider_CompressBuffer___")]
+  public static extern global::System.IntPtr NullCompressionProvider_CompressBuffer(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, ushort jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEENTRYINFO_nX_set___")]
-  public static extern void NWMODULEENTRYINFO_nX_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NullCompressionProvider_DecompressBuffer___")]
+  public static extern global::System.IntPtr NullCompressionProvider_DecompressBuffer(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEENTRYINFO_nX_get___")]
-  public static extern float NWMODULEENTRYINFO_nX_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NullCompressionProvider_VerifyCompressedBuffer___")]
+  public static extern bool NullCompressionProvider_VerifyCompressedBuffer(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEENTRYINFO_nY_set___")]
-  public static extern void NWMODULEENTRYINFO_nY_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_NullCompressionProvider___")]
+  public static extern global::System.IntPtr new_NullCompressionProvider();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEENTRYINFO_nY_get___")]
-  public static extern float NWMODULEENTRYINFO_nY_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_NullCompressionProvider___")]
+  public static extern void delete_NullCompressionProvider(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEENTRYINFO_nZ_set___")]
-  public static extern void NWMODULEENTRYINFO_nZ_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ZlibCompressionProvider_MinCompressBufferSize___")]
+  public static extern uint ZlibCompressionProvider_MinCompressBufferSize(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEENTRYINFO_nZ_get___")]
-  public static extern float NWMODULEENTRYINFO_nZ_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ZlibCompressionProvider_ShouldCompress___")]
+  public static extern bool ZlibCompressionProvider_ShouldCompress(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, ushort jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEENTRYINFO_fDirX_set___")]
-  public static extern void NWMODULEENTRYINFO_fDirX_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ZlibCompressionProvider_CompressBuffer___")]
+  public static extern global::System.IntPtr ZlibCompressionProvider_CompressBuffer(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, ushort jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEENTRYINFO_fDirX_get___")]
-  public static extern float NWMODULEENTRYINFO_fDirX_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ZlibCompressionProvider_DecompressBuffer___")]
+  public static extern global::System.IntPtr ZlibCompressionProvider_DecompressBuffer(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEENTRYINFO_fDirY_set___")]
-  public static extern void NWMODULEENTRYINFO_fDirY_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ZlibCompressionProvider_VerifyCompressedBuffer___")]
+  public static extern bool ZlibCompressionProvider_VerifyCompressedBuffer(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEENTRYINFO_fDirY_get___")]
-  public static extern float NWMODULEENTRYINFO_fDirY_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_ZlibCompressionProvider___")]
+  public static extern global::System.IntPtr new_ZlibCompressionProvider();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_NWMODULEENTRYINFO___")]
-  public static extern global::System.IntPtr new_NWMODULEENTRYINFO();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_ZlibCompressionProvider___")]
+  public static extern void delete_ZlibCompressionProvider(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_NWMODULEENTRYINFO___")]
-  public static extern void delete_NWMODULEENTRYINFO(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_ZstdCompressionProvider___")]
+  public static extern global::System.IntPtr new_ZstdCompressionProvider();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEHEADER_pModuleID_set___")]
-  public static extern void NWMODULEHEADER_pModuleID_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_ZstdCompressionProvider___")]
+  public static extern void delete_ZstdCompressionProvider(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEHEADER_pModuleID_get___")]
-  public static extern global::System.IntPtr NWMODULEHEADER_pModuleID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ZstdCompressionProvider_MinCompressBufferSize___")]
+  public static extern uint ZstdCompressionProvider_MinCompressBufferSize(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEHEADER_nModuleCreatorID_set___")]
-  public static extern void NWMODULEHEADER_nModuleCreatorID_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ZstdCompressionProvider_ShouldCompress___")]
+  public static extern bool ZstdCompressionProvider_ShouldCompress(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, ushort jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEHEADER_nModuleCreatorID_get___")]
-  public static extern int NWMODULEHEADER_nModuleCreatorID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ZstdCompressionProvider_CompressBuffer___")]
+  public static extern global::System.IntPtr ZstdCompressionProvider_CompressBuffer(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, ushort jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEHEADER_nModuleVersion_set___")]
-  public static extern void NWMODULEHEADER_nModuleVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ZstdCompressionProvider_DecompressBuffer___")]
+  public static extern global::System.IntPtr ZstdCompressionProvider_DecompressBuffer(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, uint jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWMODULEHEADER_nModuleVersion_get___")]
-  public static extern uint NWMODULEHEADER_nModuleVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ZstdCompressionProvider_VerifyCompressedBuffer___")]
+  public static extern bool ZstdCompressionProvider_VerifyCompressedBuffer(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_NWMODULEHEADER___")]
-  public static extern global::System.IntPtr new_NWMODULEHEADER();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_sVersion_set___")]
+  public static extern void NWERFHeader_st_sVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_NWMODULEHEADER___")]
-  public static extern void delete_NWMODULEHEADER(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_sVersion_get___")]
+  public static extern global::System.IntPtr NWERFHeader_st_sVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPLAYERLISTITEM_sCommunityName_set___")]
-  public static extern void NWPLAYERLISTITEM_sCommunityName_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nStringCount_set___")]
+  public static extern void NWERFHeader_st_nStringCount_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPLAYERLISTITEM_sCommunityName_get___")]
-  public static extern global::System.IntPtr NWPLAYERLISTITEM_sCommunityName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nStringCount_get___")]
+  public static extern uint NWERFHeader_st_nStringCount_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPLAYERLISTITEM_sLocFirstName_set___")]
-  public static extern void NWPLAYERLISTITEM_sLocFirstName_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nTotalStringSize_set___")]
+  public static extern void NWERFHeader_st_nTotalStringSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPLAYERLISTITEM_sLocFirstName_get___")]
-  public static extern global::System.IntPtr NWPLAYERLISTITEM_sLocFirstName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nTotalStringSize_get___")]
+  public static extern uint NWERFHeader_st_nTotalStringSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPLAYERLISTITEM_sLocLastName_set___")]
-  public static extern void NWPLAYERLISTITEM_sLocLastName_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nEntryCount_set___")]
+  public static extern void NWERFHeader_st_nEntryCount_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPLAYERLISTITEM_sLocLastName_get___")]
-  public static extern global::System.IntPtr NWPLAYERLISTITEM_sLocLastName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nEntryCount_get___")]
+  public static extern uint NWERFHeader_st_nEntryCount_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPLAYERLISTITEM_bIsPrimaryPlayer_set___")]
-  public static extern void NWPLAYERLISTITEM_bIsPrimaryPlayer_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nOffsetToStringList_set___")]
+  public static extern void NWERFHeader_st_nOffsetToStringList_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPLAYERLISTITEM_bIsPrimaryPlayer_get___")]
-  public static extern int NWPLAYERLISTITEM_bIsPrimaryPlayer_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nOffsetToStringList_get___")]
+  public static extern uint NWERFHeader_st_nOffsetToStringList_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_NWPLAYERLISTITEM___")]
-  public static extern global::System.IntPtr new_NWPLAYERLISTITEM();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nOffsetToKeyList_set___")]
+  public static extern void NWERFHeader_st_nOffsetToKeyList_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_NWPLAYERLISTITEM___")]
-  public static extern void delete_NWPLAYERLISTITEM(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nOffsetToKeyList_get___")]
+  public static extern uint NWERFHeader_st_nOffsetToKeyList_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nOffsetToResourceList_set___")]
+  public static extern void NWERFHeader_st_nOffsetToResourceList_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nOffsetToResourceList_get___")]
+  public static extern uint NWERFHeader_st_nOffsetToResourceList_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nBuildYear_set___")]
+  public static extern void NWERFHeader_st_nBuildYear_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nBuildYear_get___")]
+  public static extern uint NWERFHeader_st_nBuildYear_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nBuildDay_set___")]
+  public static extern void NWERFHeader_st_nBuildDay_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nBuildDay_get___")]
+  public static extern uint NWERFHeader_st_nBuildDay_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nDescriptionStrRef_set___")]
+  public static extern void NWERFHeader_st_nDescriptionStrRef_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nDescriptionStrRef_get___")]
+  public static extern uint NWERFHeader_st_nDescriptionStrRef_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nUnused_set___")]
+  public static extern void NWERFHeader_st_nUnused_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWERFHeader_st_nUnused_get___")]
+  public static extern global::System.IntPtr NWERFHeader_st_nUnused_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_NWERFHeader_st___")]
+  public static extern global::System.IntPtr new_NWERFHeader_st();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_NWERFHeader_st___")]
+  public static extern void delete_NWERFHeader_st(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleCutScene_st_refName_set___")]
+  public static extern void NWModuleCutScene_st_refName_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleCutScene_st_refName_get___")]
+  public static extern global::System.IntPtr NWModuleCutScene_st_refName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleCutScene_st_nID_set___")]
+  public static extern void NWModuleCutScene_st_nID_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleCutScene_st_nID_get___")]
+  public static extern uint NWModuleCutScene_st_nID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_NWModuleCutScene_st___")]
+  public static extern global::System.IntPtr new_NWModuleCutScene_st();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_NWModuleCutScene_st___")]
+  public static extern void delete_NWModuleCutScene_st(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleEntryInfo_st_refArea_set___")]
+  public static extern void NWModuleEntryInfo_st_refArea_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleEntryInfo_st_refArea_get___")]
+  public static extern global::System.IntPtr NWModuleEntryInfo_st_refArea_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleEntryInfo_st_nX_set___")]
+  public static extern void NWModuleEntryInfo_st_nX_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleEntryInfo_st_nX_get___")]
+  public static extern float NWModuleEntryInfo_st_nX_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleEntryInfo_st_nY_set___")]
+  public static extern void NWModuleEntryInfo_st_nY_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleEntryInfo_st_nY_get___")]
+  public static extern float NWModuleEntryInfo_st_nY_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleEntryInfo_st_nZ_set___")]
+  public static extern void NWModuleEntryInfo_st_nZ_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleEntryInfo_st_nZ_get___")]
+  public static extern float NWModuleEntryInfo_st_nZ_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleEntryInfo_st_fDirX_set___")]
+  public static extern void NWModuleEntryInfo_st_fDirX_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleEntryInfo_st_fDirX_get___")]
+  public static extern float NWModuleEntryInfo_st_fDirX_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleEntryInfo_st_fDirY_set___")]
+  public static extern void NWModuleEntryInfo_st_fDirY_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleEntryInfo_st_fDirY_get___")]
+  public static extern float NWModuleEntryInfo_st_fDirY_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_NWModuleEntryInfo_st___")]
+  public static extern global::System.IntPtr new_NWModuleEntryInfo_st();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_NWModuleEntryInfo_st___")]
+  public static extern void delete_NWModuleEntryInfo_st(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleHeader_st_pModuleID_set___")]
+  public static extern void NWModuleHeader_st_pModuleID_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleHeader_st_pModuleID_get___")]
+  public static extern global::System.IntPtr NWModuleHeader_st_pModuleID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleHeader_st_nModuleCreatorID_set___")]
+  public static extern void NWModuleHeader_st_nModuleCreatorID_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleHeader_st_nModuleCreatorID_get___")]
+  public static extern int NWModuleHeader_st_nModuleCreatorID_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleHeader_st_nModuleVersion_set___")]
+  public static extern void NWModuleHeader_st_nModuleVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWModuleHeader_st_nModuleVersion_get___")]
+  public static extern uint NWModuleHeader_st_nModuleVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_NWModuleHeader_st___")]
+  public static extern global::System.IntPtr new_NWModuleHeader_st();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_NWModuleHeader_st___")]
+  public static extern void delete_NWModuleHeader_st(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPlayerCharacterListClass_st_nClass_set___")]
   public static extern void NWPlayerCharacterListClass_st_nClass_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
@@ -41755,11 +45105,233 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_NWPlayerCharacterList_st___")]
   public static extern global::System.IntPtr new_NWPlayerCharacterList_st();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPlayerCharacterList_st__OpEquals___")]
-  public static extern int NWPlayerCharacterList_st__OpEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_NWPlayerCharacterList_st___")]
   public static extern void delete_NWPlayerCharacterList_st(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPlayerListItem_st_sCommunityName_set___")]
+  public static extern void NWPlayerListItem_st_sCommunityName_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPlayerListItem_st_sCommunityName_get___")]
+  public static extern global::System.IntPtr NWPlayerListItem_st_sCommunityName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPlayerListItem_st_sLocFirstName_set___")]
+  public static extern void NWPlayerListItem_st_sLocFirstName_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPlayerListItem_st_sLocFirstName_get___")]
+  public static extern global::System.IntPtr NWPlayerListItem_st_sLocFirstName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPlayerListItem_st_sLocLastName_set___")]
+  public static extern void NWPlayerListItem_st_sLocLastName_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPlayerListItem_st_sLocLastName_get___")]
+  public static extern global::System.IntPtr NWPlayerListItem_st_sLocLastName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPlayerListItem_st_bIsPrimaryPlayer_set___")]
+  public static extern void NWPlayerListItem_st_bIsPrimaryPlayer_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWPlayerListItem_st_bIsPrimaryPlayer_get___")]
+  public static extern int NWPlayerListItem_st_bIsPrimaryPlayer_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_NWPlayerListItem_st___")]
+  public static extern global::System.IntPtr new_NWPlayerListItem_st();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_NWPlayerListItem_st___")]
+  public static extern void delete_NWPlayerListItem_st(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_PageInfo_m_pageSize_set___")]
+  public static extern void Database_PageInfo_m_pageSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_PageInfo_m_pageSize_get___")]
+  public static extern ulong Database_PageInfo_m_pageSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_PageInfo_m_pageCount_set___")]
+  public static extern void Database_PageInfo_m_pageCount_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_PageInfo_m_pageCount_get___")]
+  public static extern ulong Database_PageInfo_m_pageCount_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_PageInfo_m_freelistCount_set___")]
+  public static extern void Database_PageInfo_m_freelistCount_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_PageInfo_m_freelistCount_get___")]
+  public static extern ulong Database_PageInfo_m_freelistCount_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_PageInfo_m_maxPageCount_set___")]
+  public static extern void Database_PageInfo_m_maxPageCount_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_PageInfo_m_maxPageCount_get___")]
+  public static extern ulong Database_PageInfo_m_maxPageCount_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_PageInfo_m_storageBytes_set___")]
+  public static extern void Database_PageInfo_m_storageBytes_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_PageInfo_m_storageBytes_get___")]
+  public static extern ulong Database_PageInfo_m_storageBytes_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Database_PageInfo___")]
+  public static extern global::System.IntPtr new_Database_PageInfo();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_Database_PageInfo___")]
+  public static extern void delete_Database_PageInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_label_get___")]
+  [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
+  public static extern string Database_m_label_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_path_get___")]
+  [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
+  public static extern string Database_m_path_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_writeable_get___")]
+  public static extern bool Database_m_writeable_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_delete_after_close_set___")]
+  public static extern void Database_m_delete_after_close_set(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_delete_after_close_get___")]
+  public static extern bool Database_m_delete_after_close_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_authorizer_enabled_set___")]
+  public static extern void Database_m_authorizer_enabled_set(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_authorizer_enabled_get___")]
+  public static extern bool Database_m_authorizer_enabled_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_table_access_authorizer_set___")]
+  public static extern void Database_m_table_access_authorizer_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_table_access_authorizer_get___")]
+  public static extern global::System.IntPtr Database_m_table_access_authorizer_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_transaction_set___")]
+  public static extern void Database_m_transaction_set(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_m_transaction_get___")]
+  public static extern bool Database_m_transaction_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_s_trace_mask_set___")]
+  public static extern void Database_s_trace_mask_set(int jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_s_trace_mask_get___")]
+  public static extern int Database_s_trace_mask_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Database__SWIG_0___")]
+  public static extern global::System.IntPtr new_Database__SWIG_0([global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg1, [global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Database__SWIG_1___")]
+  public static extern global::System.IntPtr new_Database__SWIG_1([global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg1, [global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Database__SWIG_2___")]
+  public static extern global::System.IntPtr new_Database__SWIG_2([global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg1, [global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_Database___")]
+  public static extern void delete_Database(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_CopyAtomically___")]
+  public static extern void Database_CopyAtomically(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_Serialize___")]
+  public static extern global::System.IntPtr Database_Serialize(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_Deserialize___")]
+  public static extern void Database_Deserialize(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_Destroy___")]
+  public static extern void Database_Destroy(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_GetPageInfo___")]
+  public static extern global::System.IntPtr Database_GetPageInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_Transaction___")]
+  public static extern void Database_Transaction(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_Savepoint___")]
+  public static extern void Database_Savepoint(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_HasMigrationApplied___")]
+  public static extern bool Database_HasMigrationApplied(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_SqliteSafeAuthorizer___")]
+  public static extern int Database_SqliteSafeAuthorizer(global::System.IntPtr jarg1, int jarg2, byte* jarg3, byte* jarg4, byte* jarg5, byte* jarg6);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_SetGlobalTraceStmt___")]
+  public static extern void Database_SetGlobalTraceStmt(bool jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_SetGlobalTraceProfile___")]
+  public static extern void Database_SetGlobalTraceProfile(bool jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_SetLocalTrace___")]
+  public static extern void Database_SetLocalTrace(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_TraceHandler___")]
+  public static extern int Database_TraceHandler(uint jarg1, global::System.IntPtr jarg2, global::System.IntPtr jarg3, global::System.IntPtr jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_EncodePath___")]
+  [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
+  public static extern string Database_EncodePath([global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_EnsurePathWriteable___")]
+  public static extern bool Database_EnsurePathWriteable(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_Setup___")]
+  public static extern void Database_Setup(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_Optimize___")]
+  public static extern void Database_Optimize(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_RunMigrations___")]
+  public static extern void Database_RunMigrations(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_ApplyMigrationTransactional___")]
+  public static extern void Database_ApplyMigrationTransactional(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_MarkMigrationApplied___")]
+  public static extern void Database_MarkMigrationApplied(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_MigrationDef_m_label_set___")]
+  public static extern void Definition_MigrationDef_m_label_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_MigrationDef_m_label_get___")]
+  public static extern byte* Definition_MigrationDef_m_label_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_MigrationDef_m_sql_set___")]
+  public static extern void Definition_MigrationDef_m_sql_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_MigrationDef_m_sql_get___")]
+  public static extern byte* Definition_MigrationDef_m_sql_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Definition_MigrationDef___")]
+  public static extern global::System.IntPtr new_Definition_MigrationDef();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_Definition_MigrationDef___")]
+  public static extern void delete_Definition_MigrationDef(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_m_user_version_set___")]
+  public static extern void Definition_m_user_version_set(global::System.Runtime.InteropServices.HandleRef jarg1, long jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_m_user_version_get___")]
+  public static extern long Definition_m_user_version_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_m_schema_set___")]
+  public static extern void Definition_m_schema_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte* jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_m_schema_get___")]
+  public static extern byte* Definition_m_schema_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_m_migrations_set___")]
+  public static extern void Definition_m_migrations_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Definition_m_migrations_get___")]
+  public static extern global::System.IntPtr Definition_m_migrations_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Definition__SWIG_0___")]
+  public static extern global::System.IntPtr new_Definition__SWIG_0();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Definition__SWIG_1___")]
+  public static extern global::System.IntPtr new_Definition__SWIG_1(long jarg1, byte* jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_Definition___")]
+  public static extern void delete_Definition(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWSVMachineUtils_IsGffSerializableResType___")]
   public static extern bool NWSVMachineUtils_IsGffSerializableResType(ushort jarg1);
@@ -41809,6 +45381,84 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_NWSVMachineUtils___")]
   public static extern void delete_NWSVMachineUtils(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_AdvertLUT_Entry_m_uuid_set___")]
+  public static extern void AdvertLUT_Entry_m_uuid_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_AdvertLUT_Entry_m_uuid_get___")]
+  public static extern global::System.IntPtr AdvertLUT_Entry_m_uuid_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_AdvertLUT_Entry_m_nwsync_set___")]
+  public static extern void AdvertLUT_Entry_m_nwsync_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_AdvertLUT_Entry_m_nwsync_get___")]
+  public static extern global::System.IntPtr AdvertLUT_Entry_m_nwsync_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_AdvertLUT_Entry___")]
+  public static extern global::System.IntPtr new_AdvertLUT_Entry();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_AdvertLUT_Entry___")]
+  public static extern void delete_AdvertLUT_Entry(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_AdvertLUT_m_lut_set___")]
+  public static extern void AdvertLUT_m_lut_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_AdvertLUT_m_lut_get___")]
+  public static extern global::System.IntPtr AdvertLUT_m_lut_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_AdvertLUT_FindPlayableForModuleName___")]
+  public static extern global::System.IntPtr AdvertLUT_FindPlayableForModuleName(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_AdvertLUT_LoadFromGff___")]
+  public static extern bool AdvertLUT_LoadFromGff(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, byte* jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_AdvertLUT_SaveToGff___")]
+  public static extern void AdvertLUT_SaveToGff(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, byte* jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_AdvertLUT___")]
+  public static extern global::System.IntPtr new_AdvertLUT();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_AdvertLUT___")]
+  public static extern void delete_AdvertLUT(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_Manifest_m_hash_set___")]
+  public static extern void Advertisement_Manifest_m_hash_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_Manifest_m_hash_get___")]
+  public static extern global::System.IntPtr Advertisement_Manifest_m_hash_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_Manifest_m_flags_set___")]
+  public static extern void Advertisement_Manifest_m_flags_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_Manifest_m_flags_get___")]
+  public static extern byte Advertisement_Manifest_m_flags_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_Manifest_m_languageId_set___")]
+  public static extern void Advertisement_Manifest_m_languageId_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_Manifest_m_languageId_get___")]
+  public static extern byte Advertisement_Manifest_m_languageId_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_Manifest_LOCSTRING_ANY_get___")]
+  public static extern byte Advertisement_Manifest_LOCSTRING_ANY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_Manifest_FLAG_REQUIRED_get___")]
+  public static extern byte Advertisement_Manifest_FLAG_REQUIRED_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Advertisement_Manifest__SWIG_0___")]
+  public static extern global::System.IntPtr new_Advertisement_Manifest__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2, byte jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Advertisement_Manifest__SWIG_1___")]
+  public static extern global::System.IntPtr new_Advertisement_Manifest__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Advertisement_Manifest__SWIG_2___")]
+  public static extern global::System.IntPtr new_Advertisement_Manifest__SWIG_2(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_Manifest_ShouldLoadOnClient___")]
+  public static extern bool Advertisement_Manifest_ShouldLoadOnClient(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_Advertisement_Manifest___")]
+  public static extern void delete_Advertisement_Manifest(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_m_primary_manifest_set___")]
   public static extern void Advertisement_m_primary_manifest_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
@@ -41827,35 +45477,325 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_m_url_get___")]
   public static extern global::System.IntPtr Advertisement_m_url_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_ParseJson__SWIG_0___")]
+  public static extern global::System.IntPtr Advertisement_ParseJson__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_ParseJson__SWIG_1___")]
+  public static extern global::System.IntPtr Advertisement_ParseJson__SWIG_1(byte* jarg1, uint jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_LoadFromGff___")]
+  public static extern bool Advertisement_LoadFromGff(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, byte* jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_SaveToGff___")]
+  public static extern void Advertisement_SaveToGff(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, byte* jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_ReadFromNetwork___")]
+  public static extern bool Advertisement_ReadFromNetwork(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_WriteToNetwork___")]
+  public static extern void Advertisement_WriteToNetwork(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Advertisement_WriteToFile___")]
+  public static extern void Advertisement_WriteToFile(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Advertisement___")]
   public static extern global::System.IntPtr new_Advertisement();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_Advertisement___")]
   public static extern void delete_Advertisement(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_AdvertisementManifest_m_hash_set___")]
-  public static extern void AdvertisementManifest_m_hash_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentState_set___")]
+  public static extern void CNWCSync_Progress_m_currentState_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_AdvertisementManifest_m_hash_get___")]
-  public static extern global::System.IntPtr AdvertisementManifest_m_hash_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentState_get___")]
+  public static extern int CNWCSync_Progress_m_currentState_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_AdvertisementManifest_m_flags_set___")]
-  public static extern void AdvertisementManifest_m_flags_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentStateMessage_set___")]
+  public static extern void CNWCSync_Progress_m_currentStateMessage_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_AdvertisementManifest_m_flags_get___")]
-  public static extern byte AdvertisementManifest_m_flags_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentStateMessage_get___")]
+  public static extern global::System.IntPtr CNWCSync_Progress_m_currentStateMessage_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_AdvertisementManifest_m_languageId_set___")]
-  public static extern void AdvertisementManifest_m_languageId_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentStatePercentage_set___")]
+  public static extern void CNWCSync_Progress_m_currentStatePercentage_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_AdvertisementManifest_m_languageId_get___")]
-  public static extern byte AdvertisementManifest_m_languageId_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentStatePercentage_get___")]
+  public static extern int CNWCSync_Progress_m_currentStatePercentage_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_AdvertisementManifest___")]
-  public static extern global::System.IntPtr new_AdvertisementManifest();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentFile_set___")]
+  public static extern void CNWCSync_Progress_m_currentFile_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_AdvertisementManifest___")]
-  public static extern void delete_AdvertisementManifest(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentFile_get___")]
+  public static extern uint CNWCSync_Progress_m_currentFile_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_totalFiles_set___")]
+  public static extern void CNWCSync_Progress_m_totalFiles_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_totalFiles_get___")]
+  public static extern uint CNWCSync_Progress_m_totalFiles_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentTransferMessage_set___")]
+  public static extern void CNWCSync_Progress_m_currentTransferMessage_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_currentTransferMessage_get___")]
+  public static extern global::System.IntPtr CNWCSync_Progress_m_currentTransferMessage_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_averageNetworkBps_set___")]
+  public static extern void CNWCSync_Progress_m_averageNetworkBps_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_averageNetworkBps_get___")]
+  public static extern uint CNWCSync_Progress_m_averageNetworkBps_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_averageDiskBps_set___")]
+  public static extern void CNWCSync_Progress_m_averageDiskBps_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_averageDiskBps_get___")]
+  public static extern uint CNWCSync_Progress_m_averageDiskBps_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_allFilesBytesTransferred_set___")]
+  public static extern void CNWCSync_Progress_m_allFilesBytesTransferred_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_allFilesBytesTransferred_get___")]
+  public static extern ulong CNWCSync_Progress_m_allFilesBytesTransferred_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_allFilesBytesTotal_set___")]
+  public static extern void CNWCSync_Progress_m_allFilesBytesTotal_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_allFilesBytesTotal_get___")]
+  public static extern ulong CNWCSync_Progress_m_allFilesBytesTotal_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestFilesBytesTotal_set___")]
+  public static extern void CNWCSync_Progress_m_manifestFilesBytesTotal_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestFilesBytesTotal_get___")]
+  public static extern ulong CNWCSync_Progress_m_manifestFilesBytesTotal_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestFiles_set___")]
+  public static extern void CNWCSync_Progress_m_manifestFiles_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestFiles_get___")]
+  public static extern uint CNWCSync_Progress_m_manifestFiles_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestFilesBytesSkip_set___")]
+  public static extern void CNWCSync_Progress_m_manifestFilesBytesSkip_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestFilesBytesSkip_get___")]
+  public static extern ulong CNWCSync_Progress_m_manifestFilesBytesSkip_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestFilesSkip_set___")]
+  public static extern void CNWCSync_Progress_m_manifestFilesSkip_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestFilesSkip_get___")]
+  public static extern uint CNWCSync_Progress_m_manifestFilesSkip_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestParseProgress_set___")]
+  public static extern void CNWCSync_Progress_m_manifestParseProgress_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestParseProgress_get___")]
+  public static extern uint CNWCSync_Progress_m_manifestParseProgress_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestMetadataReceived_set___")]
+  public static extern void CNWCSync_Progress_m_manifestMetadataReceived_set(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestMetadataReceived_get___")]
+  public static extern bool CNWCSync_Progress_m_manifestMetadataReceived_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestMetaData_set___")]
+  public static extern void CNWCSync_Progress_m_manifestMetaData_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Progress_m_manifestMetaData_get___")]
+  public static extern global::System.IntPtr CNWCSync_Progress_m_manifestMetaData_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWCSync_Progress___")]
+  public static extern global::System.IntPtr new_CNWCSync_Progress();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWCSync_Progress___")]
+  public static extern void delete_CNWCSync_Progress(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_m_internal_set___")]
+  public static extern void CNWCSync_m_internal_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_m_internal_get___")]
+  public static extern global::System.IntPtr CNWCSync_m_internal_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNWCSync___")]
+  public static extern global::System.IntPtr new_CNWCSync(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNWCSync___")]
+  public static extern void delete_CNWCSync(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Update___")]
+  public static extern bool CNWCSync_Update(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_GetStatus___")]
+  public static extern global::System.IntPtr CNWCSync_GetStatus(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_SetSyncPermission___")]
+  public static extern void CNWCSync_SetSyncPermission(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Cancel__SWIG_0___")]
+  public static extern void CNWCSync_Cancel__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWCSync_Cancel__SWIG_1___")]
+  public static extern void CNWCSync_Cancel__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NWSYNC_STATE_DISCOVERY_get___")]
+  public static extern int NWSYNC_STATE_DISCOVERY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_PlatformIntrinsicsProvider_out_of_space_error___")]
+  public static extern global::System.IntPtr new_PlatformIntrinsicsProvider_out_of_space_error();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_PlatformIntrinsicsProvider_out_of_space_error___")]
+  public static extern void delete_PlatformIntrinsicsProvider_out_of_space_error(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_PlatformIntrinsicsProvider_StorageShard_m_id_get___")]
+  public static extern uint PlatformIntrinsicsProvider_StorageShard_m_id_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_PlatformIntrinsicsProvider_StorageShard_m_migrations_get___")]
+  public static extern global::System.IntPtr PlatformIntrinsicsProvider_StorageShard_m_migrations_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_PlatformIntrinsicsProvider_StorageShard_m_serial_set___")]
+  public static extern void PlatformIntrinsicsProvider_StorageShard_m_serial_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_PlatformIntrinsicsProvider_StorageShard_m_serial_get___")]
+  public static extern ulong PlatformIntrinsicsProvider_StorageShard_m_serial_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_PlatformIntrinsicsProvider_StorageShard_PlatformCommit___")]
+  public static extern void PlatformIntrinsicsProvider_StorageShard_PlatformCommit(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_PlatformIntrinsicsProvider_StorageShard___")]
+  public static extern global::System.IntPtr new_PlatformIntrinsicsProvider_StorageShard(uint jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_PlatformIntrinsicsProvider_StorageShard___")]
+  public static extern void delete_PlatformIntrinsicsProvider_StorageShard(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_PlatformIntrinsicsProvider_StorageShardAllocParams_m_id_set___")]
+  public static extern void PlatformIntrinsicsProvider_StorageShardAllocParams_m_id_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_PlatformIntrinsicsProvider_StorageShardAllocParams_m_id_get___")]
+  public static extern uint PlatformIntrinsicsProvider_StorageShardAllocParams_m_id_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_PlatformIntrinsicsProvider_StorageShardAllocParams_m_migrations_set___")]
+  public static extern void PlatformIntrinsicsProvider_StorageShardAllocParams_m_migrations_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_PlatformIntrinsicsProvider_StorageShardAllocParams_m_migrations_get___")]
+  public static extern global::System.IntPtr PlatformIntrinsicsProvider_StorageShardAllocParams_m_migrations_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_PlatformIntrinsicsProvider_StorageShardAllocParams_ANY_get___")]
+  public static extern uint PlatformIntrinsicsProvider_StorageShardAllocParams_ANY_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_PlatformIntrinsicsProvider_StorageShardAllocParams__SWIG_0___")]
+  public static extern global::System.IntPtr new_PlatformIntrinsicsProvider_StorageShardAllocParams__SWIG_0(uint jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_PlatformIntrinsicsProvider_StorageShardAllocParams__SWIG_1___")]
+  public static extern global::System.IntPtr new_PlatformIntrinsicsProvider_StorageShardAllocParams__SWIG_1(uint jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_PlatformIntrinsicsProvider_StorageShardAllocParams__SWIG_2___")]
+  public static extern global::System.IntPtr new_PlatformIntrinsicsProvider_StorageShardAllocParams__SWIG_2();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_PlatformIntrinsicsProvider_StorageShardAllocParams__SWIG_3___")]
+  public static extern global::System.IntPtr new_PlatformIntrinsicsProvider_StorageShardAllocParams__SWIG_3(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_PlatformIntrinsicsProvider_StorageShardAllocParams___")]
+  public static extern void delete_PlatformIntrinsicsProvider_StorageShardAllocParams(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_PlatformIntrinsicsProvider_s_by_identifier_set___")]
+  public static extern void PlatformIntrinsicsProvider_s_by_identifier_set(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_PlatformIntrinsicsProvider_s_by_identifier_get___")]
+  public static extern global::System.IntPtr PlatformIntrinsicsProvider_s_by_identifier_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_PlatformIntrinsicsProvider_OpenAllAllocatedStorageShards___")]
+  public static extern global::System.IntPtr PlatformIntrinsicsProvider_OpenAllAllocatedStorageShards(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_PlatformIntrinsicsProvider_OpenOrAllocateStorageShard___")]
+  public static extern global::System.IntPtr PlatformIntrinsicsProvider_OpenOrAllocateStorageShard(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_PlatformIntrinsicsProvider___")]
+  public static extern global::System.IntPtr new_PlatformIntrinsicsProvider();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_PlatformIntrinsicsProvider___")]
+  public static extern void delete_PlatformIntrinsicsProvider(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_player_set___")]
+  public static extern void BindUpdate_m_player_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_player_get___")]
+  public static extern uint BindUpdate_m_player_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_token_set___")]
+  public static extern void BindUpdate_m_token_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_token_get___")]
+  public static extern global::System.IntPtr BindUpdate_m_token_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_bind_set___")]
+  public static extern void BindUpdate_m_bind_set(global::System.Runtime.InteropServices.HandleRef jarg1, [global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_bind_get___")]
+  [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
+  public static extern string BindUpdate_m_bind_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_value_set___")]
+  public static extern void BindUpdate_m_value_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_value_get___")]
+  public static extern global::System.IntPtr BindUpdate_m_value_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_array_index_set___")]
+  public static extern void BindUpdate_m_array_index_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_array_index_get___")]
+  public static extern int BindUpdate_m_array_index_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_BindUpdate___")]
+  public static extern global::System.IntPtr new_BindUpdate();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_BindUpdate___")]
+  public static extern void delete_BindUpdate(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_player_set___")]
+  public static extern void Event_m_player_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_player_get___")]
+  public static extern uint Event_m_player_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_token_set___")]
+  public static extern void Event_m_token_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_token_get___")]
+  public static extern global::System.IntPtr Event_m_token_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_event_set___")]
+  public static extern void Event_m_event_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_event_get___")]
+  public static extern global::System.IntPtr Event_m_event_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_element_set___")]
+  public static extern void Event_m_element_set(global::System.Runtime.InteropServices.HandleRef jarg1, [global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_element_get___")]
+  [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
+  public static extern string Event_m_element_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_array_index_set___")]
+  public static extern void Event_m_array_index_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_array_index_get___")]
+  public static extern int Event_m_array_index_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_payload_set___")]
+  public static extern void Event_m_payload_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_payload_get___")]
+  public static extern global::System.IntPtr Event_m_payload_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Event___")]
+  public static extern global::System.IntPtr new_Event();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_Event___")]
+  public static extern void delete_Event(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ObjectVisualTransformData_m_scopes_set___")]
   public static extern void ObjectVisualTransformData_m_scopes_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -41863,14 +45803,56 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ObjectVisualTransformData_m_scopes_get___")]
   public static extern global::System.IntPtr ObjectVisualTransformData_m_scopes_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ObjectVisualTransformData_s_IdentityVisualTransformData_get___")]
+  public static extern global::System.IntPtr ObjectVisualTransformData_s_IdentityVisualTransformData_get();
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_ObjectVisualTransformData___")]
   public static extern global::System.IntPtr new_ObjectVisualTransformData();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ObjectVisualTransformData_Write___")]
+  public static extern void ObjectVisualTransformData_Write(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ObjectVisualTransformData_Clear___")]
   public static extern bool ObjectVisualTransformData_Clear(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_ObjectVisualTransformData___")]
   public static extern void delete_ObjectVisualTransformData(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Quaternion_w_set___")]
+  public static extern void Quaternion_w_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Quaternion_w_get___")]
+  public static extern float Quaternion_w_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Quaternion_x_set___")]
+  public static extern void Quaternion_x_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Quaternion_x_get___")]
+  public static extern float Quaternion_x_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Quaternion_y_set___")]
+  public static extern void Quaternion_y_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Quaternion_y_get___")]
+  public static extern float Quaternion_y_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Quaternion_z_set___")]
+  public static extern void Quaternion_z_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Quaternion_z_get___")]
+  public static extern float Quaternion_z_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Quaternion__SWIG_0___")]
+  public static extern global::System.IntPtr new_Quaternion__SWIG_0();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Quaternion__SWIG_1___")]
+  public static extern global::System.IntPtr new_Quaternion__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Quaternion__SWIG_2___")]
+  public static extern global::System.IntPtr new_Quaternion__SWIG_2(float jarg1, float jarg2, float jarg3, float jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_Quaternion___")]
+  public static extern void delete_Quaternion(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_RESID_m_resFileSource_set___")]
   public static extern void RESID_m_resFileSource_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
@@ -41896,47 +45878,14 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_RESID_m_resItemId_get___")]
   public static extern uint RESID_m_resItemId_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_RESID___")]
-  public static extern global::System.IntPtr new_RESID();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_RESID__SWIG_0___")]
+  public static extern global::System.IntPtr new_RESID__SWIG_0();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_RESID__SWIG_1___")]
+  public static extern global::System.IntPtr new_RESID__SWIG_1(uint jarg1, uint jarg2, uint jarg3, uint jarg4);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_RESID___")]
   public static extern void delete_RESID(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_RES_FIXED_HEADER_nFileType_set___")]
-  public static extern void RES_FIXED_HEADER_nFileType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_RES_FIXED_HEADER_nFileType_get___")]
-  public static extern uint RES_FIXED_HEADER_nFileType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_RES_FIXED_HEADER_nFileVersion_set___")]
-  public static extern void RES_FIXED_HEADER_nFileVersion_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_RES_FIXED_HEADER_nFileVersion_get___")]
-  public static extern uint RES_FIXED_HEADER_nFileVersion_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_RES_FIXED_HEADER_nNumber_set___")]
-  public static extern void RES_FIXED_HEADER_nNumber_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_RES_FIXED_HEADER_nNumber_get___")]
-  public static extern uint RES_FIXED_HEADER_nNumber_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_RES_FIXED_HEADER_nSize_set___")]
-  public static extern void RES_FIXED_HEADER_nSize_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_RES_FIXED_HEADER_nSize_get___")]
-  public static extern uint RES_FIXED_HEADER_nSize_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_RES_FIXED_HEADER_nTableOffset_set___")]
-  public static extern void RES_FIXED_HEADER_nTableOffset_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_RES_FIXED_HEADER_nTableOffset_get___")]
-  public static extern uint RES_FIXED_HEADER_nTableOffset_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_RES_FIXED_HEADER___")]
-  public static extern global::System.IntPtr new_RES_FIXED_HEADER();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_RES_FIXED_HEADER___")]
-  public static extern void delete_RES_FIXED_HEADER(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SETEntry_m_sEntry_set___")]
   public static extern void SETEntry_m_sEntry_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -41979,87 +45928,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_SETSection___")]
   public static extern void delete_SETSection(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_DIGEST_SIZE_get___")]
-  public static extern int SHA1_DIGEST_SIZE_get();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_hydro_hex2bin___")]
-  public static extern int hydro_hex2bin(byte* jarg1, uint jarg2, byte* jarg3, uint jarg4, byte* jarg5, global::System.IntPtr jarg6);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_hydro_bin2hex___")]
-  public static extern byte* hydro_bin2hex(byte* jarg1, uint jarg2, byte* jarg3, uint jarg4);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_sha1___")]
-  public static extern void sha1(global::System.IntPtr jarg1, global::System.IntPtr jarg2, ulong jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_m_empty_set___")]
-  public static extern void SHA1_m_empty_set(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_m_empty_get___")]
-  public static extern bool SHA1_m_empty_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_m_data_set___")]
-  public static extern void SHA1_m_data_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_m_data_get___")]
-  public static extern global::System.IntPtr SHA1_m_data_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_m_hex_set___")]
-  public static extern void SHA1_m_hex_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_m_hex_get___")]
-  public static extern global::System.IntPtr SHA1_m_hex_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_Clear___")]
-  public static extern void SHA1_Clear(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1__swap___")]
-  public static extern void SHA1__swap(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1__OpAssign__SWIG_0___")]
-  public static extern global::System.IntPtr SHA1__OpAssign__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_SHA1__SWIG_0___")]
-  public static extern global::System.IntPtr new_SHA1__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_Hex___")]
-  public static extern byte* SHA1_Hex(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_Data___")]
-  public static extern byte* SHA1_Data(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_IsEmpty___")]
-  public static extern bool SHA1_IsEmpty(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_BinaryLength___")]
-  public static extern uint SHA1_BinaryLength(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_HexLength___")]
-  public static extern uint SHA1_HexLength(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_SHA1__SWIG_2___")]
-  public static extern global::System.IntPtr new_SHA1__SWIG_2();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_SHA1__SWIG_3___")]
-  public static extern global::System.IntPtr new_SHA1__SWIG_3(global::System.IntPtr jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_SHA1__SWIG_4___")]
-  public static extern global::System.IntPtr new_SHA1__SWIG_4(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_Hash___")]
-  public static extern global::System.IntPtr SHA1_Hash(byte* jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1__OpEquals___")]
-  public static extern bool SHA1__OpEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1__OpNotEquals___")]
-  public static extern bool SHA1__OpNotEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1__OpLessThan___")]
-  public static extern bool SHA1__OpLessThan(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_SHA1___")]
-  public static extern void delete_SHA1(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SJournalEntry_szName_set___")]
   public static extern void SJournalEntry_szName_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -42130,26 +45998,11 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_SJournalEntry___")]
   public static extern global::System.IntPtr new_SJournalEntry();
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SJournalEntry__OpAssign___")]
+  public static extern global::System.IntPtr SJournalEntry__OpAssign(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_SJournalEntry___")]
   public static extern void delete_SJournalEntry(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SNWItemFlags_m_nDropable_set___")]
-  public static extern void SNWItemFlags_m_nDropable_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SNWItemFlags_m_nDropable_get___")]
-  public static extern byte SNWItemFlags_m_nDropable_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SNWItemFlags_m_nPickpocketable_set___")]
-  public static extern void SNWItemFlags_m_nPickpocketable_set(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SNWItemFlags_m_nPickpocketable_get___")]
-  public static extern byte SNWItemFlags_m_nPickpocketable_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_SNWItemFlags___")]
-  public static extern global::System.IntPtr new_SNWItemFlags();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_SNWItemFlags___")]
-  public static extern void delete_SNWItemFlags(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_STR_RES_szText_set___")]
   public static extern void STR_RES_szText_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -42205,6 +46058,93 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_ScriptParam___")]
   public static extern void delete_ScriptParam(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_SqlQueryEngineStructure___")]
+  public static extern global::System.IntPtr new_SqlQueryEngineStructure();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_SqlQueryEngineStructure___")]
+  public static extern void delete_SqlQueryEngineStructure(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructure_GetNextIdPtr___")]
+  public static extern global::System.IntPtr SqlQueryEngineStructure_GetNextIdPtr();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructure_GetId___")]
+  public static extern ulong SqlQueryEngineStructure_GetId(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructure_IsEmpty___")]
+  public static extern bool SqlQueryEngineStructure_IsEmpty(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructure_Clear___")]
+  public static extern void SqlQueryEngineStructure_Clear(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructure_Unlink___")]
+  public static extern void SqlQueryEngineStructure_Unlink(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructure_GetQuery___")]
+  public static extern global::System.IntPtr SqlQueryEngineStructure_GetQuery(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructure_GetState___")]
+  public static extern int SqlQueryEngineStructure_GetState(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructure_GetErrCode___")]
+  public static extern int SqlQueryEngineStructure_GetErrCode(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructure_GetErrStr___")]
+  public static extern global::System.IntPtr SqlQueryEngineStructure_GetErrStr(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructure_Reset___")]
+  public static extern void SqlQueryEngineStructure_Reset(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructure_SaveToGFF___")]
+  public static extern void SqlQueryEngineStructure_SaveToGFF(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructure_LoadFromGff___")]
+  public static extern void SqlQueryEngineStructure_LoadFromGff(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructure_GetDatabasesSeen___")]
+  public static extern global::System.IntPtr SqlQueryEngineStructure_GetDatabasesSeen();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructureShared_m_id_get___")]
+  public static extern ulong SqlQueryEngineStructureShared_m_id_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructureShared_m_query_set___")]
+  public static extern void SqlQueryEngineStructureShared_m_query_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructureShared_m_query_get___")]
+  public static extern global::System.IntPtr SqlQueryEngineStructureShared_m_query_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructureShared_m_db_set___")]
+  public static extern void SqlQueryEngineStructureShared_m_db_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructureShared_m_db_get___")]
+  public static extern global::System.IntPtr SqlQueryEngineStructureShared_m_db_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructureShared_m_stmt_set___")]
+  public static extern void SqlQueryEngineStructureShared_m_stmt_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructureShared_m_stmt_get___")]
+  public static extern global::System.IntPtr SqlQueryEngineStructureShared_m_stmt_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructureShared_m_errcode_set___")]
+  public static extern void SqlQueryEngineStructureShared_m_errcode_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructureShared_m_errcode_get___")]
+  public static extern int SqlQueryEngineStructureShared_m_errcode_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructureShared_m_errstr_set___")]
+  public static extern void SqlQueryEngineStructureShared_m_errstr_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructureShared_m_errstr_get___")]
+  public static extern global::System.IntPtr SqlQueryEngineStructureShared_m_errstr_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructureShared_m_state_set___")]
+  public static extern void SqlQueryEngineStructureShared_m_state_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SqlQueryEngineStructureShared_m_state_get___")]
+  public static extern int SqlQueryEngineStructureShared_m_state_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_SqlQueryEngineStructureShared___")]
+  public static extern void delete_SqlQueryEngineStructureShared(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_StackElement_m_nStackObjectID_set___")]
   public static extern void StackElement_m_nStackObjectID_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
@@ -42247,6 +46187,60 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_StackElement___")]
   public static extern void delete_StackElement(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_StackElement_Init___")]
+  public static extern void StackElement_Init(global::System.Runtime.InteropServices.HandleRef jarg1, byte jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_StackElement_Clear___")]
+  public static extern void StackElement_Clear(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_StackElement_CopyFrom___")]
+  public static extern void StackElement_CopyFrom(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_SHA1_DIGEST_SIZE_get___")]
+  public static extern int SHA1_DIGEST_SIZE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CSCRIPTCOMPILER_OPTIMIZE_DEAD_FUNCTIONS_get___")]
+  public static extern int CSCRIPTCOMPILER_OPTIMIZE_DEAD_FUNCTIONS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CSCRIPTCOMPILER_OPTIMIZE_MELD_INSTRUCTIONS_get___")]
+  public static extern int CSCRIPTCOMPILER_OPTIMIZE_MELD_INSTRUCTIONS_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CSCRIPTCOMPILER_OPTIMIZE_DEAD_BRANCHES_get___")]
+  public static extern int CSCRIPTCOMPILER_OPTIMIZE_DEAD_BRANCHES_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CSCRIPTCOMPILER_OPTIMIZE_NOTHING_get___")]
+  public static extern int CSCRIPTCOMPILER_OPTIMIZE_NOTHING_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CSCRIPTCOMPILER_OPTIMIZE_SAFE_get___")]
+  public static extern int CSCRIPTCOMPILER_OPTIMIZE_SAFE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CSCRIPTCOMPILER_OPTIMIZE_AGGRESSIVE_get___")]
+  public static extern int CSCRIPTCOMPILER_OPTIMIZE_AGGRESSIVE_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CSCRIPTCOMPILER_OPTIMIZE_EXPERIMENTAL_get___")]
+  public static extern int CSCRIPTCOMPILER_OPTIMIZE_EXPERIMENTAL_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_g_pExoBase_set___")]
+  public static extern void g_pExoBase_set(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_g_pExoBase_get___")]
+  public static extern global::System.IntPtr g_pExoBase_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_g_pExoResMan_set___")]
+  public static extern void g_pExoResMan_set(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_g_pExoResMan_get___")]
+  public static extern global::System.IntPtr g_pExoResMan_get();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_hydro_hex2bin___")]
+  public static extern int hydro_hex2bin(byte* jarg1, uint jarg2, byte* jarg3, uint jarg4, byte* jarg5, global::System.IntPtr jarg6);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_hydro_bin2hex___")]
+  public static extern byte* hydro_bin2hex(byte* jarg1, uint jarg2, byte* jarg3, uint jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_sha1___")]
+  public static extern void sha1(global::System.IntPtr jarg1, global::System.IntPtr jarg2, ulong jarg3);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_TLK_FILE_HEADER_fileType_set___")]
   public static extern void TLK_FILE_HEADER_fileType_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
 
@@ -42283,6 +46277,66 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_TLK_FILE_HEADER___")]
   public static extern void delete_TLK_FILE_HEADER(global::System.Runtime.InteropServices.HandleRef jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoBaseTask_m_Name_get___")]
+  public static extern global::System.IntPtr CExoBaseTask_m_Name_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoBaseTask_m_QueuedThreadId_set___")]
+  public static extern void CExoBaseTask_m_QueuedThreadId_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoBaseTask_m_QueuedThreadId_get___")]
+  public static extern uint CExoBaseTask_m_QueuedThreadId_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoBaseTask_m_StartedThreadId_set___")]
+  public static extern void CExoBaseTask_m_StartedThreadId_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoBaseTask_m_StartedThreadId_get___")]
+  public static extern uint CExoBaseTask_m_StartedThreadId_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoBaseTask_m_FinishedThreadId_set___")]
+  public static extern void CExoBaseTask_m_FinishedThreadId_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoBaseTask_m_FinishedThreadId_get___")]
+  public static extern uint CExoBaseTask_m_FinishedThreadId_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CExoBaseTask___")]
+  public static extern void delete_CExoBaseTask(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoBaseTask_Run___")]
+  public static extern void CExoBaseTask_Run(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoBaseTask_GetName___")]
+  public static extern global::System.IntPtr CExoBaseTask_GetName(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoBaseTask_IsQueued___")]
+  public static extern bool CExoBaseTask_IsQueued(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoBaseTask_IsStarted___")]
+  public static extern bool CExoBaseTask_IsStarted(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoBaseTask_IsFinished___")]
+  public static extern bool CExoBaseTask_IsFinished(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoBaseTask_AttemptQueue___")]
+  public static extern bool CExoBaseTask_AttemptQueue(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoBaseTask_AttemptStart___")]
+  public static extern bool CExoBaseTask_AttemptStart(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoBaseTask_AttemptFinish___")]
+  public static extern bool CExoBaseTask_AttemptFinish(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoBaseTask_Finished___")]
+  public static extern bool CExoBaseTask_Finished(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoBaseTask_WaitFor___")]
+  public static extern void CExoBaseTask_WaitFor(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_TaskFlags___")]
+  public static extern global::System.IntPtr new_TaskFlags();
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_TaskFlags___")]
+  public static extern void delete_TaskFlags(global::System.Runtime.InteropServices.HandleRef jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_TextureReplaceInfo_m_sOldName_set___")]
   public static extern void TextureReplaceInfo_m_sOldName_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
 
@@ -42295,11 +46349,20 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_TextureReplaceInfo_m_sNewName_get___")]
   public static extern global::System.IntPtr TextureReplaceInfo_m_sNewName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_TextureReplaceInfo___")]
-  public static extern global::System.IntPtr new_TextureReplaceInfo();
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_TextureReplaceInfo__SWIG_0___")]
+  public static extern global::System.IntPtr new_TextureReplaceInfo__SWIG_0(byte* jarg1, byte* jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_TextureReplaceInfo__SWIG_1___")]
+  public static extern global::System.IntPtr new_TextureReplaceInfo__SWIG_1(byte* jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_TextureReplaceInfo__SWIG_2___")]
+  public static extern global::System.IntPtr new_TextureReplaceInfo__SWIG_2();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_TextureReplaceInfo___")]
   public static extern void delete_TextureReplaceInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_magnitudeSquared___")]
+  public static extern float magnitudeSquared(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI__OpAdd___")]
   public static extern global::System.IntPtr _OpAdd(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
@@ -42309,6 +46372,15 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI__OpSubtract__SWIG_1___")]
   public static extern global::System.IntPtr _OpSubtract__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_equal___")]
+  public static extern int equal(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI__OpEquals___")]
+  public static extern int _OpEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI__OpNotEquals___")]
+  public static extern int _OpNotEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector_x_set___")]
   public static extern void Vector_x_set(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
@@ -42337,32 +46409,29 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector_IsZero___")]
   public static extern int Vector_IsZero(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector__OpEquals___")]
-  public static extern bool Vector__OpEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector__OpIncrement__SWIG_0___")]
+  public static extern global::System.IntPtr Vector__OpIncrement__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector__OpNotEquals___")]
-  public static extern bool Vector__OpNotEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector__OpIncrement__SWIG_1___")]
+  public static extern global::System.IntPtr Vector__OpIncrement__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector__OpIncrement___")]
-  public static extern global::System.IntPtr Vector__OpIncrement(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector__OpDecrement__SWIG_0___")]
+  public static extern global::System.IntPtr Vector__OpDecrement__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector__OpDecrement___")]
-  public static extern global::System.IntPtr Vector__OpDecrement(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector__OpDecrement__SWIG_1___")]
+  public static extern global::System.IntPtr Vector__OpDecrement__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector_MagnitudeSquared___")]
-  public static extern float Vector_MagnitudeSquared(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector_Normalize___")]
+  public static extern void Vector_Normalize(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector_Magnitude___")]
-  public static extern float Vector_Magnitude(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector_dimension___")]
+  public static extern int Vector_dimension(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector_Dot___")]
-  public static extern float Vector_Dot(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector_Clear___")]
+  public static extern void Vector_Clear(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector_Normalize__SWIG_0___")]
-  public static extern void Vector_Normalize__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector_Lineproject___")]
-  public static extern global::System.IntPtr Vector_Lineproject(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector_Clamp___")]
+  public static extern void Vector_Clamp(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2, float jarg3);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_Vector___")]
   public static extern void delete_Vector(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -42384,6 +46453,12 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Vector2__SWIG_1___")]
   public static extern global::System.IntPtr new_Vector2__SWIG_1(float jarg1, float jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Vector2__SWIG_2___")]
+  public static extern global::System.IntPtr new_Vector2__SWIG_2(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector2_Normalize___")]
+  public static extern void Vector2_Normalize(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_Vector2___")]
   public static extern void delete_Vector2(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -42417,6 +46492,18 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Vector4__SWIG_1___")]
   public static extern global::System.IntPtr new_Vector4__SWIG_1(float jarg1, float jarg2, float jarg3, float jarg4);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Vector4__SWIG_2___")]
+  public static extern global::System.IntPtr new_Vector4__SWIG_2(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Vector4__SWIG_3___")]
+  public static extern global::System.IntPtr new_Vector4__SWIG_3(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Vector4__SWIG_4___")]
+  public static extern global::System.IntPtr new_Vector4__SWIG_4(float* jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Vector4_Normalize___")]
+  public static extern void Vector4_Normalize(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_Vector4___")]
   public static extern void delete_Vector4(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -42471,18 +46558,6 @@ public unsafe class NWNXLibPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_g_sBuildPostfix_get___")]
   public static extern global::System.IntPtr g_sBuildPostfix_get();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_g_pExoBase_set___")]
-  public static extern void g_pExoBase_set(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_g_pExoBase_get___")]
-  public static extern global::System.IntPtr g_pExoBase_get();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_g_pExoResMan_set___")]
-  public static extern void g_pExoResMan_set(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_g_pExoResMan_get___")]
-  public static extern global::System.IntPtr g_pExoResMan_get();
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_g_pVirtualMachine_set___")]
   public static extern void g_pVirtualMachine_set(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -42598,287 +46673,14 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ExitProgram___")]
   public static extern int* ExitProgram();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataView_Shared___")]
-  public static extern global::System.IntPtr new_DataView_Shared(global::System.IntPtr jarg1, uint jarg2, uint jarg3, bool jarg4);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_HttpConnection_UpdateAll___")]
+  public static extern void HttpConnection_UpdateAll();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_DataView_Shared___")]
-  public static extern void delete_DataView_Shared(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_HttpConnection___")]
+  public static extern global::System.IntPtr new_HttpConnection();
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Shared_m_data_set___")]
-  public static extern void DataView_Shared_m_data_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Shared_m_data_get___")]
-  public static extern global::System.IntPtr DataView_Shared_m_data_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Shared_m_used_set___")]
-  public static extern void DataView_Shared_m_used_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Shared_m_used_get___")]
-  public static extern uint DataView_Shared_m_used_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Shared_m_allocated_set___")]
-  public static extern void DataView_Shared_m_allocated_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Shared_m_allocated_get___")]
-  public static extern uint DataView_Shared_m_allocated_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Shared_m_owned_set___")]
-  public static extern void DataView_Shared_m_owned_set(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Shared_m_owned_get___")]
-  public static extern bool DataView_Shared_m_owned_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_m_shared_set___")]
-  public static extern void DataView_m_shared_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_m_shared_get___")]
-  public static extern global::System.IntPtr DataView_m_shared_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_m_parent_set___")]
-  public static extern void DataView_m_parent_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_m_parent_get___")]
-  public static extern global::System.IntPtr DataView_m_parent_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataView___")]
-  public static extern global::System.IntPtr new_DataView(global::System.IntPtr jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Data___")]
-  public static extern global::System.IntPtr DataView_Data(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Used___")]
-  public static extern uint DataView_Used(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_Allocated___")]
-  public static extern uint DataView_Allocated(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_View___")]
-  public static extern global::System.IntPtr DataView_View(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2, uint jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_MakeCopy___")]
-  public static extern global::System.IntPtr DataView_MakeCopy(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataView_empty___")]
-  public static extern bool DataView_empty(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_DataView___")]
-  public static extern void delete_DataView(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataBlock__SWIG_0___")]
-  public static extern global::System.IntPtr new_DataBlock__SWIG_0(uint jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataBlock__SWIG_1___")]
-  public static extern global::System.IntPtr new_DataBlock__SWIG_1();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataBlock__SWIG_2___")]
-  public static extern global::System.IntPtr new_DataBlock__SWIG_2(global::System.IntPtr jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataBlock__SWIG_3___")]
-  public static extern global::System.IntPtr new_DataBlock__SWIG_3(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_DataBlock__SWIG_4___")]
-  public static extern global::System.IntPtr new_DataBlock__SWIG_4([global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_Data___")]
-  public static extern global::System.IntPtr DataBlock_Data(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_AllocateAtLeast___")]
-  public static extern void DataBlock_AllocateAtLeast(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_MarkUsed___")]
-  public static extern void DataBlock_MarkUsed(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_Prepend__SWIG_0___")]
-  public static extern void DataBlock_Prepend__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2, uint jarg3, uint jarg4);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_Prepend__SWIG_1___")]
-  public static extern void DataBlock_Prepend__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2, uint jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_Append__SWIG_0___")]
-  public static extern void DataBlock_Append__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2, uint jarg3, uint jarg4);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_Append__SWIG_1___")]
-  public static extern void DataBlock_Append__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.IntPtr jarg2, uint jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_Compact___")]
-  public static extern void DataBlock_Compact(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_DataBlock___")]
-  public static extern void delete_DataBlock(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CUUID___")]
-  public static extern global::System.IntPtr new_CUUID();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_ab_set___")]
-  public static extern void CUUID_ab_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_ab_get___")]
-  public static extern ulong CUUID_ab_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_cd_set___")]
-  public static extern void CUUID_cd_set(global::System.Runtime.InteropServices.HandleRef jarg1, ulong jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_cd_get___")]
-  public static extern ulong CUUID_cd_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_empty___")]
-  public static extern bool CUUID_empty(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_clear___")]
-  public static extern void CUUID_clear(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID__OpEquals___")]
-  public static extern bool CUUID__OpEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID__OpNotEquals___")]
-  public static extern bool CUUID__OpNotEquals(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID__OpLessThan___")]
-  public static extern bool CUUID__OpLessThan(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_pretty___")]
-  [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
-  public static extern string CUUID_pretty(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_base62___")]
-  [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
-  public static extern string CUUID_base62(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_str___")]
-  [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
-  public static extern string CUUID_str(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_uuid0___")]
-  public static extern global::System.IntPtr CUUID_uuid0();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_uuid1___")]
-  public static extern global::System.IntPtr CUUID_uuid1();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_uuid4___")]
-  public static extern global::System.IntPtr CUUID_uuid4();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_rebuild__SWIG_0___")]
-  public static extern global::System.IntPtr CUUID_rebuild__SWIG_0(ulong jarg1, ulong jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CUUID_rebuild__SWIG_1___")]
-  public static extern global::System.IntPtr CUUID_rebuild__SWIG_1([global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CUUID___")]
-  public static extern void delete_CUUID(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_player_set___")]
-  public static extern void BindUpdate_m_player_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_player_get___")]
-  public static extern uint BindUpdate_m_player_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_token_set___")]
-  public static extern void BindUpdate_m_token_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_token_get___")]
-  public static extern int BindUpdate_m_token_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_bind_set___")]
-  public static extern void BindUpdate_m_bind_set(global::System.Runtime.InteropServices.HandleRef jarg1, [global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_bind_get___")]
-  [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
-  public static extern string BindUpdate_m_bind_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_value_set___")]
-  public static extern void BindUpdate_m_value_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_m_value_get___")]
-  public static extern global::System.IntPtr BindUpdate_m_value_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_BindUpdate_IsValid___")]
-  public static extern bool BindUpdate_IsValid(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_BindUpdate___")]
-  public static extern global::System.IntPtr new_BindUpdate();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_BindUpdate___")]
-  public static extern void delete_BindUpdate(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_player_set___")]
-  public static extern void Event_m_player_set(global::System.Runtime.InteropServices.HandleRef jarg1, uint jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_player_get___")]
-  public static extern uint Event_m_player_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_token_set___")]
-  public static extern void Event_m_token_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_token_get___")]
-  public static extern int Event_m_token_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_event_set___")]
-  public static extern void Event_m_event_set(global::System.Runtime.InteropServices.HandleRef jarg1, [global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_event_get___")]
-  [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
-  public static extern string Event_m_event_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_element_set___")]
-  public static extern void Event_m_element_set(global::System.Runtime.InteropServices.HandleRef jarg1, [global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_element_get___")]
-  [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
-  public static extern string Event_m_element_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_array_index_set___")]
-  public static extern void Event_m_array_index_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_array_index_get___")]
-  public static extern int Event_m_array_index_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_payload_set___")]
-  public static extern void Event_m_payload_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_m_payload_get___")]
-  public static extern global::System.IntPtr Event_m_payload_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Event_IsValid___")]
-  public static extern bool Event_IsValid(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_Event___")]
-  public static extern global::System.IntPtr new_Event();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_Event___")]
-  public static extern void delete_Event(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNetConnectionId__SWIG_0___")]
-  public static extern global::System.IntPtr new_CNetConnectionId__SWIG_0();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNetConnectionId__SWIG_1___")]
-  public static extern global::System.IntPtr new_CNetConnectionId__SWIG_1(uint jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetConnectionId_INVALID_get___")]
-  public static extern global::System.IntPtr CNetConnectionId_INVALID_get();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetConnectionId_MASTERSERVER_get___")]
-  public static extern global::System.IntPtr CNetConnectionId_MASTERSERVER_get();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetConnectionId_BROADCAST_get___")]
-  public static extern global::System.IntPtr CNetConnectionId_BROADCAST_get();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetConnectionId_SINGLEPLAYER_get___")]
-  public static extern global::System.IntPtr CNetConnectionId_SINGLEPLAYER_get();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNetConnectionId___")]
-  public static extern void delete_CNetConnectionId(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetPeer_m_address_set___")]
-  public static extern void CNetPeer_m_address_set(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNetPeer_m_address_get___")]
-  public static extern global::System.IntPtr CNetPeer_m_address_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_CNetPeer___")]
-  public static extern global::System.IntPtr new_CNetPeer();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_CNetPeer___")]
-  public static extern void delete_CNetPeer(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_HttpConnection___")]
+  public static extern void delete_HttpConnection(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoArrayListCCombatInformationNodePtr_num_set___")]
   public static extern void CExoArrayListCCombatInformationNodePtr_num_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
@@ -46474,58 +50276,6 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_UnorderedMapUInt32STR_RES___")]
   public static extern void delete_UnorderedMapUInt32STR_RES(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_UnorderedMapStringCachedRulesetEntry__SWIG_0___")]
-  public static extern global::System.IntPtr new_UnorderedMapStringCachedRulesetEntry__SWIG_0();
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_UnorderedMapStringCachedRulesetEntry__SWIG_1___")]
-  public static extern global::System.IntPtr new_UnorderedMapStringCachedRulesetEntry__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_UnorderedMapStringCachedRulesetEntry_Iterator_MoveNext___")]
-  public static extern global::System.IntPtr UnorderedMapStringCachedRulesetEntry_Iterator_MoveNext(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_UnorderedMapStringCachedRulesetEntry_Iterator_IsEqual___")]
-  public static extern bool UnorderedMapStringCachedRulesetEntry_Iterator_IsEqual(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_UnorderedMapStringCachedRulesetEntry_Iterator_GetKey___")]
-  [return: global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]
-  public static extern string UnorderedMapStringCachedRulesetEntry_Iterator_GetKey(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_UnorderedMapStringCachedRulesetEntry_Iterator_GetValue___")]
-  public static extern global::System.IntPtr UnorderedMapStringCachedRulesetEntry_Iterator_GetValue(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_UnorderedMapStringCachedRulesetEntry_Iterator_SetValue___")]
-  public static extern void UnorderedMapStringCachedRulesetEntry_Iterator_SetValue(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_UnorderedMapStringCachedRulesetEntry_Iterator___")]
-  public static extern void delete_UnorderedMapStringCachedRulesetEntry_Iterator(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_UnorderedMapStringCachedRulesetEntry_size___")]
-  public static extern uint UnorderedMapStringCachedRulesetEntry_size(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_UnorderedMapStringCachedRulesetEntry_Clear___")]
-  public static extern void UnorderedMapStringCachedRulesetEntry_Clear(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_UnorderedMapStringCachedRulesetEntry_find___")]
-  public static extern global::System.IntPtr UnorderedMapStringCachedRulesetEntry_find(global::System.Runtime.InteropServices.HandleRef jarg1, [global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_UnorderedMapStringCachedRulesetEntry_begin___")]
-  public static extern global::System.IntPtr UnorderedMapStringCachedRulesetEntry_begin(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_UnorderedMapStringCachedRulesetEntry_end___")]
-  public static extern global::System.IntPtr UnorderedMapStringCachedRulesetEntry_end(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_UnorderedMapStringCachedRulesetEntry_ContainsKey___")]
-  public static extern bool UnorderedMapStringCachedRulesetEntry_ContainsKey(global::System.Runtime.InteropServices.HandleRef jarg1, [global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_UnorderedMapStringCachedRulesetEntry_InternalSetValue___")]
-  public static extern void UnorderedMapStringCachedRulesetEntry_InternalSetValue(global::System.Runtime.InteropServices.HandleRef jarg1, [global::System.Runtime.InteropServices.MarshalAs(global::System.Runtime.InteropServices.UnmanagedType.CustomMarshaler, MarshalTypeRef = typeof(NWNX.NET.Native.Interop.NwStringPInvokeMarshaller))]string jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_UnorderedMapStringCachedRulesetEntry_InternalRemove___")]
-  public static extern void UnorderedMapStringCachedRulesetEntry_InternalRemove(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_delete_UnorderedMapStringCachedRulesetEntry___")]
-  public static extern void delete_UnorderedMapStringCachedRulesetEntry(global::System.Runtime.InteropServices.HandleRef jarg1);
-
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_new_UnorderedMapInt32CNWSAreaGrassOverride__SWIG_0___")]
   public static extern global::System.IntPtr new_UnorderedMapInt32CNWSAreaGrassOverride__SWIG_0();
 
@@ -46646,6 +50396,9 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CExoResFile_SWIGUpcast___")]
   public static extern global::System.IntPtr CExoResFile_SWIGUpcast(global::System.IntPtr jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CFriendPresenceInfo_SWIGUpcast___")]
+  public static extern global::System.IntPtr CFriendPresenceInfo_SWIGUpcast(global::System.IntPtr jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CNWSAmbientSound_SWIGUpcast___")]
   public static extern global::System.IntPtr CNWSAmbientSound_SWIGUpcast(global::System.IntPtr jarg1);
 
@@ -46754,14 +50507,32 @@ public unsafe class NWNXLibPINVOKE {
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_CTlkResFile_SWIGUpcast___")]
   public static extern global::System.IntPtr CTlkResFile_SWIGUpcast(global::System.IntPtr jarg1);
 
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataReadStream_ReadOverflowError_SWIGUpcast___")]
+  public static extern global::System.IntPtr DataReadStream_ReadOverflowError_SWIGUpcast(global::System.IntPtr jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataReadStream_SWIGUpcast___")]
+  public static extern global::System.IntPtr DataReadStream_SWIGUpcast(global::System.IntPtr jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataViewStream_SWIGUpcast___")]
+  public static extern global::System.IntPtr DataViewStream_SWIGUpcast(global::System.IntPtr jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataWriteStream_SWIGUpcast___")]
+  public static extern global::System.IntPtr DataWriteStream_SWIGUpcast(global::System.IntPtr jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_NullCompressionProvider_SWIGUpcast___")]
+  public static extern global::System.IntPtr NullCompressionProvider_SWIGUpcast(global::System.IntPtr jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ZlibCompressionProvider_SWIGUpcast___")]
+  public static extern global::System.IntPtr ZlibCompressionProvider_SWIGUpcast(global::System.IntPtr jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_ZstdCompressionProvider_SWIGUpcast___")]
+  public static extern global::System.IntPtr ZstdCompressionProvider_SWIGUpcast(global::System.IntPtr jarg1);
+
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_Database_SWIGSmartPtrUpcast___")]
   public static extern global::System.IntPtr Database_SWIGSmartPtrUpcast(global::System.IntPtr jarg1);
 
   [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_STR_RES_HEADER_SWIGUpcast___")]
   public static extern global::System.IntPtr STR_RES_HEADER_SWIGUpcast(global::System.IntPtr jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport("NWNX_SWIG_DotNET", EntryPoint="CSharp_NWNfNativefAPI_DataBlock_SWIGSmartPtrUpcast___")]
-  public static extern global::System.IntPtr DataBlock_SWIGSmartPtrUpcast(global::System.IntPtr jarg1);
 }
 
 }

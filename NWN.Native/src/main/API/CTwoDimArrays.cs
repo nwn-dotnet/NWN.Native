@@ -219,6 +219,30 @@ public unsafe class CTwoDimArrays : global::System.IDisposable {
 
   }
 
+  public int LoadIPRPCostTables() {
+    int retVal = NWNXLibPINVOKE.CTwoDimArrays_LoadIPRPCostTables(swigCPtr);
+    return retVal;
+  }
+
+  public int UnLoadIPRPCostTables() {
+    int retVal = NWNXLibPINVOKE.CTwoDimArrays_UnLoadIPRPCostTables(swigCPtr);
+    return retVal;
+  }
+
+  public int LoadEpicSaves() {
+    int retVal = NWNXLibPINVOKE.CTwoDimArrays_LoadEpicSaves(swigCPtr);
+    return retVal;
+  }
+
+  public int LoadEpicAttacks() {
+    int retVal = NWNXLibPINVOKE.CTwoDimArrays_LoadEpicAttacks(swigCPtr);
+    return retVal;
+  }
+
+  public void Update2DACache(CExoLinkedListC2DA lstCached2DAs, int nMaxCacheSize, C2DA p2DA) {
+    NWNXLibPINVOKE.CTwoDimArrays_Update2DACache(swigCPtr, CExoLinkedListC2DA.getCPtr(lstCached2DAs), nMaxCacheSize, C2DA.getCPtr(p2DA));
+  }
+
   public byte GetEpicFortSaveBonus(byte nLevel) {
     byte retVal = NWNXLibPINVOKE.CTwoDimArrays_GetEpicFortSaveBonus(swigCPtr, nLevel);
     return retVal;
@@ -274,30 +298,6 @@ public unsafe class CTwoDimArrays : global::System.IDisposable {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CTwoDimArrays_GetIPRPCostTable(swigCPtr, nCostTable);
     C2DA ret = (cPtr == global::System.IntPtr.Zero) ? null : new C2DA(cPtr, false);
     return ret;
-  }
-
-  public int LoadIPRPCostTables() {
-    int retVal = NWNXLibPINVOKE.CTwoDimArrays_LoadIPRPCostTables(swigCPtr);
-    return retVal;
-  }
-
-  public int UnLoadIPRPCostTables() {
-    int retVal = NWNXLibPINVOKE.CTwoDimArrays_UnLoadIPRPCostTables(swigCPtr);
-    return retVal;
-  }
-
-  public int LoadEpicSaves() {
-    int retVal = NWNXLibPINVOKE.CTwoDimArrays_LoadEpicSaves(swigCPtr);
-    return retVal;
-  }
-
-  public int LoadEpicAttacks() {
-    int retVal = NWNXLibPINVOKE.CTwoDimArrays_LoadEpicAttacks(swigCPtr);
-    return retVal;
-  }
-
-  public void Update2DACache(CExoLinkedListC2DA lstCached2DAs, int nMaxCacheSize, C2DA p2DA) {
-    NWNXLibPINVOKE.CTwoDimArrays_Update2DACache(swigCPtr, CExoLinkedListC2DA.getCPtr(lstCached2DAs), nMaxCacheSize, C2DA.getCPtr(p2DA));
   }
 
   public C2DA GetAppearanceTable() {

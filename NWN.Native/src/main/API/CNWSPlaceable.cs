@@ -952,6 +952,27 @@ public unsafe class CNWSPlaceable : CNWSObject {
     return retVal;
   }
 
+  public override CExoLocString GetFirstName() {
+    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSPlaceable_GetFirstName(swigCPtr), false);
+    return ret;
+  }
+
+  public CExoLocString GetDescription() {
+    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSPlaceable_GetDescription(swigCPtr), false);
+    return ret;
+  }
+
+  public override CExoString GetScriptName(int nScript) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSPlaceable_GetScriptName(swigCPtr, nScript);
+    CExoString ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoString(cPtr, false);
+    return ret;
+  }
+
+  public override CResRef GetDialogResref() {
+    CResRef ret = new CResRef(NWNXLibPINVOKE.CNWSPlaceable_GetDialogResref(swigCPtr), true);
+    return ret;
+  }
+
   public void OpenInventory(uint oidOpener) {
     NWNXLibPINVOKE.CNWSPlaceable_OpenInventory(swigCPtr, oidOpener);
   }
@@ -997,6 +1018,15 @@ public unsafe class CNWSPlaceable : CNWSObject {
     return retVal;
   }
 
+  public override uint GetEffectSpellId() {
+    uint retVal = NWNXLibPINVOKE.CNWSPlaceable_GetEffectSpellId(swigCPtr);
+    return retVal;
+  }
+
+  public override void SetEffectSpellId(uint n) {
+    NWNXLibPINVOKE.CNWSPlaceable_SetEffectSpellId(swigCPtr, n);
+  }
+
   public int GetLightIsOn() {
     int retVal = NWNXLibPINVOKE.CNWSPlaceable_GetLightIsOn(swigCPtr);
     return retVal;
@@ -1027,16 +1057,6 @@ public unsafe class CNWSPlaceable : CNWSObject {
 
   public void CalculateActionPoints() {
     NWNXLibPINVOKE.CNWSPlaceable_CalculateActionPoints(swigCPtr);
-  }
-
-  public override CExoLocString GetFirstName() {
-    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSPlaceable_GetFirstName(swigCPtr), false);
-    return ret;
-  }
-
-  public CExoLocString GetDescription() {
-    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSPlaceable_GetDescription(swigCPtr), false);
-    return ret;
   }
 
   public new void _Destructor() {

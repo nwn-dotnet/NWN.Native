@@ -116,6 +116,10 @@ public unsafe class CScriptParseTreeNodeBlock : global::System.IDisposable {
   public CScriptParseTreeNodeBlock() : this(NWNXLibPINVOKE.new_CScriptParseTreeNodeBlock(), true) {
   }
 
+  public void CleanBlockEntries() {
+    NWNXLibPINVOKE.CScriptParseTreeNodeBlock_CleanBlockEntries(swigCPtr);
+  }
+
 }
 
 }

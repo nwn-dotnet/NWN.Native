@@ -102,7 +102,11 @@ public unsafe class CNetPeer : global::System.IDisposable {
     } 
   }
 
-  public CNetPeer() : this(NWNXLibPINVOKE.new_CNetPeer(), true) {
+  public CNetPeer() : this(NWNXLibPINVOKE.new_CNetPeer__SWIG_0(), true) {
+  }
+
+  public CNetPeer(CNetAddress addr, CNetPort port) : this(NWNXLibPINVOKE.new_CNetPeer__SWIG_1(CNetAddress.getCPtr(addr), CNetPort.getCPtr(port)), true) {
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
   }
 
 }

@@ -112,6 +112,9 @@ public unsafe class CNWSTransition : global::System.IDisposable {
 
   }
 
+  public CNWSTransition() : this(NWNXLibPINVOKE.new_CNWSTransition(), true) {
+  }
+
   public CNWSObject LookupTarget() {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSTransition_LookupTarget(swigCPtr);
     CNWSObject ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNWSObject(cPtr, false);
@@ -141,9 +144,6 @@ public unsafe class CNWSTransition : global::System.IDisposable {
 
   public void SaveToGff(CResGFF pRes, CResStruct pStruct) {
     NWNXLibPINVOKE.CNWSTransition_SaveToGff(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
-  }
-
-  public CNWSTransition() : this(NWNXLibPINVOKE.new_CNWSTransition(), true) {
   }
 
 }

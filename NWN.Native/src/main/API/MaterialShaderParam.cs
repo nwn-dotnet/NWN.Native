@@ -90,15 +90,14 @@ public unsafe class MaterialShaderParam : global::System.IDisposable {
     return !Equals(left, right);
   }
 
-  public int m_nType {
+  public MaterialShaderParam.Type m_nType {
     set {
-      NWNXLibPINVOKE.MaterialShaderParam_m_nType_set(swigCPtr, value);
+      NWNXLibPINVOKE.MaterialShaderParam_m_nType_set(swigCPtr, (int)value);
     } 
     get {
-      int retVal = NWNXLibPINVOKE.MaterialShaderParam_m_nType_get(swigCPtr);
-      return retVal;
-    }
-
+      MaterialShaderParam.Type ret = (MaterialShaderParam.Type)NWNXLibPINVOKE.MaterialShaderParam_m_nType_get(swigCPtr);
+      return ret;
+    } 
   }
 
   public NativeArray<byte> m_sMaterialName {
@@ -107,9 +106,9 @@ public unsafe class MaterialShaderParam : global::System.IDisposable {
     } 
     get {
       global::System.IntPtr arrayPtr = NWNXLibPINVOKE.MaterialShaderParam_m_sMaterialName_get(swigCPtr);
-      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 16+1);
+      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 17);
 
-      return retVal; // byte[16+1]
+      return retVal; // byte[17]
     }
 
   }
@@ -120,9 +119,9 @@ public unsafe class MaterialShaderParam : global::System.IDisposable {
     } 
     get {
       global::System.IntPtr arrayPtr = NWNXLibPINVOKE.MaterialShaderParam_m_sParamName_get(swigCPtr);
-      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 64+1);
+      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 65);
 
-      return retVal; // byte[64+1]
+      return retVal; // byte[65]
     }
 
   }
@@ -183,6 +182,12 @@ public unsafe class MaterialShaderParam : global::System.IDisposable {
   }
 
   public MaterialShaderParam() : this(NWNXLibPINVOKE.new_MaterialShaderParam(), true) {
+  }
+
+  public enum Type {
+    UNSET = 0,
+    INTEGER = 1,
+    VEC4 = 2
   }
 
 }

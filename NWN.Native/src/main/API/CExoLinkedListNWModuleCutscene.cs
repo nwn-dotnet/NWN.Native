@@ -104,26 +104,26 @@ public unsafe class CExoLinkedListNWModuleCutscene : global::System.IDisposable 
   public CExoLinkedListNWModuleCutscene() : this(NWNXLibPINVOKE.new_CExoLinkedListNWModuleCutscene(), true) {
   }
 
-  public CExoLinkedListNode AddHead(NWMODULECUTSCENE Object) {
-    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWModuleCutscene_AddHead(swigCPtr, NWMODULECUTSCENE.getCPtr(Object));
+  public CExoLinkedListNode AddHead(NWModuleCutScene_st Object) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWModuleCutscene_AddHead(swigCPtr, NWModuleCutScene_st.getCPtr(Object));
     CExoLinkedListNode ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoLinkedListNode(cPtr, false);
     return ret;
   }
 
-  public CExoLinkedListNode AddTail(NWMODULECUTSCENE Object) {
-    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWModuleCutscene_AddTail(swigCPtr, NWMODULECUTSCENE.getCPtr(Object));
+  public CExoLinkedListNode AddTail(NWModuleCutScene_st Object) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWModuleCutscene_AddTail(swigCPtr, NWModuleCutScene_st.getCPtr(Object));
     CExoLinkedListNode ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoLinkedListNode(cPtr, false);
     return ret;
   }
 
-  public CExoLinkedListNode AddAfter(NWMODULECUTSCENE Object, CExoLinkedListNode Position) {
-    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWModuleCutscene_AddAfter(swigCPtr, NWMODULECUTSCENE.getCPtr(Object), CExoLinkedListNode.getCPtr(Position));
+  public CExoLinkedListNode AddAfter(NWModuleCutScene_st Object, CExoLinkedListNode Position) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWModuleCutscene_AddAfter(swigCPtr, NWModuleCutScene_st.getCPtr(Object), CExoLinkedListNode.getCPtr(Position));
     CExoLinkedListNode ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoLinkedListNode(cPtr, false);
     return ret;
   }
 
-  public CExoLinkedListNode AddBefore(NWMODULECUTSCENE Object, CExoLinkedListNode Position) {
-    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWModuleCutscene_AddBefore(swigCPtr, NWMODULECUTSCENE.getCPtr(Object), CExoLinkedListNode.getCPtr(Position));
+  public CExoLinkedListNode AddBefore(NWModuleCutScene_st Object, CExoLinkedListNode Position) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWModuleCutscene_AddBefore(swigCPtr, NWModuleCutScene_st.getCPtr(Object), CExoLinkedListNode.getCPtr(Position));
     CExoLinkedListNode ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoLinkedListNode(cPtr, false);
     return ret;
   }
@@ -133,15 +133,15 @@ public unsafe class CExoLinkedListNWModuleCutscene : global::System.IDisposable 
     return retVal;
   }
 
-  public NWMODULECUTSCENE GetAtPos(CExoLinkedListNode Position) {
+  public NWModuleCutScene_st GetAtPos(CExoLinkedListNode Position) {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWModuleCutscene_GetAtPos(swigCPtr, CExoLinkedListNode.getCPtr(Position));
-    NWMODULECUTSCENE ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWMODULECUTSCENE(cPtr, false);
+    NWModuleCutScene_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWModuleCutScene_st(cPtr, false);
     return ret;
   }
 
-  public NWMODULECUTSCENE GetHead() {
+  public NWModuleCutScene_st GetHead() {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWModuleCutscene_GetHead(swigCPtr);
-    NWMODULECUTSCENE ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWMODULECUTSCENE(cPtr, false);
+    NWModuleCutScene_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWModuleCutScene_st(cPtr, false);
     return ret;
   }
 
@@ -151,21 +151,21 @@ public unsafe class CExoLinkedListNWModuleCutscene : global::System.IDisposable 
     return ret;
   }
 
-  public NWMODULECUTSCENE GetNext(void** Position) {
+  public NWModuleCutScene_st GetNext(void** Position) {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWModuleCutscene_GetNext(swigCPtr, (global::System.IntPtr)Position);
-    NWMODULECUTSCENE ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWMODULECUTSCENE(cPtr, false);
+    NWModuleCutScene_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWModuleCutScene_st(cPtr, false);
     return ret;
   }
 
-  public NWMODULECUTSCENE GetPrev(void** Position) {
+  public NWModuleCutScene_st GetPrev(void** Position) {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWModuleCutscene_GetPrev(swigCPtr, (global::System.IntPtr)Position);
-    NWMODULECUTSCENE ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWMODULECUTSCENE(cPtr, false);
+    NWModuleCutScene_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWModuleCutScene_st(cPtr, false);
     return ret;
   }
 
-  public NWMODULECUTSCENE GetTail() {
+  public NWModuleCutScene_st GetTail() {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWModuleCutscene_GetTail(swigCPtr);
-    NWMODULECUTSCENE ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWMODULECUTSCENE(cPtr, false);
+    NWModuleCutScene_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWModuleCutScene_st(cPtr, false);
     return ret;
   }
 
@@ -180,21 +180,21 @@ public unsafe class CExoLinkedListNWModuleCutscene : global::System.IDisposable 
     return retVal;
   }
 
-  public NWMODULECUTSCENE RemoveHead() {
+  public NWModuleCutScene_st RemoveHead() {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWModuleCutscene_RemoveHead(swigCPtr);
-    NWMODULECUTSCENE ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWMODULECUTSCENE(cPtr, false);
+    NWModuleCutScene_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWModuleCutScene_st(cPtr, false);
     return ret;
   }
 
-  public NWMODULECUTSCENE RemoveTail() {
+  public NWModuleCutScene_st RemoveTail() {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWModuleCutscene_RemoveTail(swigCPtr);
-    NWMODULECUTSCENE ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWMODULECUTSCENE(cPtr, false);
+    NWModuleCutScene_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWModuleCutScene_st(cPtr, false);
     return ret;
   }
 
-  public NWMODULECUTSCENE Remove(CExoLinkedListNode Position) {
+  public NWModuleCutScene_st Remove(CExoLinkedListNode Position) {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWModuleCutscene_Remove(swigCPtr, CExoLinkedListNode.getCPtr(Position));
-    NWMODULECUTSCENE ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWMODULECUTSCENE(cPtr, false);
+    NWModuleCutScene_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWModuleCutScene_st(cPtr, false);
     return ret;
   }
 

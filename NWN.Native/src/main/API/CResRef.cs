@@ -107,9 +107,9 @@ public unsafe class CResRef : global::System.IDisposable {
     } 
     get {
       global::System.IntPtr arrayPtr = NWNXLibPINVOKE.CResRef_m_resRef_get(swigCPtr);
-      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 16+1);
+      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 17);
 
-      return retVal; // byte[16+1]
+      return retVal; // byte[17]
     }
 
   }
@@ -221,16 +221,22 @@ public unsafe class CResRef : global::System.IDisposable {
     return retVal;
   }
 
+  public uint size() {
+    uint ret = NWNXLibPINVOKE.CResRef_size(swigCPtr);
+    return ret;
+  }
+
+  public byte* c_str() {
+    byte* retVal = NWNXLibPINVOKE.CResRef_c_str(swigCPtr);
+    return retVal;
+  }
+
   public void InitFromCharArray(byte* str, int size) {
     NWNXLibPINVOKE.CResRef_InitFromCharArray__SWIG_0(swigCPtr, str, size);
   }
 
   public void InitFromCharArray(byte* str) {
     NWNXLibPINVOKE.CResRef_InitFromCharArray__SWIG_1(swigCPtr, str);
-  }
-
-  public CResRef(CResRef other) : this(NWNXLibPINVOKE.new_CResRef__SWIG_5(CResRef.getCPtr(other)), true) {
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
   }
 
 }

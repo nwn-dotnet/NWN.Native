@@ -270,6 +270,17 @@ public unsafe class CNetLayerSessionInfo : global::System.IDisposable {
     } 
   }
 
+  public CExoString m_sAdvancedVersionString {
+    set {
+      NWNXLibPINVOKE.CNetLayerSessionInfo_m_sAdvancedVersionString_set(swigCPtr, CExoString.getCPtr(value));
+    } 
+    get {
+      global::System.IntPtr cPtr = NWNXLibPINVOKE.CNetLayerSessionInfo_m_sAdvancedVersionString_get(swigCPtr);
+      CExoString ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoString(cPtr, false);
+      return ret;
+    } 
+  }
+
   public CNetLayerSessionInfo() : this(NWNXLibPINVOKE.new_CNetLayerSessionInfo(), true) {
   }
 

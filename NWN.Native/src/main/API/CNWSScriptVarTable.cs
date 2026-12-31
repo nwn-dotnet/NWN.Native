@@ -112,6 +112,87 @@ public unsafe class CNWSScriptVarTable : global::System.IDisposable {
     } 
   }
 
+  public static uint VARTYPE_INTEGER {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNWSScriptVarTable_VARTYPE_INTEGER_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint VARTYPE_FLOAT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNWSScriptVarTable_VARTYPE_FLOAT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint VARTYPE_STRING {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNWSScriptVarTable_VARTYPE_STRING_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint VARTYPE_OBJECT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNWSScriptVarTable_VARTYPE_OBJECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint VARTYPE_LOCATION {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNWSScriptVarTable_VARTYPE_LOCATION_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint VARTYPE_CSWY {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNWSScriptVarTable_VARTYPE_CSWY_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint VARTYPE_JSON {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNWSScriptVarTable_VARTYPE_JSON_get();
+      return retVal;
+    }
+
+  }
+
+  public CNWSScriptVar MatchIndex(CExoString sVarName, uint nVarType, int bCreate) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSScriptVarTable_MatchIndex(swigCPtr, CExoString.getCPtr(sVarName), nVarType, bCreate);
+    CNWSScriptVar ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNWSScriptVar(cPtr, false);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
+  public void DeleteIndex(CExoString sVarName, uint nVarType) {
+    NWNXLibPINVOKE.CNWSScriptVarTable_DeleteIndex(swigCPtr, CExoString.getCPtr(sVarName), nVarType);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public CNWSScriptVarTable() : this(NWNXLibPINVOKE.new_CNWSScriptVarTable__SWIG_0(), true) {
+  }
+
+  public CNWSScriptVarTable(CNWSScriptVarTable other) : this(NWNXLibPINVOKE.new_CNWSScriptVarTable__SWIG_1(CNWSScriptVarTable.getCPtr(other)), true) {
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public CNWSScriptVarTable _OpAssign(CNWSScriptVarTable other) {
+    CNWSScriptVarTable ret = new CNWSScriptVarTable(NWNXLibPINVOKE.CNWSScriptVarTable__OpAssign(swigCPtr, CNWSScriptVarTable.getCPtr(other)), false);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
   public int GetInt(CExoString sVarName) {
     int retVal = NWNXLibPINVOKE.CNWSScriptVarTable_GetInt(swigCPtr, CExoString.getCPtr(sVarName));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
@@ -235,21 +316,6 @@ public unsafe class CNWSScriptVarTable : global::System.IDisposable {
 
   public void SaveVarTable(CResGFF pRes, CResStruct pStruct) {
     NWNXLibPINVOKE.CNWSScriptVarTable_SaveVarTable(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
-  }
-
-  public CNWSScriptVar MatchIndex(CExoString sVarName, uint nVarType, int bCreate) {
-    global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSScriptVarTable_MatchIndex(swigCPtr, CExoString.getCPtr(sVarName), nVarType, bCreate);
-    CNWSScriptVar ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNWSScriptVar(cPtr, false);
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-    return ret;
-  }
-
-  public void DeleteIndex(CExoString sVarName, uint nVarType) {
-    NWNXLibPINVOKE.CNWSScriptVarTable_DeleteIndex(swigCPtr, CExoString.getCPtr(sVarName), nVarType);
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-  }
-
-  public CNWSScriptVarTable() : this(NWNXLibPINVOKE.new_CNWSScriptVarTable(), true) {
   }
 
 }

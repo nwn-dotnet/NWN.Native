@@ -170,9 +170,6 @@ public unsafe class DataView : global::System.IDisposable {
       return !Equals(left, right);
     }
   
-    public Shared(void* data, uint used, uint allocated, bool owned) : this(NWNXLibPINVOKE.new_DataView_Shared((global::System.IntPtr)data, used, allocated, owned), true) {
-    }
-  
     public void* m_data {
       set {
         NWNXLibPINVOKE.DataView_Shared_m_data_set(swigCPtr, (global::System.IntPtr)value);
@@ -222,6 +219,9 @@ public unsafe class DataView : global::System.IDisposable {
       } 
     }
   
+    public Shared(void* data, uint used, uint allocated, bool owned) : this(NWNXLibPINVOKE.new_DataView_Shared((global::System.IntPtr)data, used, allocated, owned), true) {
+    }
+  
   }
 
   public DataView.Shared m_shared {
@@ -248,6 +248,12 @@ public unsafe class DataView : global::System.IDisposable {
       if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
       return ret;
     } 
+  }
+
+  public static DataView EmptyRef() {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.DataView_EmptyRef();
+    DataView ret = (cPtr == global::System.IntPtr.Zero) ? null : new DataView(cPtr, true);
+    return ret;
   }
 
   public DataView(void* data, uint length) : this(NWNXLibPINVOKE.new_DataView((global::System.IntPtr)data, length), true) {
@@ -287,6 +293,18 @@ public unsafe class DataView : global::System.IDisposable {
 
   public bool empty() {
     bool ret = NWNXLibPINVOKE.DataView_empty(swigCPtr);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
+  public string ToBase64() {
+    string ret = NWNXLibPINVOKE.DataView_ToBase64(swigCPtr);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
+  public string ToHex() {
+    string ret = NWNXLibPINVOKE.DataView_ToHex(swigCPtr);
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return ret;
   }

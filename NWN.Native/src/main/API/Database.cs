@@ -82,6 +82,146 @@ public unsafe class Database : SqliteDatabase {
     return !Equals(left, right);
   }
 
+  public unsafe class PageInfo : global::System.IDisposable {
+    private global::System.Runtime.InteropServices.HandleRef swigCPtr;
+    protected bool swigCMemOwn;
+  
+    internal PageInfo(global::System.IntPtr cPtr, bool cMemoryOwn) {
+      swigCMemOwn = cMemoryOwn;
+      swigCPtr = new global::System.Runtime.InteropServices.HandleRef(this, cPtr);
+    }
+  
+    internal static global::System.Runtime.InteropServices.HandleRef getCPtr(PageInfo obj) {
+      return (obj == null) ? new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero) : obj.swigCPtr;
+    }
+  
+    ~PageInfo() {
+      Dispose(false);
+    }
+  
+    public void Dispose() {
+      Dispose(true);
+      global::System.GC.SuppressFinalize(this);
+    }
+  
+    protected virtual void Dispose(bool disposing) {
+      lock(this) {
+        if (swigCPtr.Handle != global::System.IntPtr.Zero) {
+          if (swigCMemOwn) {
+            swigCMemOwn = false;
+            NWNXLibPINVOKE.delete_Database_PageInfo(swigCPtr);
+          }
+          swigCPtr = new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero);
+        }
+      }
+    }
+  
+    public global::System.IntPtr Pointer {
+      get {
+        return swigCPtr.Handle;
+      }
+    }
+  
+    public static unsafe implicit operator void*(PageInfo self) {
+      return (void*)self.swigCPtr.Handle;
+    }
+  
+    public static unsafe PageInfo FromPointer(void* pointer, bool memoryOwn = false) {
+      return pointer != null ? new PageInfo((global::System.IntPtr)pointer, memoryOwn) : null;
+    }
+  
+    public static PageInfo FromPointer(global::System.IntPtr pointer, bool memoryOwn = false) {
+      return pointer != global::System.IntPtr.Zero ? new PageInfo(pointer, memoryOwn) : null;
+    }
+  
+    public bool Equals(PageInfo other) {
+      if (ReferenceEquals(null, other)) {
+        return false;
+      }
+  
+      if (ReferenceEquals(this, other)) {
+        return true;
+      }
+  
+      return Pointer.Equals(other.Pointer);
+    }
+  
+    public override bool Equals(object obj) {
+      return ReferenceEquals(this, obj) || obj is PageInfo other && Equals(other);
+    }
+  
+    public override int GetHashCode() {
+      return swigCPtr.Handle.GetHashCode();
+    }
+  
+    public static bool operator ==(PageInfo left, PageInfo right) {
+      return Equals(left, right);
+    }
+  
+    public static bool operator !=(PageInfo left, PageInfo right) {
+      return !Equals(left, right);
+    }
+  
+    public ulong m_pageSize {
+      set {
+        NWNXLibPINVOKE.Database_PageInfo_m_pageSize_set(swigCPtr, value);
+      } 
+      get {
+        ulong retVal = NWNXLibPINVOKE.Database_PageInfo_m_pageSize_get(swigCPtr);
+        return retVal;
+      }
+  
+    }
+  
+    public ulong m_pageCount {
+      set {
+        NWNXLibPINVOKE.Database_PageInfo_m_pageCount_set(swigCPtr, value);
+      } 
+      get {
+        ulong retVal = NWNXLibPINVOKE.Database_PageInfo_m_pageCount_get(swigCPtr);
+        return retVal;
+      }
+  
+    }
+  
+    public ulong m_freelistCount {
+      set {
+        NWNXLibPINVOKE.Database_PageInfo_m_freelistCount_set(swigCPtr, value);
+      } 
+      get {
+        ulong retVal = NWNXLibPINVOKE.Database_PageInfo_m_freelistCount_get(swigCPtr);
+        return retVal;
+      }
+  
+    }
+  
+    public ulong m_maxPageCount {
+      set {
+        NWNXLibPINVOKE.Database_PageInfo_m_maxPageCount_set(swigCPtr, value);
+      } 
+      get {
+        ulong retVal = NWNXLibPINVOKE.Database_PageInfo_m_maxPageCount_get(swigCPtr);
+        return retVal;
+      }
+  
+    }
+  
+    public ulong m_storageBytes {
+      set {
+        NWNXLibPINVOKE.Database_PageInfo_m_storageBytes_set(swigCPtr, value);
+      } 
+      get {
+        ulong retVal = NWNXLibPINVOKE.Database_PageInfo_m_storageBytes_get(swigCPtr);
+        return retVal;
+      }
+  
+    }
+  
+    public PageInfo() : this(NWNXLibPINVOKE.new_Database_PageInfo(), true) {
+    }
+  
+  }
+
   public string m_label {
     get {
       string ret = NWNXLibPINVOKE.Database_m_label_get(swigCPtr);
@@ -154,6 +294,17 @@ public unsafe class Database : SqliteDatabase {
     } 
   }
 
+  public static int s_trace_mask {
+    set {
+      NWNXLibPINVOKE.Database_s_trace_mask_set(value);
+    } 
+    get {
+      int retVal = NWNXLibPINVOKE.Database_s_trace_mask_get();
+      return retVal;
+    }
+
+  }
+
   public Database(string identifier, string path, DataView copyAtomically, Definition source) : this(NWNXLibPINVOKE.new_Database__SWIG_0(identifier, path, DataView.getCPtr(copyAtomically), Definition.getCPtr(source)), true) {
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
   }
@@ -166,8 +317,107 @@ public unsafe class Database : SqliteDatabase {
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
   }
 
+  public static void CopyAtomically(SWIGTYPE_p_sqlite3 from, SWIGTYPE_p_sqlite3 into) {
+    NWNXLibPINVOKE.Database_CopyAtomically(SWIGTYPE_p_sqlite3.getCPtr(from), SWIGTYPE_p_sqlite3.getCPtr(into));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public DataBlock Serialize() {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.Database_Serialize(swigCPtr);
+    DataBlock ret = (cPtr == global::System.IntPtr.Zero) ? null : new DataBlock(cPtr, true);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
+  public void Deserialize(DataView from) {
+    NWNXLibPINVOKE.Database_Deserialize(swigCPtr, DataView.getCPtr(from));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public void Destroy() {
+    NWNXLibPINVOKE.Database_Destroy(swigCPtr);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public Database.PageInfo GetPageInfo() {
+    Database.PageInfo ret = new Database.PageInfo(NWNXLibPINVOKE.Database_GetPageInfo(swigCPtr), true);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
+  public void Transaction(SWIGTYPE_p_std__functionT_void_fF_t cb) {
+    NWNXLibPINVOKE.Database_Transaction(swigCPtr, SWIGTYPE_p_std__functionT_void_fF_t.getCPtr(cb));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public void Savepoint(byte* savepointName, SWIGTYPE_p_std__functionT_void_fF_t cb) {
+    NWNXLibPINVOKE.Database_Savepoint(swigCPtr, savepointName, SWIGTYPE_p_std__functionT_void_fF_t.getCPtr(cb));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public bool HasMigrationApplied(CExoString label) {
+    bool ret = NWNXLibPINVOKE.Database_HasMigrationApplied(swigCPtr, CExoString.getCPtr(label));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
+  public static int SqliteSafeAuthorizer(void* udp, int action_code, byte* param1, byte* param2, byte* db_name, byte* trigger_name) {
+    int retVal = NWNXLibPINVOKE.Database_SqliteSafeAuthorizer((global::System.IntPtr)udp, action_code, param1, param2, db_name, trigger_name);
+    return retVal;
+  }
+
+  public static void SetGlobalTraceStmt(bool enabled) {
+    NWNXLibPINVOKE.Database_SetGlobalTraceStmt(enabled);
+  }
+
+  public static void SetGlobalTraceProfile(bool enabled) {
+    NWNXLibPINVOKE.Database_SetGlobalTraceProfile(enabled);
+  }
+
+  public void SetLocalTrace(int mask) {
+    NWNXLibPINVOKE.Database_SetLocalTrace(swigCPtr, mask);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public static int TraceHandler(uint t, void* pthis, void* p, void* x) {
+    int retVal = NWNXLibPINVOKE.Database_TraceHandler(t, (global::System.IntPtr)pthis, (global::System.IntPtr)p, (global::System.IntPtr)x);
+    return retVal;
+  }
+
+  public static string EncodePath(string path) {
+    string ret = NWNXLibPINVOKE.Database_EncodePath(path);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
+  public static bool EnsurePathWriteable(CExoString path) {
+    bool ret = NWNXLibPINVOKE.Database_EnsurePathWriteable(CExoString.getCPtr(path));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
   public void Setup() {
     NWNXLibPINVOKE.Database_Setup(swigCPtr);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public void Optimize() {
+    NWNXLibPINVOKE.Database_Optimize(swigCPtr);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public void RunMigrations(Definition source) {
+    NWNXLibPINVOKE.Database_RunMigrations(swigCPtr, Definition.getCPtr(source));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public void ApplyMigrationTransactional(CExoString label, CExoString sql) {
+    NWNXLibPINVOKE.Database_ApplyMigrationTransactional(swigCPtr, CExoString.getCPtr(label), CExoString.getCPtr(sql));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public void MarkMigrationApplied(CExoString label) {
+    NWNXLibPINVOKE.Database_MarkMigrationApplied(swigCPtr, CExoString.getCPtr(label));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
   }
 

@@ -166,6 +166,30 @@ public unsafe class CNWDoorSurfaceMesh : global::System.IDisposable {
     } 
   }
 
+  public static int DOOR_ANIM_STATE_OPEN1 {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWDoorSurfaceMesh_DOOR_ANIM_STATE_OPEN1_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DOOR_ANIM_STATE_OPEN2 {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWDoorSurfaceMesh_DOOR_ANIM_STATE_OPEN2_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DOOR_ANIM_STATE_CLOSED {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWDoorSurfaceMesh_DOOR_ANIM_STATE_CLOSED_get();
+      return retVal;
+    }
+
+  }
+
   public CNWDoorSurfaceMesh() : this(NWNXLibPINVOKE.new_CNWDoorSurfaceMesh(), true) {
   }
 

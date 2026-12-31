@@ -222,6 +222,17 @@ public unsafe class CNWItemProperty : global::System.IDisposable {
 
   }
 
+  public static ulong m_nNextID {
+    set {
+      NWNXLibPINVOKE.CNWItemProperty_m_nNextID_set(value);
+    } 
+    get {
+      ulong retVal = NWNXLibPINVOKE.CNWItemProperty_m_nNextID_get();
+      return retVal;
+    }
+
+  }
+
   public CNWItemProperty() : this(NWNXLibPINVOKE.new_CNWItemProperty(), true) {
   }
 

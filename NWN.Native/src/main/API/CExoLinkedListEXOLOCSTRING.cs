@@ -104,26 +104,26 @@ public unsafe class CExoLinkedListEXOLOCSTRING : global::System.IDisposable {
   public CExoLinkedListEXOLOCSTRING() : this(NWNXLibPINVOKE.new_CExoLinkedListEXOLOCSTRING(), true) {
   }
 
-  public CExoLinkedListNode AddHead(EXOLOCSTRING Object) {
-    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListEXOLOCSTRING_AddHead(swigCPtr, EXOLOCSTRING.getCPtr(Object));
+  public CExoLinkedListNode AddHead(ExoLocString_st Object) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListEXOLOCSTRING_AddHead(swigCPtr, ExoLocString_st.getCPtr(Object));
     CExoLinkedListNode ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoLinkedListNode(cPtr, false);
     return ret;
   }
 
-  public CExoLinkedListNode AddTail(EXOLOCSTRING Object) {
-    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListEXOLOCSTRING_AddTail(swigCPtr, EXOLOCSTRING.getCPtr(Object));
+  public CExoLinkedListNode AddTail(ExoLocString_st Object) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListEXOLOCSTRING_AddTail(swigCPtr, ExoLocString_st.getCPtr(Object));
     CExoLinkedListNode ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoLinkedListNode(cPtr, false);
     return ret;
   }
 
-  public CExoLinkedListNode AddAfter(EXOLOCSTRING Object, CExoLinkedListNode Position) {
-    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListEXOLOCSTRING_AddAfter(swigCPtr, EXOLOCSTRING.getCPtr(Object), CExoLinkedListNode.getCPtr(Position));
+  public CExoLinkedListNode AddAfter(ExoLocString_st Object, CExoLinkedListNode Position) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListEXOLOCSTRING_AddAfter(swigCPtr, ExoLocString_st.getCPtr(Object), CExoLinkedListNode.getCPtr(Position));
     CExoLinkedListNode ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoLinkedListNode(cPtr, false);
     return ret;
   }
 
-  public CExoLinkedListNode AddBefore(EXOLOCSTRING Object, CExoLinkedListNode Position) {
-    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListEXOLOCSTRING_AddBefore(swigCPtr, EXOLOCSTRING.getCPtr(Object), CExoLinkedListNode.getCPtr(Position));
+  public CExoLinkedListNode AddBefore(ExoLocString_st Object, CExoLinkedListNode Position) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListEXOLOCSTRING_AddBefore(swigCPtr, ExoLocString_st.getCPtr(Object), CExoLinkedListNode.getCPtr(Position));
     CExoLinkedListNode ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoLinkedListNode(cPtr, false);
     return ret;
   }
@@ -133,15 +133,15 @@ public unsafe class CExoLinkedListEXOLOCSTRING : global::System.IDisposable {
     return retVal;
   }
 
-  public EXOLOCSTRING GetAtPos(CExoLinkedListNode Position) {
+  public ExoLocString_st GetAtPos(CExoLinkedListNode Position) {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListEXOLOCSTRING_GetAtPos(swigCPtr, CExoLinkedListNode.getCPtr(Position));
-    EXOLOCSTRING ret = (cPtr == global::System.IntPtr.Zero) ? null : new EXOLOCSTRING(cPtr, false);
+    ExoLocString_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new ExoLocString_st(cPtr, false);
     return ret;
   }
 
-  public EXOLOCSTRING GetHead() {
+  public ExoLocString_st GetHead() {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListEXOLOCSTRING_GetHead(swigCPtr);
-    EXOLOCSTRING ret = (cPtr == global::System.IntPtr.Zero) ? null : new EXOLOCSTRING(cPtr, false);
+    ExoLocString_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new ExoLocString_st(cPtr, false);
     return ret;
   }
 
@@ -151,21 +151,21 @@ public unsafe class CExoLinkedListEXOLOCSTRING : global::System.IDisposable {
     return ret;
   }
 
-  public EXOLOCSTRING GetNext(void** Position) {
+  public ExoLocString_st GetNext(void** Position) {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListEXOLOCSTRING_GetNext(swigCPtr, (global::System.IntPtr)Position);
-    EXOLOCSTRING ret = (cPtr == global::System.IntPtr.Zero) ? null : new EXOLOCSTRING(cPtr, false);
+    ExoLocString_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new ExoLocString_st(cPtr, false);
     return ret;
   }
 
-  public EXOLOCSTRING GetPrev(void** Position) {
+  public ExoLocString_st GetPrev(void** Position) {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListEXOLOCSTRING_GetPrev(swigCPtr, (global::System.IntPtr)Position);
-    EXOLOCSTRING ret = (cPtr == global::System.IntPtr.Zero) ? null : new EXOLOCSTRING(cPtr, false);
+    ExoLocString_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new ExoLocString_st(cPtr, false);
     return ret;
   }
 
-  public EXOLOCSTRING GetTail() {
+  public ExoLocString_st GetTail() {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListEXOLOCSTRING_GetTail(swigCPtr);
-    EXOLOCSTRING ret = (cPtr == global::System.IntPtr.Zero) ? null : new EXOLOCSTRING(cPtr, false);
+    ExoLocString_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new ExoLocString_st(cPtr, false);
     return ret;
   }
 
@@ -180,21 +180,21 @@ public unsafe class CExoLinkedListEXOLOCSTRING : global::System.IDisposable {
     return retVal;
   }
 
-  public EXOLOCSTRING RemoveHead() {
+  public ExoLocString_st RemoveHead() {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListEXOLOCSTRING_RemoveHead(swigCPtr);
-    EXOLOCSTRING ret = (cPtr == global::System.IntPtr.Zero) ? null : new EXOLOCSTRING(cPtr, false);
+    ExoLocString_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new ExoLocString_st(cPtr, false);
     return ret;
   }
 
-  public EXOLOCSTRING RemoveTail() {
+  public ExoLocString_st RemoveTail() {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListEXOLOCSTRING_RemoveTail(swigCPtr);
-    EXOLOCSTRING ret = (cPtr == global::System.IntPtr.Zero) ? null : new EXOLOCSTRING(cPtr, false);
+    ExoLocString_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new ExoLocString_st(cPtr, false);
     return ret;
   }
 
-  public EXOLOCSTRING Remove(CExoLinkedListNode Position) {
+  public ExoLocString_st Remove(CExoLinkedListNode Position) {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListEXOLOCSTRING_Remove(swigCPtr, CExoLinkedListNode.getCPtr(Position));
-    EXOLOCSTRING ret = (cPtr == global::System.IntPtr.Zero) ? null : new EXOLOCSTRING(cPtr, false);
+    ExoLocString_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new ExoLocString_st(cPtr, false);
     return ret;
   }
 

@@ -180,10 +180,6 @@ public unsafe class CNWSScriptVar : global::System.IDisposable {
     return ret;
   }
 
-  public void Reset(uint nVarType) {
-    NWNXLibPINVOKE.CNWSScriptVar_Reset(swigCPtr, nVarType);
-  }
-
   public bool HasInt() {
     bool ret = NWNXLibPINVOKE.CNWSScriptVar_HasInt(swigCPtr);
     return ret;
@@ -222,6 +218,10 @@ public unsafe class CNWSScriptVar : global::System.IDisposable {
   public bool IsEmpty() {
     bool ret = NWNXLibPINVOKE.CNWSScriptVar_IsEmpty(swigCPtr);
     return ret;
+  }
+
+  public void Reset(uint nVarType) {
+    NWNXLibPINVOKE.CNWSScriptVar_Reset(swigCPtr, nVarType);
   }
 
 }

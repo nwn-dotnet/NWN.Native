@@ -194,24 +194,24 @@ public unsafe class CNWSModule : ICGameObject, global::System.IDisposable {
     } 
   }
 
-  public NWMODULEHEADER m_pModuleHeader {
+  public NWModuleHeader_st m_pModuleHeader {
     set {
-      NWNXLibPINVOKE.CNWSModule_m_pModuleHeader_set(swigCPtr, NWMODULEHEADER.getCPtr(value));
+      NWNXLibPINVOKE.CNWSModule_m_pModuleHeader_set(swigCPtr, NWModuleHeader_st.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSModule_m_pModuleHeader_get(swigCPtr);
-      NWMODULEHEADER ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWMODULEHEADER(cPtr, false);
+      NWModuleHeader_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWModuleHeader_st(cPtr, false);
       return ret;
     } 
   }
 
-  public NWMODULEENTRYINFO m_pModuleEntryInfo {
+  public NWModuleEntryInfo_st m_pModuleEntryInfo {
     set {
-      NWNXLibPINVOKE.CNWSModule_m_pModuleEntryInfo_set(swigCPtr, NWMODULEENTRYINFO.getCPtr(value));
+      NWNXLibPINVOKE.CNWSModule_m_pModuleEntryInfo_set(swigCPtr, NWModuleEntryInfo_st.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSModule_m_pModuleEntryInfo_get(swigCPtr);
-      NWMODULEENTRYINFO ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWMODULEENTRYINFO(cPtr, false);
+      NWModuleEntryInfo_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWModuleEntryInfo_st(cPtr, false);
       return ret;
     } 
   }
@@ -283,9 +283,6 @@ public unsafe class CNWSModule : ICGameObject, global::System.IDisposable {
   }
 
   public CNWSScriptVarTable m_ScriptVars {
-    set {
-      NWNXLibPINVOKE.CNWSModule_m_ScriptVars_set(swigCPtr, CNWSScriptVarTable.getCPtr(value));
-    } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSModule_m_ScriptVars_get(swigCPtr);
       CNWSScriptVarTable ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNWSScriptVarTable(cPtr, false);
@@ -1613,6 +1610,134 @@ public unsafe class CNWSModule : ICGameObject, global::System.IDisposable {
     get {
         global::System.IntPtr retVal = NWNXLibPINVOKE.CNWSModule_m_pNwnxData_get(swigCPtr);
         return (void*)retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_GUI {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSModule_OBJECT_TYPE_GUI_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_TILE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSModule_OBJECT_TYPE_TILE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_MODULE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSModule_OBJECT_TYPE_MODULE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_AREA {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSModule_OBJECT_TYPE_AREA_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_CREATURE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSModule_OBJECT_TYPE_CREATURE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_ITEM {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSModule_OBJECT_TYPE_ITEM_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_TRIGGER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSModule_OBJECT_TYPE_TRIGGER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_PROJECTILE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSModule_OBJECT_TYPE_PROJECTILE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_PLACEABLE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSModule_OBJECT_TYPE_PLACEABLE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_DOOR {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSModule_OBJECT_TYPE_DOOR_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_AREAOFEFFECTOBJECT {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSModule_OBJECT_TYPE_AREAOFEFFECTOBJECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_WAYPOINT {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSModule_OBJECT_TYPE_WAYPOINT_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_ENCOUNTER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSModule_OBJECT_TYPE_ENCOUNTER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_STORE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSModule_OBJECT_TYPE_STORE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_PORTAL {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSModule_OBJECT_TYPE_PORTAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_SOUND {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSModule_OBJECT_TYPE_SOUND_get();
+      return retVal;
     }
 
   }

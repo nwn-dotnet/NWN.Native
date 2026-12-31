@@ -101,15 +101,16 @@ public unsafe class BindUpdate : global::System.IDisposable {
 
   }
 
-  public int m_token {
+  public SWIGTYPE_p_WindowToken m_token {
     set {
-      NWNXLibPINVOKE.BindUpdate_m_token_set(swigCPtr, value);
+      NWNXLibPINVOKE.BindUpdate_m_token_set(swigCPtr, SWIGTYPE_p_WindowToken.getCPtr(value));
+      if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     } 
     get {
-      int retVal = NWNXLibPINVOKE.BindUpdate_m_token_get(swigCPtr);
-      return retVal;
-    }
-
+      SWIGTYPE_p_WindowToken ret = new SWIGTYPE_p_WindowToken(NWNXLibPINVOKE.BindUpdate_m_token_get(swigCPtr), true);
+      if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+      return ret;
+    } 
   }
 
   public string m_bind {
@@ -124,21 +125,27 @@ public unsafe class BindUpdate : global::System.IDisposable {
     } 
   }
 
-  public SWIGTYPE_p_nlohmann__json m_value {
+  public SWIGTYPE_p_BindValue m_value {
     set {
-      NWNXLibPINVOKE.BindUpdate_m_value_set(swigCPtr, SWIGTYPE_p_nlohmann__json.getCPtr(value));
+      NWNXLibPINVOKE.BindUpdate_m_value_set(swigCPtr, SWIGTYPE_p_BindValue.getCPtr(value));
       if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     } 
     get {
-      SWIGTYPE_p_nlohmann__json ret = new SWIGTYPE_p_nlohmann__json(NWNXLibPINVOKE.BindUpdate_m_value_get(swigCPtr), true);
+      SWIGTYPE_p_BindValue ret = new SWIGTYPE_p_BindValue(NWNXLibPINVOKE.BindUpdate_m_value_get(swigCPtr), true);
       if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
       return ret;
     } 
   }
 
-  public bool IsValid() {
-    bool ret = NWNXLibPINVOKE.BindUpdate_IsValid(swigCPtr);
-    return ret;
+  public int m_array_index {
+    set {
+      NWNXLibPINVOKE.BindUpdate_m_array_index_set(swigCPtr, value);
+    } 
+    get {
+      int retVal = NWNXLibPINVOKE.BindUpdate_m_array_index_get(swigCPtr);
+      return retVal;
+    }
+
   }
 
   public BindUpdate() : this(NWNXLibPINVOKE.new_BindUpdate(), true) {

@@ -200,6 +200,102 @@ public unsafe class CNWSBarter : global::System.IDisposable {
 
   }
 
+  public static byte MAX_WIDTH {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSBarter_MAX_WIDTH_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte MAX_HEIGHT {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSBarter_MAX_HEIGHT_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte STATE_INITIATOR_LOCKED {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSBarter_STATE_INITIATOR_LOCKED_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte STATE_INITIATOR_ACCEPTED {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSBarter_STATE_INITIATOR_ACCEPTED_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte STATE_RECIPIENT_LOCKED {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSBarter_STATE_RECIPIENT_LOCKED_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte STATE_RECIPIENT_ACCEPTED {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSBarter_STATE_RECIPIENT_ACCEPTED_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte STARTBARTER_REJECTION_INVALIDTARGET {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSBarter_STARTBARTER_REJECTION_INVALIDTARGET_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte STARTBARTER_REJECTION_BUSYRECIPIENT {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSBarter_STARTBARTER_REJECTION_BUSYRECIPIENT_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte STARTBARTER_REJECTION_BUSYINITIATOR {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSBarter_STARTBARTER_REJECTION_BUSYINITIATOR_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte STARTBARTER_REJECTION_RECIPIENTREJECT {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSBarter_STARTBARTER_REJECTION_RECIPIENTREJECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte STARTBARTER_REJECTION_TOOFARAWAY {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSBarter_STARTBARTER_REJECTION_TOOFARAWAY_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte STARTBARTER_REJECTION_ASSOCIATE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSBarter_STARTBARTER_REJECTION_ASSOCIATE_get();
+      return retVal;
+    }
+
+  }
+
   public CNWSBarter(CNWSCreature pCreature) : this(NWNXLibPINVOKE.new_CNWSBarter(CNWSCreature.getCPtr(pCreature)), true) {
   }
 

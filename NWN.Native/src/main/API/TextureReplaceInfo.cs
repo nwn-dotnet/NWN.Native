@@ -96,9 +96,9 @@ public unsafe class TextureReplaceInfo : global::System.IDisposable {
     } 
     get {
       global::System.IntPtr arrayPtr = NWNXLibPINVOKE.TextureReplaceInfo_m_sOldName_get(swigCPtr);
-      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 16+1);
+      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 17);
 
-      return retVal; // byte[16+1]
+      return retVal; // byte[17]
     }
 
   }
@@ -109,14 +109,20 @@ public unsafe class TextureReplaceInfo : global::System.IDisposable {
     } 
     get {
       global::System.IntPtr arrayPtr = NWNXLibPINVOKE.TextureReplaceInfo_m_sNewName_get(swigCPtr);
-      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 16+1);
+      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 17);
 
-      return retVal; // byte[16+1]
+      return retVal; // byte[17]
     }
 
   }
 
-  public TextureReplaceInfo() : this(NWNXLibPINVOKE.new_TextureReplaceInfo(), true) {
+  public TextureReplaceInfo(byte* sOld, byte* sNew) : this(NWNXLibPINVOKE.new_TextureReplaceInfo__SWIG_0(sOld, sNew), true) {
+  }
+
+  public TextureReplaceInfo(byte* sOld) : this(NWNXLibPINVOKE.new_TextureReplaceInfo__SWIG_1(sOld), true) {
+  }
+
+  public TextureReplaceInfo() : this(NWNXLibPINVOKE.new_TextureReplaceInfo__SWIG_2(), true) {
   }
 
 }

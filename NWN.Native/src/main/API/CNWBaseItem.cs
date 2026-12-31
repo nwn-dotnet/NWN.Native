@@ -437,9 +437,9 @@ public unsafe class CNWBaseItem : global::System.IDisposable {
     } 
     get {
       global::System.IntPtr arrayPtr = NWNXLibPINVOKE.CNWBaseItem_m_ItemClassResRefChunk_get(swigCPtr);
-      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 10+1);
+      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 11);
 
-      return retVal; // byte[10+1]
+      return retVal; // byte[11]
     }
 
   }
@@ -761,6 +761,16 @@ public unsafe class CNWBaseItem : global::System.IDisposable {
     get {
       byte retVal = NWNXLibPINVOKE.CNWBaseItem_m_nWeaponFinesseMinimumCreatureSize_get(swigCPtr);
       return retVal;
+    }
+
+  }
+
+  public static NativeArray<byte> m_PartResRefChunk {
+    get {
+      global::System.IntPtr arrayPtr = NWNXLibPINVOKE.CNWBaseItem_m_PartResRefChunk_get();
+      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 3);
+
+      return retVal; // byte[3]
     }
 
   }

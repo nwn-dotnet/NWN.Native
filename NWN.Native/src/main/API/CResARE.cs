@@ -80,6 +80,9 @@ public unsafe class CResARE : CResGFF {
     return !Equals(left, right);
   }
 
+  public CResARE() : this(NWNXLibPINVOKE.new_CResARE(), true) {
+  }
+
 }
 
 }

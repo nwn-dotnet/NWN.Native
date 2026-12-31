@@ -112,24 +112,24 @@ public unsafe class CKeyTableInfo : global::System.IDisposable {
     } 
   }
 
-  public KEYFILE_HEADER m_header {
+  public KeyFileHeader_st m_header {
     set {
-      NWNXLibPINVOKE.CKeyTableInfo_m_header_set(swigCPtr, KEYFILE_HEADER.getCPtr(value));
+      NWNXLibPINVOKE.CKeyTableInfo_m_header_set(swigCPtr, KeyFileHeader_st.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CKeyTableInfo_m_header_get(swigCPtr);
-      KEYFILE_HEADER ret = (cPtr == global::System.IntPtr.Zero) ? null : new KEYFILE_HEADER(cPtr, false);
+      KeyFileHeader_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new KeyFileHeader_st(cPtr, false);
       return ret;
     } 
   }
 
-  public KEYFILE_RESFILENAME m_pResFileNames {
+  public KeyFileResFileName_st m_pResFileNames {
     set {
-      NWNXLibPINVOKE.CKeyTableInfo_m_pResFileNames_set(swigCPtr, KEYFILE_RESFILENAME.getCPtr(value));
+      NWNXLibPINVOKE.CKeyTableInfo_m_pResFileNames_set(swigCPtr, KeyFileResFileName_st.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CKeyTableInfo_m_pResFileNames_get(swigCPtr);
-      KEYFILE_RESFILENAME ret = (cPtr == global::System.IntPtr.Zero) ? null : new KEYFILE_RESFILENAME(cPtr, false);
+      KeyFileResFileName_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new KeyFileResFileName_st(cPtr, false);
       return ret;
     } 
   }

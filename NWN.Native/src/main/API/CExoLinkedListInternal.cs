@@ -123,6 +123,9 @@ public unsafe class CExoLinkedListInternal : global::System.IDisposable {
 
   }
 
+  public CExoLinkedListInternal() : this(NWNXLibPINVOKE.new_CExoLinkedListInternal(), true) {
+  }
+
   public CExoLinkedListNode AddHead(void* Object) {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListInternal_AddHead(swigCPtr, (global::System.IntPtr)Object);
     CExoLinkedListNode ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoLinkedListNode(cPtr, false);
@@ -147,9 +150,25 @@ public unsafe class CExoLinkedListInternal : global::System.IDisposable {
     return ret;
   }
 
+  public uint Count() {
+    uint retVal = NWNXLibPINVOKE.CExoLinkedListInternal_Count(swigCPtr);
+    return retVal;
+  }
+
   public void* GetAtPos(CExoLinkedListNode Position) {
     global::System.IntPtr retVal = NWNXLibPINVOKE.CExoLinkedListInternal_GetAtPos(swigCPtr, CExoLinkedListNode.getCPtr(Position));
     return (void*)retVal;
+  }
+
+  public void* GetHead() {
+    global::System.IntPtr retVal = NWNXLibPINVOKE.CExoLinkedListInternal_GetHead(swigCPtr);
+    return (void*)retVal;
+  }
+
+  public CExoLinkedListNode GetHeadPos() {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListInternal_GetHeadPos(swigCPtr);
+    CExoLinkedListNode ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoLinkedListNode(cPtr, false);
+    return ret;
   }
 
   public void* GetNext(void** Position) {
@@ -160,6 +179,22 @@ public unsafe class CExoLinkedListInternal : global::System.IDisposable {
   public void* GetPrev(void** Position) {
     global::System.IntPtr retVal = NWNXLibPINVOKE.CExoLinkedListInternal_GetPrev(swigCPtr, (global::System.IntPtr)Position);
     return (void*)retVal;
+  }
+
+  public void* GetTail() {
+    global::System.IntPtr retVal = NWNXLibPINVOKE.CExoLinkedListInternal_GetTail(swigCPtr);
+    return (void*)retVal;
+  }
+
+  public CExoLinkedListNode GetTailPos() {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListInternal_GetTailPos(swigCPtr);
+    CExoLinkedListNode ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoLinkedListNode(cPtr, false);
+    return ret;
+  }
+
+  public int IsEmpty() {
+    int retVal = NWNXLibPINVOKE.CExoLinkedListInternal_IsEmpty(swigCPtr);
+    return retVal;
   }
 
   public void* RemoveHead() {
@@ -179,9 +214,6 @@ public unsafe class CExoLinkedListInternal : global::System.IDisposable {
 
   public void _Destructor() {
     NWNXLibPINVOKE.CExoLinkedListInternal__Destructor(swigCPtr);
-  }
-
-  public CExoLinkedListInternal() : this(NWNXLibPINVOKE.new_CExoLinkedListInternal(), true) {
   }
 
 }

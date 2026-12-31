@@ -130,6 +130,11 @@ public unsafe class CScriptLocation : global::System.IDisposable {
     NWNXLibPINVOKE.CScriptLocation_CopyScriptLocation(swigCPtr, CScriptLocation.getCPtr(pLocation));
   }
 
+  public int _Equals(CScriptLocation pLocation) {
+    int retVal = NWNXLibPINVOKE.CScriptLocation__Equals(swigCPtr, CScriptLocation.getCPtr(pLocation));
+    return retVal;
+  }
+
   public int SaveLocation(CResGFF pRes, CResStruct pStruct) {
     int retVal = NWNXLibPINVOKE.CScriptLocation_SaveLocation(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
     return retVal;
@@ -143,6 +148,10 @@ public unsafe class CScriptLocation : global::System.IDisposable {
   public int IsEmpty() {
     int retVal = NWNXLibPINVOKE.CScriptLocation_IsEmpty(swigCPtr);
     return retVal;
+  }
+
+  public void Clear() {
+    NWNXLibPINVOKE.CScriptLocation_Clear(swigCPtr);
   }
 
 }

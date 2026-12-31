@@ -90,13 +90,13 @@ public unsafe class CERFFile : global::System.IDisposable {
     return !Equals(left, right);
   }
 
-  public NWERFHEADER m_stHeader {
+  public NWERFHeader_st m_stHeader {
     set {
-      NWNXLibPINVOKE.CERFFile_m_stHeader_set(swigCPtr, NWERFHEADER.getCPtr(value));
+      NWNXLibPINVOKE.CERFFile_m_stHeader_set(swigCPtr, NWERFHeader_st.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CERFFile_m_stHeader_get(swigCPtr);
-      NWERFHEADER ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWERFHEADER(cPtr, false);
+      NWERFHeader_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWERFHeader_st(cPtr, false);
       return ret;
     } 
   }
@@ -292,6 +292,12 @@ public unsafe class CERFFile : global::System.IDisposable {
 
   public int Finish() {
     int retVal = NWNXLibPINVOKE.CERFFile_Finish(swigCPtr);
+    return retVal;
+  }
+
+  public static int ReadModuleDescription(CExoString sFileName, ushort nLanguageId, uint* pStrRefDescription, CExoString pDescription) {
+    int retVal = NWNXLibPINVOKE.CERFFile_ReadModuleDescription(CExoString.getCPtr(sFileName), nLanguageId, pStrRefDescription, CExoString.getCPtr(pDescription));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return retVal;
   }
 

@@ -134,7 +134,10 @@ public unsafe class RESID : global::System.IDisposable {
 
   }
 
-  public RESID() : this(NWNXLibPINVOKE.new_RESID(), true) {
+  public RESID() : this(NWNXLibPINVOKE.new_RESID__SWIG_0(), true) {
+  }
+
+  public RESID(uint fileSource, uint fileId, uint tableId, uint itemId) : this(NWNXLibPINVOKE.new_RESID__SWIG_1(fileSource, fileId, tableId, itemId), true) {
   }
 
 }

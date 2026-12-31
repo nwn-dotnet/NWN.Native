@@ -338,14 +338,13 @@ public unsafe class CNWCSync : global::System.IDisposable {
       } 
     }
   
-    public SWIGTYPE_p_CNWSync__ManifestMetaData m_manifestMetaData {
+    public SWIGTYPE_p_NWSync__CNWSync__ManifestMetaData m_manifestMetaData {
       set {
-        NWNXLibPINVOKE.CNWCSync_Progress_m_manifestMetaData_set(swigCPtr, SWIGTYPE_p_CNWSync__ManifestMetaData.getCPtr(value));
-        if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+        NWNXLibPINVOKE.CNWCSync_Progress_m_manifestMetaData_set(swigCPtr, SWIGTYPE_p_NWSync__CNWSync__ManifestMetaData.getCPtr(value));
       } 
       get {
-        SWIGTYPE_p_CNWSync__ManifestMetaData ret = new SWIGTYPE_p_CNWSync__ManifestMetaData(NWNXLibPINVOKE.CNWCSync_Progress_m_manifestMetaData_get(swigCPtr), true);
-        if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+        global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWCSync_Progress_m_manifestMetaData_get(swigCPtr);
+        SWIGTYPE_p_NWSync__CNWSync__ManifestMetaData ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_NWSync__CNWSync__ManifestMetaData(cPtr, false);
         return ret;
       } 
     }
@@ -385,8 +384,12 @@ public unsafe class CNWCSync : global::System.IDisposable {
   }
 
   public void Cancel(CExoString errMsg) {
-    NWNXLibPINVOKE.CNWCSync_Cancel(swigCPtr, CExoString.getCPtr(errMsg));
+    NWNXLibPINVOKE.CNWCSync_Cancel__SWIG_0(swigCPtr, CExoString.getCPtr(errMsg));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public void Cancel() {
+    NWNXLibPINVOKE.CNWCSync_Cancel__SWIG_1(swigCPtr);
   }
 
 }

@@ -367,13 +367,24 @@ public unsafe class CNWSDialog : global::System.IDisposable {
   }
 
   public int CheckScript(CNWSObject pNWSObjectSpeaker, CResRef sActive, CExoArrayListScriptParam scriptParams) {
-    int retVal = NWNXLibPINVOKE.CNWSDialog_CheckScript(swigCPtr, CNWSObject.getCPtr(pNWSObjectSpeaker), CResRef.getCPtr(sActive), CExoArrayListScriptParam.getCPtr(scriptParams));
+    int retVal = NWNXLibPINVOKE.CNWSDialog_CheckScript__SWIG_0(swigCPtr, CNWSObject.getCPtr(pNWSObjectSpeaker), CResRef.getCPtr(sActive), CExoArrayListScriptParam.getCPtr(scriptParams));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public int CheckScript(CNWSObject pNWSObjectSpeaker, CResRef sActive) {
+    int retVal = NWNXLibPINVOKE.CNWSDialog_CheckScript__SWIG_1(swigCPtr, CNWSObject.getCPtr(pNWSObjectSpeaker), CResRef.getCPtr(sActive));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return retVal;
   }
 
   public void RunScript(CNWSObject pNWSObjectSpeaker, CResRef sScript, CExoArrayListScriptParam scriptParams) {
-    NWNXLibPINVOKE.CNWSDialog_RunScript(swigCPtr, CNWSObject.getCPtr(pNWSObjectSpeaker), CResRef.getCPtr(sScript), CExoArrayListScriptParam.getCPtr(scriptParams));
+    NWNXLibPINVOKE.CNWSDialog_RunScript__SWIG_0(swigCPtr, CNWSObject.getCPtr(pNWSObjectSpeaker), CResRef.getCPtr(sScript), CExoArrayListScriptParam.getCPtr(scriptParams));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public void RunScript(CNWSObject pNWSObjectSpeaker, CResRef sScript) {
+    NWNXLibPINVOKE.CNWSDialog_RunScript__SWIG_1(swigCPtr, CNWSObject.getCPtr(pNWSObjectSpeaker), CResRef.getCPtr(sScript));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
   }
 

@@ -91,7 +91,7 @@ public unsafe class CNWClass_SkillArray : global::System.IDisposable {
   }
 
 
-  public CNWClass_Skill this[int index] {
+  public CNWClass.CNWClass_Skill this[int index] {
     get {
       return GetItem(index);
     }
@@ -102,18 +102,18 @@ public unsafe class CNWClass_SkillArray : global::System.IDisposable {
   public CNWClass_SkillArray(int nElements) : this(NWNXLibPINVOKE.new_CNWClass_SkillArray(nElements), true) {
   }
 
-  public CNWClass_Skill GetItem(int index) {
+  public CNWClass.CNWClass_Skill GetItem(int index) {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWClass_SkillArray_GetItem(swigCPtr, index);
-    CNWClass_Skill ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNWClass_Skill(cPtr, false);
+    CNWClass.CNWClass_Skill ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNWClass.CNWClass_Skill(cPtr, false);
     return ret;
   }
 
-  public void SetItem(int index, CNWClass_Skill value) {
-    NWNXLibPINVOKE.CNWClass_SkillArray_SetItem(swigCPtr, index, CNWClass_Skill.getCPtr(value));
+  public void SetItem(int index, CNWClass.CNWClass_Skill value) {
+    NWNXLibPINVOKE.CNWClass_SkillArray_SetItem(swigCPtr, index, CNWClass.CNWClass_Skill.getCPtr(value));
   }
 
-  public static CNWClass_SkillArray FromPointer(CNWClass_Skill ptr) {
-    global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWClass_SkillArray_FromPointer(CNWClass_Skill.getCPtr(ptr));
+  public static CNWClass_SkillArray FromPointer(CNWClass.CNWClass_Skill ptr) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWClass_SkillArray_FromPointer(CNWClass.CNWClass_Skill.getCPtr(ptr));
     CNWClass_SkillArray ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNWClass_SkillArray(cPtr, false);
     return ret;
   }

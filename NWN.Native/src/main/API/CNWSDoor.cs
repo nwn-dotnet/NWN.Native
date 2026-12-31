@@ -692,6 +692,11 @@ public unsafe class CNWSDoor : CNWSObject {
     NWNXLibPINVOKE.CNWSDoor_RemoveFromArea(swigCPtr);
   }
 
+  public override CResRef GetDialogResref() {
+    CResRef ret = new CResRef(NWNXLibPINVOKE.CNWSDoor_GetDialogResref(swigCPtr), true);
+    return ret;
+  }
+
   public void SetOpenState(byte nOpenState) {
     NWNXLibPINVOKE.CNWSDoor_SetOpenState(swigCPtr, nOpenState);
   }
@@ -699,6 +704,22 @@ public unsafe class CNWSDoor : CNWSObject {
   public byte GetOpenState() {
     byte retVal = NWNXLibPINVOKE.CNWSDoor_GetOpenState(swigCPtr);
     return retVal;
+  }
+
+  public CExoLocString GetDescription() {
+    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSDoor_GetDescription(swigCPtr), false);
+    return ret;
+  }
+
+  public override CExoLocString GetFirstName() {
+    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSDoor_GetFirstName(swigCPtr), false);
+    return ret;
+  }
+
+  public override CExoString GetScriptName(int nScript) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSDoor_GetScriptName(swigCPtr, nScript);
+    CExoString ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoString(cPtr, false);
+    return ret;
   }
 
   public int NoNonWalkPolysInDoor(float fSourceX, float fSourceY, float fTargetX, float fTargetY, float fMinZ, float fMaxZ, float fPersonalSpace) {
@@ -720,16 +741,6 @@ public unsafe class CNWSDoor : CNWSObject {
   public Vector GetNearestActionPoint(Vector vCloseTo) {
     Vector ret = new Vector(NWNXLibPINVOKE.CNWSDoor_GetNearestActionPoint__SWIG_1(swigCPtr, Vector.getCPtr(vCloseTo)), true);
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-    return ret;
-  }
-
-  public override CExoLocString GetFirstName() {
-    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSDoor_GetFirstName(swigCPtr), false);
-    return ret;
-  }
-
-  public CExoLocString GetDescription() {
-    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSDoor_GetDescription(swigCPtr), false);
     return ret;
   }
 

@@ -158,6 +158,11 @@ public unsafe class LerpVector : global::System.IDisposable {
     return ret;
   }
 
+  public bool IsIdentity() {
+    bool ret = NWNXLibPINVOKE.LerpVector_IsIdentity(swigCPtr);
+    return ret;
+  }
+
 }
 
 }

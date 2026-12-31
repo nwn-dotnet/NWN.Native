@@ -649,6 +649,16 @@ public unsafe class CNWSItem : CNWSObject, ICNWItem {
     NWNXLibPINVOKE.CNWSItem_ReadContainerItemsFromGff(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pGffItemStruct), bLoadOID);
   }
 
+  public CExoLocString GetDescription(int bIdentified) {
+    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSItem_GetDescription(swigCPtr, bIdentified), false);
+    return ret;
+  }
+
+  public override CExoLocString GetFirstName() {
+    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSItem_GetFirstName(swigCPtr), false);
+    return ret;
+  }
+
   public uint GetCost(int bIncludeStackSize, int bIdentifiedCost, int bUseILRStackSize, int bIgnorePlotFlag) {
     uint retVal = NWNXLibPINVOKE.CNWSItem_GetCost__SWIG_0(swigCPtr, bIncludeStackSize, bIdentifiedCost, bUseILRStackSize, bIgnorePlotFlag);
     return retVal;
@@ -823,16 +833,6 @@ public unsafe class CNWSItem : CNWSObject, ICNWItem {
   public float CalculatePassiveCost(CNWItemProperty pItemProperty) {
     float retVal = NWNXLibPINVOKE.CNWSItem_CalculatePassiveCost(swigCPtr, CNWItemProperty.getCPtr(pItemProperty));
     return retVal;
-  }
-
-  public override CExoLocString GetFirstName() {
-    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSItem_GetFirstName(swigCPtr), false);
-    return ret;
-  }
-
-  public CExoLocString GetDescription(bool nIdentified) {
-    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSItem_GetDescription(swigCPtr, nIdentified), false);
-    return ret;
   }
 
   public new void _Destructor() {

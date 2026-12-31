@@ -182,6 +182,19 @@ public unsafe class CVirtualMachineStack : global::System.IDisposable {
     NWNXLibPINVOKE.CVirtualMachineStack_ClearStack(swigCPtr);
   }
 
+  public void SetVirtualMachine(CVirtualMachine pVMachine) {
+    NWNXLibPINVOKE.CVirtualMachineStack_SetVirtualMachine(swigCPtr, CVirtualMachine.getCPtr(pVMachine));
+  }
+
+  public int GetBasePointer() {
+    int retVal = NWNXLibPINVOKE.CVirtualMachineStack_GetBasePointer(swigCPtr);
+    return retVal;
+  }
+
+  public void SetBasePointer(int nSize) {
+    NWNXLibPINVOKE.CVirtualMachineStack_SetBasePointer(swigCPtr, nSize);
+  }
+
   public int GetStackPointer() {
     int retVal = NWNXLibPINVOKE.CVirtualMachineStack_GetStackPointer(swigCPtr);
     return retVal;
@@ -189,6 +202,20 @@ public unsafe class CVirtualMachineStack : global::System.IDisposable {
 
   public void SetStackPointer(int nSize) {
     NWNXLibPINVOKE.CVirtualMachineStack_SetStackPointer(swigCPtr, nSize);
+  }
+
+  public StackElement GetStackNode(int index) {
+    StackElement ret = new StackElement(NWNXLibPINVOKE.CVirtualMachineStack_GetStackNode(swigCPtr, index), false);
+    return ret;
+  }
+
+  public byte GetStackNodeType(int index) {
+    byte retVal = NWNXLibPINVOKE.CVirtualMachineStack_GetStackNodeType(swigCPtr, index);
+    return retVal;
+  }
+
+  public void SetStackNodeType(int index, byte type) {
+    NWNXLibPINVOKE.CVirtualMachineStack_SetStackNodeType(swigCPtr, index, type);
   }
 
   public void _Destructor() {

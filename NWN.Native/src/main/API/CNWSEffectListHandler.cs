@@ -102,6 +102,1654 @@ public unsafe class CNWSEffectListHandler : CGameEffectApplierRemover {
     } 
   }
 
+  public static int STORE_EFFECT {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_STORE_EFFECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DELETE_EFFECT {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DELETE_EFFECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static int MAX_EFFECTS {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_MAX_EFFECTS_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_INVALIDEFFECT {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_INVALIDEFFECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_EFFECT_ICON {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_EFFECT_ICON_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_POISON {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_POISON_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DISEASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DISEASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_REGENERATE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_REGENERATE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DAMAGE_REDUCTION {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DAMAGE_REDUCTION_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DAMAGE_RESISTANCE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DAMAGE_RESISTANCE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_LIMIT_MOVEMENT_SPEED {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_LIMIT_MOVEMENT_SPEED_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_HITPOINTCHANGEWHENDYING {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_HITPOINTCHANGEWHENDYING_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SETWALKANIMATION {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SETWALKANIMATION_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_ITEMPROPERTY {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_ITEMPROPERTY_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_CUTSCENEGHOST {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_CUTSCENEGHOST_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SET_AI_STATE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SET_AI_STATE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DAMAGE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DAMAGE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_HEAL {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_HEAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DEATH {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DEATH_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_RESURRECTION {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_RESURRECTION_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SUMMON_CREATURE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SUMMON_CREATURE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DISPEL_ALL_MAGIC {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DISPEL_ALL_MAGIC_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DISPEL_BEST_MAGIC {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DISPEL_BEST_MAGIC_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_ABILITY_INCREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_ABILITY_INCREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_ABILITY_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_ABILITY_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SAVING_THROW_INCREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SAVING_THROW_INCREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SAVING_THROW_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SAVING_THROW_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_AC_INCREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_AC_INCREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_AC_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_AC_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_ATTACK_INCREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_ATTACK_INCREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_ATTACK_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_ATTACK_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DAMAGE_INCREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DAMAGE_INCREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DAMAGE_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DAMAGE_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_TEMPORARY_HITPOINTS {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_TEMPORARY_HITPOINTS_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DAMAGE_IMMUNITY_INCREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DAMAGE_IMMUNITY_INCREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DAMAGE_IMMUNITY_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DAMAGE_IMMUNITY_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_ENEMY_ATTACK_BONUS {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_ENEMY_ATTACK_BONUS_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_ARCANE_SPELL_FAILURE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_ARCANE_SPELL_FAILURE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_MOVEMENT_SPEED_INCREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_MOVEMENT_SPEED_INCREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_MOVEMENT_SPEED_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_MOVEMENT_SPEED_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SPELL_RESISTANCE_INCREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SPELL_RESISTANCE_INCREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SPELL_RESISTANCE_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SPELL_RESISTANCE_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_MODIFYNUMATTACKS {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_MODIFYNUMATTACKS_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_CONCEALMENT {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_CONCEALMENT_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_MISS_CHANCE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_MISS_CHANCE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SKILL_INCREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SKILL_INCREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SKILL_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SKILL_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_TURN_RESISTANCE_INCREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_TURN_RESISTANCE_INCREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_TURN_RESISTANCE_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_TURN_RESISTANCE_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_LINK {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_LINK_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_ENTANGLE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_ENTANGLE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DEAF {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DEAF_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_IMMUNITY {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_IMMUNITY_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SETSTATE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SETSTATE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SETSTATE_INTERNAL {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SETSTATE_INTERNAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_HASTE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_HASTE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SLOW {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SLOW_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_HASTE_INTERNAL {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_HASTE_INTERNAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SLOW_INTERNAL {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SLOW_INTERNAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_CURSE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_CURSE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SILENCE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SILENCE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SPELL_IMMUNITY {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SPELL_IMMUNITY_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SPELL_LEVEL_ABSORPTION {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SPELL_LEVEL_ABSORPTION_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_TAUNT {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_TAUNT_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_RACIAL_TYPE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_RACIAL_TYPE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_BONUS_SPELL_OF_LEVEL {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_BONUS_SPELL_OF_LEVEL_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_NEGATIVE_LEVEL {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_NEGATIVE_LEVEL_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_PETRIFY {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_PETRIFY_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_CUTSCENEIMMOBILE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_CUTSCENEIMMOBILE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DEFENSIVESTANCE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DEFENSIVESTANCE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_KNOCKDOWN {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_KNOCKDOWN_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DISARM {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DISARM_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_WOUNDING {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_WOUNDING_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_VAMPIRIC_REGENERATION {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_VAMPIRIC_REGENERATION_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_VISUALEFFECT {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_VISUALEFFECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_AREA_OF_EFFECT {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_AREA_OF_EFFECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_BEAM {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_BEAM_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_LIGHT {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_LIGHT_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_VISION {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_VISION_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_INVISIBILITY {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_INVISIBILITY_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SANCTUARY {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SANCTUARY_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SEEINVISIBLE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SEEINVISIBLE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_ULTRAVISION {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_ULTRAVISION_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_TRUESEEING {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_TRUESEEING_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_BLINDNESS {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_BLINDNESS_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_BLINDNESS_INACTIVE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_BLINDNESS_INACTIVE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DARKNESS {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DARKNESS_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DISAPPEARAPPEAR {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DISAPPEARAPPEAR_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DISAPPEAR {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DISAPPEAR_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_APPEAR {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_APPEAR_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_DAMAGE_SHIELD {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_DAMAGE_SHIELD_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_POLYMORPH {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_POLYMORPH_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_TIMESTOP {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_TIMESTOP_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_BONUSFEAT {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_BONUSFEAT_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SWARM {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SWARM_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_SPELL_FAILURE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_SPELL_FAILURE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_RUNSCRIPT {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_RUNSCRIPT_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_PACIFY {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_PACIFY_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_TIMESTOP_IMMUNITY {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_TIMESTOP_IMMUNITY_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_FLAG_BLUDGEONING {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_FLAG_BLUDGEONING_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_FLAG_PIERCING {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_FLAG_PIERCING_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_FLAG_SLASHING {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_FLAG_SLASHING_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_FLAG_MAGICAL {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_FLAG_MAGICAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_FLAG_ACID {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_FLAG_ACID_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_FLAG_COLD {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_FLAG_COLD_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_FLAG_DIVINE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_FLAG_DIVINE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_FLAG_ELECTRICAL {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_FLAG_ELECTRICAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_FLAG_FIRE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_FLAG_FIRE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_FLAG_NEGATIVE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_FLAG_NEGATIVE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_FLAG_POSITIVE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_FLAG_POSITIVE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_FLAG_SONIC {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_FLAG_SONIC_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_FLAG_BASE_DAMAGE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_FLAG_BASE_DAMAGE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_FLAG_PHYSICAL {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_FLAG_PHYSICAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_ABILITY_INVALID {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_ABILITY_INVALID_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_ABILITY_STRENGTH {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_ABILITY_STRENGTH_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_ABILITY_DEXTERITY {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_ABILITY_DEXTERITY_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_ABILITY_CONSTITUTION {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_ABILITY_CONSTITUTION_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_ABILITY_INTELLIGENCE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_ABILITY_INTELLIGENCE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_ABILITY_WISDOM {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_ABILITY_WISDOM_get();
+      return retVal;
+    }
+
+  }
+
+  public static int EFFECT_ABILITY_CHARISMA {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_EFFECT_ABILITY_CHARISMA_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_NORMAL {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_NORMAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_ONE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_ONE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_TWO {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_TWO_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_THREE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_THREE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_FOUR {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_FOUR_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_FIVE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_FIVE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_ENERGY {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_ENERGY_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_SIX {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_SIX_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_SEVEN {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_SEVEN_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_EIGHT {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_EIGHT_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_NINE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_NINE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_TEN {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_TEN_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_ELEVEN {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_ELEVEN_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_TWELVE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_TWELVE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_THIRTEEN {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_THIRTEEN_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_FOURTEEN {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_FOURTEEN_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_FIFTEEN {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_FIFTEEN_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_SIXTEEN {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_SIXTEEN_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_SEVENTEEN {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_SEVENTEEN_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_EIGHTEEN {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_EIGHTEEN_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_NINTEEN {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_NINTEEN_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_PLUS_TWENTY {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_PLUS_TWENTY_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_POWER_MAX {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_POWER_MAX_get();
+      return retVal;
+    }
+
+  }
+
+  public static int AC_DODGE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_AC_DODGE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int AC_NATURAL {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_AC_NATURAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static int AC_ARMOUR_BONUS {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_AC_ARMOUR_BONUS_get();
+      return retVal;
+    }
+
+  }
+
+  public static int AC_SHIELD_BONUS {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_AC_SHIELD_BONUS_get();
+      return retVal;
+    }
+
+  }
+
+  public static int AC_DEFLECTION {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_AC_DEFLECTION_get();
+      return retVal;
+    }
+
+  }
+
+  public static int ATTACK_BONUS_MISC {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_ATTACK_BONUS_MISC_get();
+      return retVal;
+    }
+
+  }
+
+  public static int ATTACK_BONUS_ONHAND {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_ATTACK_BONUS_ONHAND_get();
+      return retVal;
+    }
+
+  }
+
+  public static int ATTACK_BONUS_OFFHAND {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_ATTACK_BONUS_OFFHAND_get();
+      return retVal;
+    }
+
+  }
+
+  public static int ATTACK_BONUS_CWEAPON1 {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_ATTACK_BONUS_CWEAPON1_get();
+      return retVal;
+    }
+
+  }
+
+  public static int ATTACK_BONUS_CWEAPON2 {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_ATTACK_BONUS_CWEAPON2_get();
+      return retVal;
+    }
+
+  }
+
+  public static int ATTACK_BONUS_CWEAPON3 {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_ATTACK_BONUS_CWEAPON3_get();
+      return retVal;
+    }
+
+  }
+
+  public static int ATTACK_BONUS_UNARMED {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_ATTACK_BONUS_UNARMED_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_BONUS_MISC {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_BONUS_MISC_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_BONUS_ONHAND {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_BONUS_ONHAND_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_BONUS_OFFHAND {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_BONUS_OFFHAND_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_BONUS_CWEAPON1 {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_BONUS_CWEAPON1_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_BONUS_CWEAPON2 {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_BONUS_CWEAPON2_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_BONUS_CWEAPON3 {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_BONUS_CWEAPON3_get();
+      return retVal;
+    }
+
+  }
+
+  public static int DAMAGE_BONUS_UNARMED {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_DAMAGE_BONUS_UNARMED_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_ALL {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_ALL_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_MIND_SPELLS {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_MIND_SPELLS_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_POISON {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_POISON_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_DISEASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_DISEASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_FEAR {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_FEAR_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_TRAP {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_TRAP_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_PARALYSIS {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_PARALYSIS_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_BLINDNESS {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_BLINDNESS_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_DEAFNESS {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_DEAFNESS_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_SLOW {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_SLOW_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_ENTANGLE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_ENTANGLE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_SILENCE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_SILENCE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_STUN {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_STUN_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_SLEEP {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_SLEEP_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_CHARM {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_CHARM_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_DOMINATE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_DOMINATE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_CONFUSED {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_CONFUSED_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_CURSED {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_CURSED_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_DAZED {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_DAZED_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_ABILITY_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_ABILITY_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_ATTACK_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_ATTACK_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_DAMAGE_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_DAMAGE_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_DAMAGE_IMMUNITY_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_DAMAGE_IMMUNITY_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_AC_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_AC_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_MOVEMENT_SPEED_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_MOVEMENT_SPEED_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_SAVING_THROW_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_SAVING_THROW_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_SPELL_RESISTANCE_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_SPELL_RESISTANCE_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_SKILL_DECREASE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_SKILL_DECREASE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_KNOCKDOWN {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_KNOCKDOWN_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_NEGATIVE_LEVEL {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_NEGATIVE_LEVEL_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_BACKSTAB {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_BACKSTAB_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_CRITICAL_HITS {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_CRITICAL_HITS_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_DEATH_MAGIC {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_DEATH_MAGIC_get();
+      return retVal;
+    }
+
+  }
+
+  public static int IMMUNITY_TYPE_MAX {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_IMMUNITY_TYPE_MAX_get();
+      return retVal;
+    }
+
+  }
+
+  public static int VISION_EFFECT_TYPE_BLINDVISION {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_VISION_EFFECT_TYPE_BLINDVISION_get();
+      return retVal;
+    }
+
+  }
+
+  public static int VISION_EFFECT_TYPE_LOWLIGHTVISION {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_VISION_EFFECT_TYPE_LOWLIGHTVISION_get();
+      return retVal;
+    }
+
+  }
+
+  public static int VISION_EFFECT_TYPE_DARKVISION {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_VISION_EFFECT_TYPE_DARKVISION_get();
+      return retVal;
+    }
+
+  }
+
+  public static int VISION_EFFECT_TYPE_ULTRAVISION {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_VISION_EFFECT_TYPE_ULTRAVISION_get();
+      return retVal;
+    }
+
+  }
+
+  public static int VISION_EFFECT_TYPE_BLIND {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_VISION_EFFECT_TYPE_BLIND_get();
+      return retVal;
+    }
+
+  }
+
+  public static int MISS_CHANCE_TYPE_NORMAL {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_MISS_CHANCE_TYPE_NORMAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static int MISS_CHANCE_TYPE_DARKNESS {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_MISS_CHANCE_TYPE_DARKNESS_get();
+      return retVal;
+    }
+
+  }
+
+  public static int MISS_CHANCE_TYPE_NORMAL_RANGED {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_MISS_CHANCE_TYPE_NORMAL_RANGED_get();
+      return retVal;
+    }
+
+  }
+
+  public static int MISS_CHANCE_TYPE_NORMAL_MELEE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_MISS_CHANCE_TYPE_NORMAL_MELEE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int VFX_NONE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSEffectListHandler_VFX_NONE_get();
+      return retVal;
+    }
+
+  }
+
   public override void InitializeEffects() {
     NWNXLibPINVOKE.CNWSEffectListHandler_InitializeEffects(swigCPtr);
   }

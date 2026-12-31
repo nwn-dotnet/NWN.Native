@@ -10,7 +10,7 @@
 
 namespace NWN.Native.API {
 
-public unsafe class UnorderedMapUInt64CachedRulesetEntry : global::System.IDisposable, global::System.Collections.Generic.IDictionary<ulong, CachedRulesetEntry> {
+public unsafe class UnorderedMapUInt64CachedRulesetEntry : global::System.IDisposable, global::System.Collections.Generic.IDictionary<ulong, CNWRules.CachedRulesetEntry> {
   private global::System.Runtime.InteropServices.HandleRef swigCPtr;
   protected bool swigCMemOwn;
 
@@ -100,7 +100,7 @@ public unsafe class UnorderedMapUInt64CachedRulesetEntry : global::System.IDispo
     get => (int)size();
   }
 
-  public CachedRulesetEntry this[ulong key]
+  public CNWRules.CachedRulesetEntry this[ulong key]
   {
     get
     {
@@ -128,7 +128,7 @@ public unsafe class UnorderedMapUInt64CachedRulesetEntry : global::System.IDispo
     return false;
   }
 
-  public bool TryGetValue(ulong key, out CachedRulesetEntry value)
+  public bool TryGetValue(ulong key, out CNWRules.CachedRulesetEntry value)
   {
       Iterator iterator = find(key);
       if (iterator.IsEqual(end()))
@@ -166,7 +166,7 @@ public unsafe class UnorderedMapUInt64CachedRulesetEntry : global::System.IDispo
     }
   }
 
-  public global::System.Collections.Generic.ICollection<CachedRulesetEntry> Values
+  public global::System.Collections.Generic.ICollection<CNWRules.CachedRulesetEntry> Values
   {
     get
     {
@@ -174,7 +174,7 @@ public unsafe class UnorderedMapUInt64CachedRulesetEntry : global::System.IDispo
       Iterator iterator = begin();
       Iterator endIterator = end();
 
-      global::System.Collections.Generic.ICollection<CachedRulesetEntry> values = new global::System.Collections.Generic.List<CachedRulesetEntry>();
+      global::System.Collections.Generic.ICollection<CNWRules.CachedRulesetEntry> values = new global::System.Collections.Generic.List<CNWRules.CachedRulesetEntry>();
 
       while (!iterator.IsEqual(endIterator))
       {
@@ -191,7 +191,7 @@ public unsafe class UnorderedMapUInt64CachedRulesetEntry : global::System.IDispo
     }
   }
 
-  public void Add(ulong key, CachedRulesetEntry value)
+  public void Add(ulong key, CNWRules.CachedRulesetEntry value)
   {
     if (ContainsKey(key))
     {
@@ -201,17 +201,17 @@ public unsafe class UnorderedMapUInt64CachedRulesetEntry : global::System.IDispo
     InternalSetValue(key, value);
   }
 
-  public void Add(global::System.Collections.Generic.KeyValuePair<ulong, CachedRulesetEntry> item)
+  public void Add(global::System.Collections.Generic.KeyValuePair<ulong, CNWRules.CachedRulesetEntry> item)
   {
     Add(item.Key, item.Value);
   }
 
-  bool global::System.Collections.Generic.ICollection<global::System.Collections.Generic.KeyValuePair<ulong, CachedRulesetEntry>>.Contains(global::System.Collections.Generic.KeyValuePair<ulong, CachedRulesetEntry> keyValuePair)
+  bool global::System.Collections.Generic.ICollection<global::System.Collections.Generic.KeyValuePair<ulong, CNWRules.CachedRulesetEntry>>.Contains(global::System.Collections.Generic.KeyValuePair<ulong, CNWRules.CachedRulesetEntry> keyValuePair)
   {
-    return TryGetValue(keyValuePair.Key, out CachedRulesetEntry value) && value == keyValuePair.Value;
+    return TryGetValue(keyValuePair.Key, out CNWRules.CachedRulesetEntry value) && value == keyValuePair.Value;
   }
 
-  bool global::System.Collections.Generic.ICollection<global::System.Collections.Generic.KeyValuePair<ulong, CachedRulesetEntry>>.Remove(global::System.Collections.Generic.KeyValuePair<ulong, CachedRulesetEntry> keyValuePair)
+  bool global::System.Collections.Generic.ICollection<global::System.Collections.Generic.KeyValuePair<ulong, CNWRules.CachedRulesetEntry>>.Remove(global::System.Collections.Generic.KeyValuePair<ulong, CNWRules.CachedRulesetEntry> keyValuePair)
   {
     Iterator iterator = find(keyValuePair.Key);
     if (!iterator.IsEqual(end()) && iterator.GetValue() == keyValuePair.Value)
@@ -223,12 +223,12 @@ public unsafe class UnorderedMapUInt64CachedRulesetEntry : global::System.IDispo
     return false;
   }
 
-  public void CopyTo(global::System.Collections.Generic.KeyValuePair<ulong, CachedRulesetEntry>[] array)
+  public void CopyTo(global::System.Collections.Generic.KeyValuePair<ulong, CNWRules.CachedRulesetEntry>[] array)
   {
     CopyTo(array, 0);
   }
 
-  public void CopyTo(global::System.Collections.Generic.KeyValuePair<ulong, CachedRulesetEntry>[] array, int arrayIndex)
+  public void CopyTo(global::System.Collections.Generic.KeyValuePair<ulong, CNWRules.CachedRulesetEntry>[] array, int arrayIndex)
   {
     if (array == null)
       throw new global::System.ArgumentNullException("array");
@@ -250,11 +250,11 @@ public unsafe class UnorderedMapUInt64CachedRulesetEntry : global::System.IDispo
         throw new System.InvalidOperationException("Collection was modified; enumeration operation may not execute.");
       }
 
-      array.SetValue(new global::System.Collections.Generic.KeyValuePair<ulong, CachedRulesetEntry>(iterator.GetKey(), iterator.GetValue()), arrayIndex+i);
+      array.SetValue(new global::System.Collections.Generic.KeyValuePair<ulong, CNWRules.CachedRulesetEntry>(iterator.GetKey(), iterator.GetValue()), arrayIndex+i);
     }
   }
 
-  public global::System.Collections.Generic.IEnumerator<global::System.Collections.Generic.KeyValuePair<ulong, CachedRulesetEntry>> GetEnumerator()
+  public global::System.Collections.Generic.IEnumerator<global::System.Collections.Generic.KeyValuePair<ulong, CNWRules.CachedRulesetEntry>> GetEnumerator()
   {
     int startCount = Count;
     Iterator iterator = begin();
@@ -267,7 +267,7 @@ public unsafe class UnorderedMapUInt64CachedRulesetEntry : global::System.IDispo
         throw new System.InvalidOperationException("Collection was modified; enumeration operation may not execute.");
       }
 
-      yield return new global::System.Collections.Generic.KeyValuePair<ulong, CachedRulesetEntry>(iterator.GetKey(), iterator.GetValue());
+      yield return new global::System.Collections.Generic.KeyValuePair<ulong, CNWRules.CachedRulesetEntry>(iterator.GetKey(), iterator.GetValue());
       iterator = iterator.MoveNext();
     }
   }
@@ -380,13 +380,13 @@ public unsafe class UnorderedMapUInt64CachedRulesetEntry : global::System.IDispo
       return ret;
     }
   
-    internal CachedRulesetEntry GetValue() {
-      CachedRulesetEntry ret = new CachedRulesetEntry(NWNXLibPINVOKE.UnorderedMapUInt64CachedRulesetEntry_Iterator_GetValue(swigCPtr), true);
+    internal CNWRules.CachedRulesetEntry GetValue() {
+      CNWRules.CachedRulesetEntry ret = new CNWRules.CachedRulesetEntry(NWNXLibPINVOKE.UnorderedMapUInt64CachedRulesetEntry_Iterator_GetValue(swigCPtr), true);
       return ret;
     }
   
-    internal void SetValue(CachedRulesetEntry newValue) {
-      NWNXLibPINVOKE.UnorderedMapUInt64CachedRulesetEntry_Iterator_SetValue(swigCPtr, CachedRulesetEntry.getCPtr(newValue));
+    internal void SetValue(CNWRules.CachedRulesetEntry newValue) {
+      NWNXLibPINVOKE.UnorderedMapUInt64CachedRulesetEntry_Iterator_SetValue(swigCPtr, CNWRules.CachedRulesetEntry.getCPtr(newValue));
       if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     }
   
@@ -421,8 +421,8 @@ public unsafe class UnorderedMapUInt64CachedRulesetEntry : global::System.IDispo
     return ret;
   }
 
-  private void InternalSetValue(ulong key, CachedRulesetEntry value) {
-    NWNXLibPINVOKE.UnorderedMapUInt64CachedRulesetEntry_InternalSetValue(swigCPtr, key, CachedRulesetEntry.getCPtr(value));
+  private void InternalSetValue(ulong key, CNWRules.CachedRulesetEntry value) {
+    NWNXLibPINVOKE.UnorderedMapUInt64CachedRulesetEntry_InternalSetValue(swigCPtr, key, CNWRules.CachedRulesetEntry.getCPtr(value));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
   }
 

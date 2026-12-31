@@ -134,13 +134,15 @@ public unsafe class CAurObjectVisualTransformData : global::System.IDisposable {
     } 
   }
 
-  public CAurObjectVisualTransformData() : this(NWNXLibPINVOKE.new_CAurObjectVisualTransformData(), true) {
+  public static CAurObjectVisualTransformData s_IdentityVisualTransformData {
+    get {
+      global::System.IntPtr cPtr = NWNXLibPINVOKE.CAurObjectVisualTransformData_s_IdentityVisualTransformData_get();
+      CAurObjectVisualTransformData ret = (cPtr == global::System.IntPtr.Zero) ? null : new CAurObjectVisualTransformData(cPtr, false);
+      return ret;
+    } 
   }
 
-  public bool _OpEquals(CAurObjectVisualTransformData rhs) {
-    bool ret = NWNXLibPINVOKE.CAurObjectVisualTransformData__OpEquals(swigCPtr, CAurObjectVisualTransformData.getCPtr(rhs));
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-    return ret;
+  public CAurObjectVisualTransformData() : this(NWNXLibPINVOKE.new_CAurObjectVisualTransformData(), true) {
   }
 
 }

@@ -159,6 +159,19 @@ public unsafe class StackElement : global::System.IDisposable {
   public StackElement() : this(NWNXLibPINVOKE.new_StackElement(), true) {
   }
 
+  public void Init(byte type) {
+    NWNXLibPINVOKE.StackElement_Init(swigCPtr, type);
+  }
+
+  public void Clear(CVirtualMachineCmdImplementer vmimpl) {
+    NWNXLibPINVOKE.StackElement_Clear(swigCPtr, CVirtualMachineCmdImplementer.getCPtr(vmimpl));
+  }
+
+  public void CopyFrom(StackElement src, CVirtualMachineCmdImplementer vmimpl) {
+    NWNXLibPINVOKE.StackElement_CopyFrom(swigCPtr, StackElement.getCPtr(src), CVirtualMachineCmdImplementer.getCPtr(vmimpl));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
   public enum Type {
     INVALID = 0x00,
     INTEGER = 0x03,

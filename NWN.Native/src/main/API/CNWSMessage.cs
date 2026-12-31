@@ -80,6 +80,37 @@ public unsafe class CNWSMessage : CNWMessage {
     return !Equals(left, right);
   }
 
+  public CNetInstance m_nInstance {
+    get {
+      CNetInstance ret = (CNetInstance)NWNXLibPINVOKE.CNWSMessage_m_nInstance_get(swigCPtr);
+      return ret;
+    } 
+  }
+
+  public static int STRREF_AREAPVPSETTINGFULL {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSMessage_STRREF_AREAPVPSETTINGFULL_get();
+      return retVal;
+    }
+
+  }
+
+  public static int STRREF_AREAPVPSETTINGPARTY {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSMessage_STRREF_AREAPVPSETTINGPARTY_get();
+      return retVal;
+    }
+
+  }
+
+  public static int STRREF_AREAPVPSETTINGNONE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSMessage_STRREF_AREAPVPSETTINGNONE_get();
+      return retVal;
+    }
+
+  }
+
   public CNWSMessage() : this(NWNXLibPINVOKE.new_CNWSMessage(), true) {
   }
 
@@ -546,6 +577,11 @@ public unsafe class CNWSMessage : CNWMessage {
     return retVal;
   }
 
+  public int SendServerToPlayerUpdateAreaNoRestFlag(int bNoRestFlag, uint oidArea) {
+    int retVal = NWNXLibPINVOKE.CNWSMessage_SendServerToPlayerUpdateAreaNoRestFlag(swigCPtr, bNoRestFlag, oidArea);
+    return retVal;
+  }
+
   public int SendServerToPlayerUpdateSkyBox(int nSkyBox, uint oidArea) {
     int retVal = NWNXLibPINVOKE.CNWSMessage_SendServerToPlayerUpdateSkyBox(swigCPtr, nSkyBox, oidArea);
     return retVal;
@@ -575,6 +611,34 @@ public unsafe class CNWSMessage : CNWMessage {
   public int SendServerToPlayerArea_UpdateWind(CNWSPlayer pPlayer, Vector vDirection, float fMagnitude, float fYaw, float fPitch) {
     int retVal = NWNXLibPINVOKE.CNWSMessage_SendServerToPlayerArea_UpdateWind(swigCPtr, CNWSPlayer.getCPtr(pPlayer), Vector.getCPtr(vDirection), fMagnitude, fYaw, fPitch);
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public int SendServerToPlayerArea_SetTile(CNWSPlayer pPlayer, uint nFlags, SWIGTYPE_p_std__vectorT_CNWSAreaSetTileTileData_t tileData, CResRef sTileset) {
+    int retVal = NWNXLibPINVOKE.CNWSMessage_SendServerToPlayerArea_SetTile__SWIG_0(swigCPtr, CNWSPlayer.getCPtr(pPlayer), nFlags, SWIGTYPE_p_std__vectorT_CNWSAreaSetTileTileData_t.getCPtr(tileData), CResRef.getCPtr(sTileset));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public int SendServerToPlayerArea_SetTile(CNWSPlayer pPlayer, uint nFlags, SWIGTYPE_p_std__vectorT_CNWSAreaSetTileTileData_t tileData) {
+    int retVal = NWNXLibPINVOKE.CNWSMessage_SendServerToPlayerArea_SetTile__SWIG_1(swigCPtr, CNWSPlayer.getCPtr(pPlayer), nFlags, SWIGTYPE_p_std__vectorT_CNWSAreaSetTileTileData_t.getCPtr(tileData));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public int SendServerToPlayerArea_SetTile(CNWSPlayer pPlayer, uint nFlags) {
+    int retVal = NWNXLibPINVOKE.CNWSMessage_SendServerToPlayerArea_SetTile__SWIG_2(swigCPtr, CNWSPlayer.getCPtr(pPlayer), nFlags);
+    return retVal;
+  }
+
+  public int SendServerToPlayerArea_AddGrassOverride(CNWSPlayer pPlayer, int nMaterialId, CExoString sTexture, float fDensity, float fHeight, Vector vAmbient, Vector vDiffuse) {
+    int retVal = NWNXLibPINVOKE.CNWSMessage_SendServerToPlayerArea_AddGrassOverride(swigCPtr, CNWSPlayer.getCPtr(pPlayer), nMaterialId, CExoString.getCPtr(sTexture), fDensity, fHeight, Vector.getCPtr(vAmbient), Vector.getCPtr(vDiffuse));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public int SendServerToPlayerArea_RemoveGrassOverride(CNWSPlayer pPlayer, int nMaterialId) {
+    int retVal = NWNXLibPINVOKE.CNWSMessage_SendServerToPlayerArea_RemoveGrassOverride(swigCPtr, CNWSPlayer.getCPtr(pPlayer), nMaterialId);
     return retVal;
   }
 
@@ -1578,6 +1642,18 @@ public unsafe class CNWSMessage : CNWMessage {
     return retVal;
   }
 
+  public static int GetLocStringServer(uint dwPlayerID, CExoLocString sFirstLoc, CExoLocString sLastLoc, CExoString sOut, float* fSoundLength, byte nGender) {
+    int retVal = NWNXLibPINVOKE.CNWSMessage_GetLocStringServer__SWIG_0(dwPlayerID, CExoLocString.getCPtr(sFirstLoc), CExoLocString.getCPtr(sLastLoc), CExoString.getCPtr(sOut), (global::System.IntPtr)fSoundLength, nGender);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public static int GetLocStringServer(uint dwPlayerID, CExoLocString sFirstLoc, CExoLocString sLastLoc, CExoString sOut, float* fSoundLength) {
+    int retVal = NWNXLibPINVOKE.CNWSMessage_GetLocStringServer__SWIG_1(dwPlayerID, CExoLocString.getCPtr(sFirstLoc), CExoLocString.getCPtr(sLastLoc), CExoString.getCPtr(sOut), (global::System.IntPtr)fSoundLength);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
   public int SendServerToPlayerPartyBar_PanelButtonFlash(uint nPlayerId, byte nButton, int bEnableFlash) {
     int retVal = NWNXLibPINVOKE.CNWSMessage_SendServerToPlayerPartyBar_PanelButtonFlash(swigCPtr, nPlayerId, nButton, bEnableFlash);
     return retVal;
@@ -1691,6 +1767,22 @@ public unsafe class CNWSMessage : CNWMessage {
     return retVal;
   }
 
+  public int SendServerToPlayerDevice_EchoRequest(CNWSPlayer pPlayer, void* pPayload, uint nSize) {
+    int retVal = NWNXLibPINVOKE.CNWSMessage_SendServerToPlayerDevice_EchoRequest(swigCPtr, CNWSPlayer.getCPtr(pPlayer), (global::System.IntPtr)pPayload, nSize);
+    return retVal;
+  }
+
+  public int SendServerToPlayerDevice_EchoResponse(CNWSPlayer pPlayer, void* pPayload, uint nSize) {
+    int retVal = NWNXLibPINVOKE.CNWSMessage_SendServerToPlayerDevice_EchoResponse(swigCPtr, CNWSPlayer.getCPtr(pPlayer), (global::System.IntPtr)pPayload, nSize);
+    return retVal;
+  }
+
+  public int SendServerToPlayerNui_Create(CNWSPlayer pPlayer, int cToken, string sId, SWIGTYPE_p_nlohmann__json jData) {
+    int retVal = NWNXLibPINVOKE.CNWSMessage_SendServerToPlayerNui_Create(swigCPtr, CNWSPlayer.getCPtr(pPlayer), cToken, sId, SWIGTYPE_p_nlohmann__json.getCPtr(jData));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
   public int SendServerToPlayerNui_CreateClient(CNWSPlayer pPlayer, int cToken, string sId, CResRef cResRef) {
     int retVal = NWNXLibPINVOKE.CNWSMessage_SendServerToPlayerNui_CreateClient(swigCPtr, CNWSPlayer.getCPtr(pPlayer), cToken, sId, CResRef.getCPtr(cResRef));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
@@ -1704,6 +1796,12 @@ public unsafe class CNWSMessage : CNWMessage {
 
   public int SendServerToPlayerNui_Binds(CNWSPlayer pPlayer, SWIGTYPE_p_std__vectorT_Nui__JSON__BindUpdate_t updates) {
     int retVal = NWNXLibPINVOKE.CNWSMessage_SendServerToPlayerNui_Binds(swigCPtr, CNWSPlayer.getCPtr(pPlayer), SWIGTYPE_p_std__vectorT_Nui__JSON__BindUpdate_t.getCPtr(updates));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public int SendServerToPlayerNui_SetLayout(CNWSPlayer pPlayer, int cToken, CExoString elementId, SWIGTYPE_p_nlohmann__json jData) {
+    int retVal = NWNXLibPINVOKE.CNWSMessage_SendServerToPlayerNui_SetLayout(swigCPtr, CNWSPlayer.getCPtr(pPlayer), cToken, CExoString.getCPtr(elementId), SWIGTYPE_p_nlohmann__json.getCPtr(jData));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return retVal;
   }

@@ -356,6 +356,11 @@ public unsafe class CNWSVirtualMachineCommands : CVirtualMachineCmdImplementer {
     return retVal;
   }
 
+  public int ExecuteCommandAreaGrassManagement(int nCommandId, int nParameters) {
+    int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandAreaGrassManagement(swigCPtr, nCommandId, nParameters);
+    return retVal;
+  }
+
   public int ExecuteCommandAreaManagement(int nCommandId, int nParameters) {
     int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandAreaManagement(swigCPtr, nCommandId, nParameters);
     return retVal;
@@ -681,6 +686,11 @@ public unsafe class CNWSVirtualMachineCommands : CVirtualMachineCmdImplementer {
     return retVal;
   }
 
+  public int ExecuteCommandEffectEnemyAttackBonus(int nCommandId, int nParameters) {
+    int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandEffectEnemyAttackBonus(swigCPtr, nCommandId, nParameters);
+    return retVal;
+  }
+
   public int ExecuteCommandEffectEthereal(int nCommandId, int nParameters) {
     int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandEffectEthereal(swigCPtr, nCommandId, nParameters);
     return retVal;
@@ -996,6 +1006,11 @@ public unsafe class CNWSVirtualMachineCommands : CVirtualMachineCmdImplementer {
     return retVal;
   }
 
+  public int ExecuteCommandGetAreaNoRestFlag(int nCommandId, int nParameters) {
+    int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandGetAreaNoRestFlag(swigCPtr, nCommandId, nParameters);
+    return retVal;
+  }
+
   public int ExecuteCommandGetAreaSize(int nCommandId, int nParameters) {
     int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandGetAreaSize(swigCPtr, nCommandId, nParameters);
     return retVal;
@@ -1008,6 +1023,11 @@ public unsafe class CNWSVirtualMachineCommands : CVirtualMachineCmdImplementer {
 
   public int ExecuteCommandGetAssociateType(int nCommandId, int nParameters) {
     int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandGetAssociateType(swigCPtr, nCommandId, nParameters);
+    return retVal;
+  }
+
+  public int ExecuteCommandGetAttacksPerRound(int nCommandId, int nParameters) {
+    int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandGetAttacksPerRound(swigCPtr, nCommandId, nParameters);
     return retVal;
   }
 
@@ -1048,6 +1068,11 @@ public unsafe class CNWSVirtualMachineCommands : CVirtualMachineCmdImplementer {
 
   public int ExecuteCommandGetBlockingDoor(int nCommandId, int nParameters) {
     int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandGetBlockingDoor(swigCPtr, nCommandId, nParameters);
+    return retVal;
+  }
+
+  public int ExecuteCommandGetBodyBag(int nCommandId, int nParameters) {
+    int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandGetBodyBag(swigCPtr, nCommandId, nParameters);
     return retVal;
   }
 
@@ -1558,6 +1583,11 @@ public unsafe class CNWSVirtualMachineCommands : CVirtualMachineCmdImplementer {
 
   public int ExecuteCommandGetIsDay(int nCommandId, int nParameters) {
     int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandGetIsDay(swigCPtr, nCommandId, nParameters);
+    return retVal;
+  }
+
+  public int ExecuteCommandGetIsDestroyableInformation(int nCommandId, int nParameters) {
+    int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandGetIsDestroyableInformation(swigCPtr, nCommandId, nParameters);
     return retVal;
   }
 
@@ -2078,6 +2108,11 @@ public unsafe class CNWSVirtualMachineCommands : CVirtualMachineCmdImplementer {
 
   public int ExecuteCommandGetPlayerBuildInfoStr(int nCommandId, int nParameters) {
     int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandGetPlayerBuildInfoStr(swigCPtr, nCommandId, nParameters);
+    return retVal;
+  }
+
+  public int ExecuteCommandGetPlayerLatency(int nCommandId, int nParameters) {
+    int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandGetPlayerLatency(swigCPtr, nCommandId, nParameters);
     return retVal;
   }
 
@@ -2711,6 +2746,11 @@ public unsafe class CNWSVirtualMachineCommands : CVirtualMachineCmdImplementer {
     return retVal;
   }
 
+  public int ExecuteCommandResistSpellVariants(int nCommandId, int nParameters) {
+    int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandResistSpellVariants(swigCPtr, nCommandId, nParameters);
+    return retVal;
+  }
+
   public int ExecuteCommandResMan(int nCommandId, int nParameters) {
     int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandResMan(swigCPtr, nCommandId, nParameters);
     return retVal;
@@ -2756,6 +2796,11 @@ public unsafe class CNWSVirtualMachineCommands : CVirtualMachineCmdImplementer {
     return retVal;
   }
 
+  public int ExecuteCommandSetAge(int nCommandId, int nParameters) {
+    int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandSetAge(swigCPtr, nCommandId, nParameters);
+    return retVal;
+  }
+
   public int ExecuteCommandSetAILevel(int nCommandId, int nParameters) {
     int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandSetAILevel(swigCPtr, nCommandId, nParameters);
     return retVal;
@@ -2768,6 +2813,16 @@ public unsafe class CNWSVirtualMachineCommands : CVirtualMachineCmdImplementer {
 
   public int ExecuteCommandSetAreaLightDirection(int nCommandId, int nParameters) {
     int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandSetAreaLightDirection(swigCPtr, nCommandId, nParameters);
+    return retVal;
+  }
+
+  public int ExecuteCommandSetAreaNoRestFlag(int nCommandId, int nParameters) {
+    int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandSetAreaNoRestFlag(swigCPtr, nCommandId, nParameters);
+    return retVal;
+  }
+
+  public int ExecuteCommandSetAreaTileBorderDisabled(int nCommandId, int nParameters) {
+    int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandSetAreaTileBorderDisabled(swigCPtr, nCommandId, nParameters);
     return retVal;
   }
 
@@ -2788,6 +2843,11 @@ public unsafe class CNWSVirtualMachineCommands : CVirtualMachineCmdImplementer {
 
   public int ExecuteCommandSetBaseAttackBonus(int nCommandId, int nParameters) {
     int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandSetBaseAttackBonus(swigCPtr, nCommandId, nParameters);
+    return retVal;
+  }
+
+  public int ExecuteCommandSetBodyBag(int nCommandId, int nParameters) {
+    int retVal = NWNXLibPINVOKE.CNWSVirtualMachineCommands_ExecuteCommandSetBodyBag(swigCPtr, nCommandId, nParameters);
     return retVal;
   }
 

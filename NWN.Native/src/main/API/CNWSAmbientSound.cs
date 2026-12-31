@@ -91,6 +91,14 @@ public unsafe class CNWSAmbientSound : CNWAmbientSound {
 
   }
 
+  public static uint BATTLE_DELAY {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNWSAmbientSound_BATTLE_DELAY_get();
+      return retVal;
+    }
+
+  }
+
   public CNWSAmbientSound(uint nArea) : this(NWNXLibPINVOKE.new_CNWSAmbientSound(nArea), true) {
   }
 

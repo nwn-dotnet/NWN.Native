@@ -197,13 +197,6 @@ public unsafe class Definition : global::System.IDisposable {
   
   }
 
-  public Definition() : this(NWNXLibPINVOKE.new_Definition__SWIG_0(), true) {
-  }
-
-  public Definition(long user_version, byte* schema, VectorNWSQLiteMigrationsDefinitionMigrationDef migrations) : this(NWNXLibPINVOKE.new_Definition__SWIG_1(user_version, schema, VectorNWSQLiteMigrationsDefinitionMigrationDef.getCPtr(migrations)), true) {
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-  }
-
   public long m_user_version {
     set {
       NWNXLibPINVOKE.Definition_m_user_version_set(swigCPtr, value);
@@ -235,6 +228,13 @@ public unsafe class Definition : global::System.IDisposable {
       VectorNWSQLiteMigrationsDefinitionMigrationDef ret = (cPtr == global::System.IntPtr.Zero) ? null : new VectorNWSQLiteMigrationsDefinitionMigrationDef(cPtr, false);
       return ret;
     } 
+  }
+
+  public Definition() : this(NWNXLibPINVOKE.new_Definition__SWIG_0(), true) {
+  }
+
+  public Definition(long user_version, byte* schema, VectorNWSQLiteMigrationsDefinitionMigrationDef migrations) : this(NWNXLibPINVOKE.new_Definition__SWIG_1(user_version, schema, VectorNWSQLiteMigrationsDefinitionMigrationDef.getCPtr(migrations)), true) {
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
   }
 
 }

@@ -97,15 +97,391 @@ public unsafe class CNetLayer : global::System.IDisposable {
     } 
   }
 
-  public SWIGTYPE_p_CNetLayerInternal m_pcNetLayerInternal {
+  public CNetLayerInternal m_pcNetLayerInternal {
     set {
-      NWNXLibPINVOKE.CNetLayer_m_pcNetLayerInternal_set(swigCPtr, SWIGTYPE_p_CNetLayerInternal.getCPtr(value));
+      NWNXLibPINVOKE.CNetLayer_m_pcNetLayerInternal_set(swigCPtr, CNetLayerInternal.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CNetLayer_m_pcNetLayerInternal_get(swigCPtr);
-      SWIGTYPE_p_CNetLayerInternal ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_CNetLayerInternal(cPtr, false);
+      CNetLayerInternal ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNetLayerInternal(cPtr, false);
       return ret;
     } 
+  }
+
+  public static uint PERMISSION_UNKNOWN {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_PERMISSION_UNKNOWN_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint SEND_LOW_PRIORITY {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_SEND_LOW_PRIORITY_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint SEND_FLUSH_CACHE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_SEND_FLUSH_CACHE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint SEND_COMPRESSED_DATA {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_SEND_COMPRESSED_DATA_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint SEND_COMPRESSED_BY_NETLAYER {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_SEND_COMPRESSED_BY_NETLAYER_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint SEND_SINGLE_RECIPIENT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_SEND_SINGLE_RECIPIENT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MAX_PLAYERS {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_MAX_PLAYERS_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DEFAULT_PLAYERS {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_DEFAULT_PLAYERS_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint PLAYERID_INVALIDID {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_PLAYERID_INVALIDID_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint PLAYERID_ALL_CLIENTS {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_PLAYERID_ALL_CLIENTS_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint PLAYERID_SERVER {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_PLAYERID_SERVER_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint PLAYERID_ALL_PLAYERS {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_PLAYERID_ALL_PLAYERS_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint PLAYERID_ALL_GAMEMASTERS {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_PLAYERID_ALL_GAMEMASTERS_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint PLAYERID_ALL_SERVERADMINS {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_PLAYERID_ALL_SERVERADMINS_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint APPLICATION_CLIENT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_APPLICATION_CLIENT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint APPLICATION_SERVER {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_APPLICATION_SERVER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_UNKNOWN {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_UNKNOWN_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_SERVER_VERSIONMISMATCH {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_SERVER_VERSIONMISMATCH_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_PASSWORD_INCORRECT {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_PASSWORD_INCORRECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_SERVER_NOT_MULTIPLAYER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_SERVER_NOT_MULTIPLAYER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_SERVER_FULL {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_SERVER_FULL_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_PLAYER_NAME_IN_USE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_PLAYER_NAME_IN_USE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_PLAYER_NAME_REFUSED {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_PLAYER_NAME_REFUSED_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_REPLY_TIMEOUT {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_REPLY_TIMEOUT_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_CD_KEY_IN_USE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_CD_KEY_IN_USE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_BANNED {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_BANNED_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_EXPANSION_PACK_WRONG {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_EXPANSION_PACK_WRONG_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_CDKEY_UNAUTHORIZED {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_CDKEY_UNAUTHORIZED_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_DM_CONNECTION_REFUSED {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_DM_CONNECTION_REFUSED_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_ADMIN_CONNECTION_REFUSED {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_ADMIN_CONNECTION_REFUSED_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_LANGUAGE_VERSIONMISMATCH {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_LANGUAGE_VERSIONMISMATCH_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_MASTERSERVER_CD_IN_USE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_MASTERSERVER_CD_IN_USE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_LOGIN_DENIED_MASTERSERVER_NOT_RESPONDING {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_LOGIN_DENIED_MASTERSERVER_NOT_RESPONDING_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_DEFAULT_PLAYER_NAME_MISSING {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_DEFAULT_PLAYER_NAME_MISSING_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECT_ERR_CRYPTO_HANDSHAKE_FAILED {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECT_ERR_CRYPTO_HANDSHAKE_FAILED_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECTTYPE_PLAYER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECTTYPE_PLAYER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECTTYPE_GAMEMASTER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECTTYPE_GAMEMASTER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECTTYPE_SERVERADMIN {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECTTYPE_SERVERADMIN_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CONNECTTYPE_FAILEDPASSWORD {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNetLayer_CONNECTTYPE_FAILEDPASSWORD_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DEFAULT_UDP_SERVER_PORT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_DEFAULT_UDP_SERVER_PORT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint UDP_SERVER_PORT_ENUMERATION_START {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_UDP_SERVER_PORT_ENUMERATION_START_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint UDP_SERVER_PORT_ENUMERATION_END {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_UDP_SERVER_PORT_ENUMERATION_END_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint ADDRESS_TRANSLATION_PENDING {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_ADDRESS_TRANSLATION_PENDING_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint ENUMERATE_SESSIONS_SECTION_FAVORITES {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_ENUMERATE_SESSIONS_SECTION_FAVORITES_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint ENUMERATE_SESSIONS_SECTION_HISTORY {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_ENUMERATE_SESSIONS_SECTION_HISTORY_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint ENUMERATE_SESSIONS_SECTION_INTERNET {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_ENUMERATE_SESSIONS_SECTION_INTERNET_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint ENUMERATE_SESSIONS_SECTION_BUDDIES {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayer_ENUMERATE_SESSIONS_SECTION_BUDDIES_get();
+      return retVal;
+    }
+
   }
 
   public CNetLayer(CNetInstance arg0) : this(NWNXLibPINVOKE.new_CNetLayer((int)arg0), true) {
@@ -270,6 +646,50 @@ public unsafe class CNetLayer : global::System.IDisposable {
   public void EndAddressTranslation(CExoString sInternetAddress) {
     NWNXLibPINVOKE.CNetLayer_EndAddressTranslation(swigCPtr, CExoString.getCPtr(sInternetAddress));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public int StartEnumerateSessions(uint* nMaxSessionsInSection, int bEnumerateSpecificSession, CNetPeer cOnlyPeer, int bEnumerateLocalOnly) {
+    int retVal = NWNXLibPINVOKE.CNetLayer_StartEnumerateSessions__SWIG_0(swigCPtr, nMaxSessionsInSection, bEnumerateSpecificSession, CNetPeer.getCPtr(cOnlyPeer), bEnumerateLocalOnly);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public int StartEnumerateSessions(uint* nMaxSessionsInSection, int bEnumerateSpecificSession, CNetPeer cOnlyPeer) {
+    int retVal = NWNXLibPINVOKE.CNetLayer_StartEnumerateSessions__SWIG_1(swigCPtr, nMaxSessionsInSection, bEnumerateSpecificSession, CNetPeer.getCPtr(cOnlyPeer));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public int StartEnumerateSessions(uint* nMaxSessionsInSection, int bEnumerateSpecificSession) {
+    int retVal = NWNXLibPINVOKE.CNetLayer_StartEnumerateSessions__SWIG_2(swigCPtr, nMaxSessionsInSection, bEnumerateSpecificSession);
+    return retVal;
+  }
+
+  public int StartEnumerateSessions(uint* nMaxSessionsInSection) {
+    int retVal = NWNXLibPINVOKE.CNetLayer_StartEnumerateSessions__SWIG_3(swigCPtr, nMaxSessionsInSection);
+    return retVal;
+  }
+
+  public int StartEnumerateSessions(uint nMaxSessionsInEverySection, int bEnumerateSpecificSession, CNetPeer cOnlyPeer, int bEnumerateLocalOnly) {
+    int retVal = NWNXLibPINVOKE.CNetLayer_StartEnumerateSessions__SWIG_4(swigCPtr, nMaxSessionsInEverySection, bEnumerateSpecificSession, CNetPeer.getCPtr(cOnlyPeer), bEnumerateLocalOnly);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public int StartEnumerateSessions(uint nMaxSessionsInEverySection, int bEnumerateSpecificSession, CNetPeer cOnlyPeer) {
+    int retVal = NWNXLibPINVOKE.CNetLayer_StartEnumerateSessions__SWIG_5(swigCPtr, nMaxSessionsInEverySection, bEnumerateSpecificSession, CNetPeer.getCPtr(cOnlyPeer));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public int StartEnumerateSessions(uint nMaxSessionsInEverySection, int bEnumerateSpecificSession) {
+    int retVal = NWNXLibPINVOKE.CNetLayer_StartEnumerateSessions__SWIG_6(swigCPtr, nMaxSessionsInEverySection, bEnumerateSpecificSession);
+    return retVal;
+  }
+
+  public int StartEnumerateSessions(uint nMaxSessionsInEverySection) {
+    int retVal = NWNXLibPINVOKE.CNetLayer_StartEnumerateSessions__SWIG_7(swigCPtr, nMaxSessionsInEverySection);
+    return retVal;
   }
 
   public int StartEnumerateSessionsSection(uint nEnumerateSection, uint nSize, CExoString sServerListToEnumerate) {
@@ -450,6 +870,12 @@ public unsafe class CNetLayer : global::System.IDisposable {
     return retVal;
   }
 
+  public CNetPeer GetPlayerAddressData(CNetConnectionId nConnectionId) {
+    CNetPeer ret = new CNetPeer(NWNXLibPINVOKE.CNetLayer_GetPlayerAddressData(swigCPtr, CNetConnectionId.getCPtr(nConnectionId)), true);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
   public void StoreMessage(byte* pData, uint nMsgLength) {
     NWNXLibPINVOKE.CNetLayer_StoreMessage(swigCPtr, pData, nMsgLength);
   }
@@ -463,15 +889,20 @@ public unsafe class CNetLayer : global::System.IDisposable {
     NWNXLibPINVOKE.CNetLayer_SetGameMasterPermission(swigCPtr, state);
   }
 
-  public SWIGTYPE_p_CExoNet GetExoNet() {
+  public CExoNet GetExoNet() {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CNetLayer_GetExoNet(swigCPtr);
-    SWIGTYPE_p_CExoNet ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_CExoNet(cPtr, false);
+    CExoNet ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoNet(cPtr, false);
     return ret;
   }
 
   public CExoString GetServerNetworkAddress() {
     CExoString ret = new CExoString(NWNXLibPINVOKE.CNetLayer_GetServerNetworkAddress(swigCPtr), true);
     return ret;
+  }
+
+  public void SetCurrentMasterServerInternetAddress(CNetPeer peer) {
+    NWNXLibPINVOKE.CNetLayer_SetCurrentMasterServerInternetAddress(swigCPtr, CNetPeer.getCPtr(peer));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
   }
 
   public void ShutDownClientInterfaceWithReason(uint nReason, CExoString sReason) {
@@ -537,7 +968,7 @@ public unsafe class CNetLayer : global::System.IDisposable {
     return retVal;
   }
 
-  public void SetEnumerateSpecificOverRelay(int state, NativeArray<byte> relayToken) {
+  public void SetEnumerateSpecificOverRelay(int state, byte* relayToken) {
     NWNXLibPINVOKE.CNetLayer_SetEnumerateSpecificOverRelay(swigCPtr, state, relayToken);
   }
 

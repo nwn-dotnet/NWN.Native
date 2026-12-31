@@ -289,6 +289,238 @@ public unsafe class CServerAIMaster : global::System.IDisposable {
     } 
   }
 
+  public static uint EVENT_TIMED_EVENT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_TIMED_EVENT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_ENTERED_TRIGGER {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_ENTERED_TRIGGER_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_LEFT_TRIGGER {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_LEFT_TRIGGER_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_APPLY_EFFECT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_APPLY_EFFECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_REMOVE_EFFECT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_REMOVE_EFFECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_REMOVE_FROM_AREA {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_REMOVE_FROM_AREA_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_OPEN_OBJECT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_OPEN_OBJECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_CLOSE_OBJECT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_CLOSE_OBJECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_SPELL_IMPACT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_SPELL_IMPACT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_PLAY_ANIMATION {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_PLAY_ANIMATION_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_SIGNAL_EVENT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_SIGNAL_EVENT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_DESTROY_OBJECT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_DESTROY_OBJECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_UNLOCK_OBJECT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_UNLOCK_OBJECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_LOCK_OBJECT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_LOCK_OBJECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_ON_MELEE_ATTACKED {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_ON_MELEE_ATTACKED_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_SPAWN_BODY_BAG {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_SPAWN_BODY_BAG_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_FORCED_ACTION {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_FORCED_ACTION_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_ITEM_ON_HIT_SPELL_IMPACT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_ITEM_ON_HIT_SPELL_IMPACT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_BROADCAST_AOO {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_BROADCAST_AOO_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_BROADCAST_SAFE_PROJECTILE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_BROADCAST_SAFE_PROJECTILE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_FEEDBACK_MESSAGE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_FEEDBACK_MESSAGE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_ABILITY_EFFECT_APPLIED {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_ABILITY_EFFECT_APPLIED_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_DECREMENT_STACKSIZE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_DECREMENT_STACKSIZE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_SUMMON_CREATURE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_SUMMON_CREATURE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_ACQUIRE_ITEM {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_ACQUIRE_ITEM_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_WHIRLWIND_ATTACK {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_WHIRLWIND_ATTACK_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_BOOT_PC {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_BOOT_PC_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint EVENT_DESTROY_AREA {
+    get {
+      uint retVal = NWNXLibPINVOKE.CServerAIMaster_EVENT_DESTROY_AREA_get();
+      return retVal;
+    }
+
+  }
+
+  public static ulong AI_UPDATE_TIME_HI_RES {
+    get {
+      ulong retVal = NWNXLibPINVOKE.CServerAIMaster_AI_UPDATE_TIME_HI_RES_get();
+      return retVal;
+    }
+
+  }
+
   public CServerAIMaster() : this(NWNXLibPINVOKE.new_CServerAIMaster(), true) {
   }
 

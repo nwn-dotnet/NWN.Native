@@ -90,9 +90,6 @@ public unsafe class CScriptCompilerAPI : global::System.IDisposable {
     return !Equals(left, right);
   }
 
-  public CScriptCompilerAPI() : this(NWNXLibPINVOKE.new_CScriptCompilerAPI(), true) {
-  }
-
   public SWIGTYPE_p_f_p_q_const__char__int ResManUpdateResourceDirectory {
     set {
       NWNXLibPINVOKE.CScriptCompilerAPI_ResManUpdateResourceDirectory_set(swigCPtr, SWIGTYPE_p_f_p_q_const__char__int.getCPtr(value));
@@ -135,6 +132,9 @@ public unsafe class CScriptCompilerAPI : global::System.IDisposable {
       SWIGTYPE_p_f_unsigned_int__p_char ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_f_unsigned_int__p_char(cPtr, false);
       return ret;
     } 
+  }
+
+  public CScriptCompilerAPI() : this(NWNXLibPINVOKE.new_CScriptCompilerAPI(), true) {
   }
 
 }

@@ -111,13 +111,13 @@ public unsafe class CNetLayerWindow : global::System.IDisposable {
 
   }
 
-  public SWIGTYPE_p_CNetLayerInternal m_pNetLayer {
+  public CNetLayerInternal m_pNetLayer {
     set {
-      NWNXLibPINVOKE.CNetLayerWindow_m_pNetLayer_set(swigCPtr, SWIGTYPE_p_CNetLayerInternal.getCPtr(value));
+      NWNXLibPINVOKE.CNetLayerWindow_m_pNetLayer_set(swigCPtr, CNetLayerInternal.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CNetLayerWindow_m_pNetLayer_get(swigCPtr);
-      SWIGTYPE_p_CNetLayerInternal ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_CNetLayerInternal(cPtr, false);
+      CNetLayerInternal ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNetLayerInternal(cPtr, false);
       return ret;
     } 
   }
@@ -144,15 +144,15 @@ public unsafe class CNetLayerWindow : global::System.IDisposable {
 
   }
 
-  public uint m_nConnectionId {
+  public CNetConnectionId m_nConnectionId {
     set {
-      NWNXLibPINVOKE.CNetLayerWindow_m_nConnectionId_set(swigCPtr, value);
+      NWNXLibPINVOKE.CNetLayerWindow_m_nConnectionId_set(swigCPtr, CNetConnectionId.getCPtr(value));
     } 
     get {
-      uint retVal = NWNXLibPINVOKE.CNetLayerWindow_m_nConnectionId_get(swigCPtr);
-      return retVal;
-    }
-
+      global::System.IntPtr cPtr = NWNXLibPINVOKE.CNetLayerWindow_m_nConnectionId_get(swigCPtr);
+      CNetConnectionId ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNetConnectionId(cPtr, false);
+      return ret;
+    } 
   }
 
   public uint m_nAckExpected {
@@ -418,46 +418,46 @@ public unsafe class CNetLayerWindow : global::System.IDisposable {
 
   }
 
-  public CExoArrayListUInt16 m_lQueueOutgoingHiFrames {
+  public SWIGTYPE_p_ListT_unsigned_short_t m_lQueueOutgoingHiFrames {
     set {
-      NWNXLibPINVOKE.CNetLayerWindow_m_lQueueOutgoingHiFrames_set(swigCPtr, CExoArrayListUInt16.getCPtr(value));
+      NWNXLibPINVOKE.CNetLayerWindow_m_lQueueOutgoingHiFrames_set(swigCPtr, SWIGTYPE_p_ListT_unsigned_short_t.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CNetLayerWindow_m_lQueueOutgoingHiFrames_get(swigCPtr);
-      CExoArrayListUInt16 ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoArrayListUInt16(cPtr, false);
+      SWIGTYPE_p_ListT_unsigned_short_t ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_ListT_unsigned_short_t(cPtr, false);
       return ret;
     } 
   }
 
-  public CExoArrayListUInt16 m_lQueueOutgoingLoFrames {
+  public SWIGTYPE_p_ListT_unsigned_short_t m_lQueueOutgoingLoFrames {
     set {
-      NWNXLibPINVOKE.CNetLayerWindow_m_lQueueOutgoingLoFrames_set(swigCPtr, CExoArrayListUInt16.getCPtr(value));
+      NWNXLibPINVOKE.CNetLayerWindow_m_lQueueOutgoingLoFrames_set(swigCPtr, SWIGTYPE_p_ListT_unsigned_short_t.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CNetLayerWindow_m_lQueueOutgoingLoFrames_get(swigCPtr);
-      CExoArrayListUInt16 ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoArrayListUInt16(cPtr, false);
+      SWIGTYPE_p_ListT_unsigned_short_t ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_ListT_unsigned_short_t(cPtr, false);
       return ret;
     } 
   }
 
-  public CExoArrayListUInt16 m_lQueueIncomingHiFrames {
+  public SWIGTYPE_p_ListT_unsigned_short_t m_lQueueIncomingHiFrames {
     set {
-      NWNXLibPINVOKE.CNetLayerWindow_m_lQueueIncomingHiFrames_set(swigCPtr, CExoArrayListUInt16.getCPtr(value));
+      NWNXLibPINVOKE.CNetLayerWindow_m_lQueueIncomingHiFrames_set(swigCPtr, SWIGTYPE_p_ListT_unsigned_short_t.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CNetLayerWindow_m_lQueueIncomingHiFrames_get(swigCPtr);
-      CExoArrayListUInt16 ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoArrayListUInt16(cPtr, false);
+      SWIGTYPE_p_ListT_unsigned_short_t ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_ListT_unsigned_short_t(cPtr, false);
       return ret;
     } 
   }
 
-  public CExoArrayListUInt16 m_lQueueIncomingLoFrames {
+  public SWIGTYPE_p_ListT_unsigned_short_t m_lQueueIncomingLoFrames {
     set {
-      NWNXLibPINVOKE.CNetLayerWindow_m_lQueueIncomingLoFrames_set(swigCPtr, CExoArrayListUInt16.getCPtr(value));
+      NWNXLibPINVOKE.CNetLayerWindow_m_lQueueIncomingLoFrames_set(swigCPtr, SWIGTYPE_p_ListT_unsigned_short_t.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CNetLayerWindow_m_lQueueIncomingLoFrames_get(swigCPtr);
-      CExoArrayListUInt16 ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoArrayListUInt16(cPtr, false);
+      SWIGTYPE_p_ListT_unsigned_short_t ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_ListT_unsigned_short_t(cPtr, false);
       return ret;
     } 
   }
@@ -609,11 +609,99 @@ public unsafe class CNetLayerWindow : global::System.IDisposable {
     } 
   }
 
+  public static uint MAX_SEQUENCE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayerWindow_MAX_SEQUENCE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint NUM_BUFFERS {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayerWindow_NUM_BUFFERS_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MAX_TIMEOUT_LOWRES_COUNT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayerWindow_MAX_TIMEOUT_LOWRES_COUNT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DEFAULT_ACK_TIMEOUT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayerWindow_DEFAULT_ACK_TIMEOUT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DEFAULT_FAUX_NAGLE_TIMEOUT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayerWindow_DEFAULT_FAUX_NAGLE_TIMEOUT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DEFAULT_PACKET_TIMEOUT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayerWindow_DEFAULT_PACKET_TIMEOUT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DEFAULT_PLAYER_TIMEOUT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayerWindow_DEFAULT_PLAYER_TIMEOUT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint PACKETS_TIMEDOUT_BEFORE_CUT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayerWindow_PACKETS_TIMEDOUT_BEFORE_CUT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint PACKETS_SENT_BEFORE_DOUBLE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayerWindow_PACKETS_SENT_BEFORE_DOUBLE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint FAUX_NAGLE_SIZE_FIRST_SPLIT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayerWindow_FAUX_NAGLE_SIZE_FIRST_SPLIT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint FAUX_NAGLE_SIZE_SECOND_SPLIT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayerWindow_FAUX_NAGLE_SIZE_SECOND_SPLIT_get();
+      return retVal;
+    }
+
+  }
+
   public CNetLayerWindow() : this(NWNXLibPINVOKE.new_CNetLayerWindow(), true) {
   }
 
-  public void Initialize(SWIGTYPE_p_CNetLayerInternal pNetLayer) {
-    NWNXLibPINVOKE.CNetLayerWindow_Initialize(swigCPtr, SWIGTYPE_p_CNetLayerInternal.getCPtr(pNetLayer));
+  public void Initialize(CNetLayerInternal pNetLayer) {
+    NWNXLibPINVOKE.CNetLayerWindow_Initialize(swigCPtr, CNetLayerInternal.getCPtr(pNetLayer));
   }
 
   public void ShutDown() {

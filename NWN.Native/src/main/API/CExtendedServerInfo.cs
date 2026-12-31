@@ -288,14 +288,25 @@ public unsafe class CExtendedServerInfo : global::System.IDisposable {
 
   }
 
+  public CExoString m_sAdvancedVersionString {
+    set {
+      NWNXLibPINVOKE.CExtendedServerInfo_m_sAdvancedVersionString_set(swigCPtr, CExoString.getCPtr(value));
+    } 
+    get {
+      global::System.IntPtr cPtr = NWNXLibPINVOKE.CExtendedServerInfo_m_sAdvancedVersionString_get(swigCPtr);
+      CExoString ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoString(cPtr, false);
+      return ret;
+    } 
+  }
+
+  public CExtendedServerInfo() : this(NWNXLibPINVOKE.new_CExtendedServerInfo(), true) {
+  }
+
   public CExtendedServerInfo _OpAssign(CNetLayerSessionInfo pIn) {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExtendedServerInfo__OpAssign(swigCPtr, CNetLayerSessionInfo.getCPtr(pIn));
     CExtendedServerInfo ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExtendedServerInfo(cPtr, false);
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return ret;
-  }
-
-  public CExtendedServerInfo() : this(NWNXLibPINVOKE.new_CExtendedServerInfo(), true) {
   }
 
 }

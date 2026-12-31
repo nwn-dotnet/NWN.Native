@@ -587,6 +587,17 @@ public unsafe class CNWSEncounter : CNWSObject {
 
   }
 
+  public static CExoArrayListFloat m_sPowerLookup {
+    set {
+      NWNXLibPINVOKE.CNWSEncounter_m_sPowerLookup_set(CExoArrayListFloat.getCPtr(value));
+    } 
+    get {
+      global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSEncounter_m_sPowerLookup_get();
+      CExoArrayListFloat ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoArrayListFloat(cPtr, false);
+      return ret;
+    } 
+  }
+
   public CNWSEncounter(uint oidId) : this(NWNXLibPINVOKE.new_CNWSEncounter__SWIG_0(oidId), true) {
   }
 
@@ -611,6 +622,12 @@ public unsafe class CNWSEncounter : CNWSObject {
 
   public void RemoveFromArea() {
     NWNXLibPINVOKE.CNWSEncounter_RemoveFromArea(swigCPtr);
+  }
+
+  public override CNWSEncounter AsNWSEncounter() {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSEncounter_AsNWSEncounter(swigCPtr);
+    CNWSEncounter ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNWSEncounter(cPtr, false);
+    return ret;
   }
 
   public int GetInActivateArea(Vector vPosition) {
@@ -698,6 +715,11 @@ public unsafe class CNWSEncounter : CNWSObject {
     return retVal;
   }
 
+  public override CExoLocString GetFirstName() {
+    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSEncounter_GetFirstName(swigCPtr), false);
+    return ret;
+  }
+
   public void AddToActivateAreaList(uint oidObject) {
     NWNXLibPINVOKE.CNWSEncounter_AddToActivateAreaList(swigCPtr, oidObject);
   }
@@ -744,13 +766,14 @@ public unsafe class CNWSEncounter : CNWSObject {
     NWNXLibPINVOKE.CNWSEncounter_TallyEnemyRadiusPoints(swigCPtr);
   }
 
-  public void LoadFractionalCRData() {
-    NWNXLibPINVOKE.CNWSEncounter_LoadFractionalCRData(swigCPtr);
+  public override CExoString GetScriptName(int nScript) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSEncounter_GetScriptName(swigCPtr, nScript);
+    CExoString ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoString(cPtr, false);
+    return ret;
   }
 
-  public override CExoLocString GetFirstName() {
-    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSEncounter_GetFirstName(swigCPtr), false);
-    return ret;
+  public void LoadFractionalCRData() {
+    NWNXLibPINVOKE.CNWSEncounter_LoadFractionalCRData(swigCPtr);
   }
 
   public new void _Destructor() {

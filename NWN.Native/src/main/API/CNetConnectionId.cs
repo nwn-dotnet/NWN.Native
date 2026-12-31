@@ -90,12 +90,6 @@ public unsafe class CNetConnectionId : global::System.IDisposable {
     return !Equals(left, right);
   }
 
-  public CNetConnectionId() : this(NWNXLibPINVOKE.new_CNetConnectionId__SWIG_0(), true) {
-  }
-
-  public CNetConnectionId(uint id) : this(NWNXLibPINVOKE.new_CNetConnectionId__SWIG_1(id), true) {
-  }
-
   public static CNetConnectionId INVALID {
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CNetConnectionId_INVALID_get();
@@ -126,6 +120,12 @@ public unsafe class CNetConnectionId : global::System.IDisposable {
       CNetConnectionId ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNetConnectionId(cPtr, false);
       return ret;
     } 
+  }
+
+  public CNetConnectionId() : this(NWNXLibPINVOKE.new_CNetConnectionId__SWIG_0(), true) {
+  }
+
+  public CNetConnectionId(uint id) : this(NWNXLibPINVOKE.new_CNetConnectionId__SWIG_1(id), true) {
   }
 
 }

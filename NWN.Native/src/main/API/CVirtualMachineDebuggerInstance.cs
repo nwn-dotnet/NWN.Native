@@ -707,6 +707,12 @@ public unsafe class CVirtualMachineDebuggerInstance : global::System.IDisposable
     return retVal;
   }
 
+  public int LoadDebugInfo(DataView pDebugData) {
+    int retVal = NWNXLibPINVOKE.CVirtualMachineDebuggerInstance_LoadDebugInfo(swigCPtr, DataView.getCPtr(pDebugData));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
   public static int VerifyDebugInfo(DataView pDebugInfo) {
     int retVal = NWNXLibPINVOKE.CVirtualMachineDebuggerInstance_VerifyDebugInfo(DataView.getCPtr(pDebugInfo));
     return retVal;
@@ -732,12 +738,6 @@ public unsafe class CVirtualMachineDebuggerInstance : global::System.IDisposable
 
   public byte* LoadDebugInfoLine(byte* pResourceData, uint nResourceSize, uint nOffsetStart, uint* pnOffsetEnd) {
     byte* retVal = NWNXLibPINVOKE.CVirtualMachineDebuggerInstance_LoadDebugInfoLine(swigCPtr, pResourceData, nResourceSize, nOffsetStart, pnOffsetEnd);
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-    return retVal;
-  }
-
-  public int LoadDebugInfo(DataView pDebugData) {
-    int retVal = NWNXLibPINVOKE.CVirtualMachineDebuggerInstance_LoadDebugInfo(swigCPtr, DataView.getCPtr(pDebugData));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return retVal;
   }

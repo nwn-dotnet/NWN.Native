@@ -134,6 +134,9 @@ public unsafe class CNWSPlayerCharSheetGUI : global::System.IDisposable {
 
   }
 
+  public CNWSPlayerCharSheetGUI() : this(NWNXLibPINVOKE.new_CNWSPlayerCharSheetGUI(), true) {
+  }
+
   public uint ComputeCharacterSheetUpdateRequired(CNWSPlayer pPlayer) {
     uint retVal = NWNXLibPINVOKE.CNWSPlayerCharSheetGUI_ComputeCharacterSheetUpdateRequired(swigCPtr, CNWSPlayer.getCPtr(pPlayer));
     return retVal;
@@ -141,9 +144,6 @@ public unsafe class CNWSPlayerCharSheetGUI : global::System.IDisposable {
 
   public void SetCreatureDisplayed(uint oidCreature) {
     NWNXLibPINVOKE.CNWSPlayerCharSheetGUI_SetCreatureDisplayed(swigCPtr, oidCreature);
-  }
-
-  public CNWSPlayerCharSheetGUI() : this(NWNXLibPINVOKE.new_CNWSPlayerCharSheetGUI(), true) {
   }
 
 }

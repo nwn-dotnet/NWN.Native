@@ -90,98 +90,6 @@ public unsafe class CVirtualMachineScript : global::System.IDisposable {
     return !Equals(left, right);
   }
 
-  public CVirtualMachineStack m_pStack {
-    set {
-      NWNXLibPINVOKE.CVirtualMachineScript_m_pStack_set(swigCPtr, CVirtualMachineStack.getCPtr(value));
-    } 
-    get {
-      global::System.IntPtr cPtr = NWNXLibPINVOKE.CVirtualMachineScript_m_pStack_get(swigCPtr);
-      CVirtualMachineStack ret = (cPtr == global::System.IntPtr.Zero) ? null : new CVirtualMachineStack(cPtr, false);
-      return ret;
-    } 
-  }
-
-  public int m_nStackSize {
-    set {
-      NWNXLibPINVOKE.CVirtualMachineScript_m_nStackSize_set(swigCPtr, value);
-    } 
-    get {
-      int retVal = NWNXLibPINVOKE.CVirtualMachineScript_m_nStackSize_get(swigCPtr);
-      return retVal;
-    }
-
-  }
-
-  public int m_nInstructPtr {
-    set {
-      NWNXLibPINVOKE.CVirtualMachineScript_m_nInstructPtr_set(swigCPtr, value);
-    } 
-    get {
-      int retVal = NWNXLibPINVOKE.CVirtualMachineScript_m_nInstructPtr_get(swigCPtr);
-      return retVal;
-    }
-
-  }
-
-  public int m_nSecondaryInstructPtr {
-    set {
-      NWNXLibPINVOKE.CVirtualMachineScript_m_nSecondaryInstructPtr_set(swigCPtr, value);
-    } 
-    get {
-      int retVal = NWNXLibPINVOKE.CVirtualMachineScript_m_nSecondaryInstructPtr_get(swigCPtr);
-      return retVal;
-    }
-
-  }
-
-  public CExoString m_sScriptName {
-    set {
-      NWNXLibPINVOKE.CVirtualMachineScript_m_sScriptName_set(swigCPtr, CExoString.getCPtr(value));
-    } 
-    get {
-      global::System.IntPtr cPtr = NWNXLibPINVOKE.CVirtualMachineScript_m_sScriptName_get(swigCPtr);
-      CExoString ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoString(cPtr, false);
-      return ret;
-    } 
-  }
-
-  public DataBlock m_pCode {
-    set {
-      NWNXLibPINVOKE.CVirtualMachineScript_m_pCode_set(swigCPtr, DataBlock.getCPtr(value));
-      if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-    } 
-    get {
-      global::System.IntPtr cPtr = NWNXLibPINVOKE.CVirtualMachineScript_m_pCode_get(swigCPtr);
-      DataBlock ret = (cPtr == global::System.IntPtr.Zero) ? null : new DataBlock(cPtr, true);
-      if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-      return ret;
-    } 
-  }
-
-  public DataBlock m_pNDB {
-    set {
-      NWNXLibPINVOKE.CVirtualMachineScript_m_pNDB_set(swigCPtr, DataBlock.getCPtr(value));
-      if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-    } 
-    get {
-      global::System.IntPtr cPtr = NWNXLibPINVOKE.CVirtualMachineScript_m_pNDB_get(swigCPtr);
-      DataBlock ret = (cPtr == global::System.IntPtr.Zero) ? null : new DataBlock(cPtr, true);
-      if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-      return ret;
-    } 
-  }
-
-  public int m_nScriptEventID {
-    set {
-      NWNXLibPINVOKE.CVirtualMachineScript_m_nScriptEventID_set(swigCPtr, value);
-    } 
-    get {
-      int retVal = NWNXLibPINVOKE.CVirtualMachineScript_m_nScriptEventID_get(swigCPtr);
-      return retVal;
-    }
-
-  }
-
   public unsafe class JmpData : global::System.IDisposable {
     private global::System.Runtime.InteropServices.HandleRef swigCPtr;
     protected bool swigCMemOwn;
@@ -426,6 +334,98 @@ public unsafe class CVirtualMachineScript : global::System.IDisposable {
     public JmpData() : this(NWNXLibPINVOKE.new_CVirtualMachineScript_JmpData(), true) {
     }
   
+  }
+
+  public CVirtualMachineStack m_pStack {
+    set {
+      NWNXLibPINVOKE.CVirtualMachineScript_m_pStack_set(swigCPtr, CVirtualMachineStack.getCPtr(value));
+    } 
+    get {
+      global::System.IntPtr cPtr = NWNXLibPINVOKE.CVirtualMachineScript_m_pStack_get(swigCPtr);
+      CVirtualMachineStack ret = (cPtr == global::System.IntPtr.Zero) ? null : new CVirtualMachineStack(cPtr, false);
+      return ret;
+    } 
+  }
+
+  public int m_nStackSize {
+    set {
+      NWNXLibPINVOKE.CVirtualMachineScript_m_nStackSize_set(swigCPtr, value);
+    } 
+    get {
+      int retVal = NWNXLibPINVOKE.CVirtualMachineScript_m_nStackSize_get(swigCPtr);
+      return retVal;
+    }
+
+  }
+
+  public int m_nInstructPtr {
+    set {
+      NWNXLibPINVOKE.CVirtualMachineScript_m_nInstructPtr_set(swigCPtr, value);
+    } 
+    get {
+      int retVal = NWNXLibPINVOKE.CVirtualMachineScript_m_nInstructPtr_get(swigCPtr);
+      return retVal;
+    }
+
+  }
+
+  public int m_nSecondaryInstructPtr {
+    set {
+      NWNXLibPINVOKE.CVirtualMachineScript_m_nSecondaryInstructPtr_set(swigCPtr, value);
+    } 
+    get {
+      int retVal = NWNXLibPINVOKE.CVirtualMachineScript_m_nSecondaryInstructPtr_get(swigCPtr);
+      return retVal;
+    }
+
+  }
+
+  public CExoString m_sScriptName {
+    set {
+      NWNXLibPINVOKE.CVirtualMachineScript_m_sScriptName_set(swigCPtr, CExoString.getCPtr(value));
+    } 
+    get {
+      global::System.IntPtr cPtr = NWNXLibPINVOKE.CVirtualMachineScript_m_sScriptName_get(swigCPtr);
+      CExoString ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoString(cPtr, false);
+      return ret;
+    } 
+  }
+
+  public DataBlock m_pCode {
+    set {
+      NWNXLibPINVOKE.CVirtualMachineScript_m_pCode_set(swigCPtr, DataBlock.getCPtr(value));
+      if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    } 
+    get {
+      global::System.IntPtr cPtr = NWNXLibPINVOKE.CVirtualMachineScript_m_pCode_get(swigCPtr);
+      DataBlock ret = (cPtr == global::System.IntPtr.Zero) ? null : new DataBlock(cPtr, true);
+      if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+      return ret;
+    } 
+  }
+
+  public DataBlock m_pNDB {
+    set {
+      NWNXLibPINVOKE.CVirtualMachineScript_m_pNDB_set(swigCPtr, DataBlock.getCPtr(value));
+      if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    } 
+    get {
+      global::System.IntPtr cPtr = NWNXLibPINVOKE.CVirtualMachineScript_m_pNDB_get(swigCPtr);
+      DataBlock ret = (cPtr == global::System.IntPtr.Zero) ? null : new DataBlock(cPtr, true);
+      if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+      return ret;
+    } 
+  }
+
+  public int m_nScriptEventID {
+    set {
+      NWNXLibPINVOKE.CVirtualMachineScript_m_nScriptEventID_set(swigCPtr, value);
+    } 
+    get {
+      int retVal = NWNXLibPINVOKE.CVirtualMachineScript_m_nScriptEventID_get(swigCPtr);
+      return retVal;
+    }
+
   }
 
   public SWIGTYPE_p_std__unordered_mapT_std__string_CVirtualMachineScript__JmpData_t m_cLongJmpData {

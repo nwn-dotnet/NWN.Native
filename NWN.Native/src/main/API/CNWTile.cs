@@ -244,6 +244,102 @@ public unsafe class CNWTile : global::System.IDisposable {
 
   }
 
+  public static float TILE_WIDTH {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWTile_TILE_WIDTH_get();
+      return retVal;
+    }
+
+  }
+
+  public static float TILE_LENGTH {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWTile_TILE_LENGTH_get();
+      return retVal;
+    }
+
+  }
+
+  public static int TRIADJ_UNKNOWN {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWTile_TRIADJ_UNKNOWN_get();
+      return retVal;
+    }
+
+  }
+
+  public static int TRIADJ_TILE_END {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWTile_TRIADJ_TILE_END_get();
+      return retVal;
+    }
+
+  }
+
+  public static int TRIADJ_NO_EDGE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWTile_TRIADJ_NO_EDGE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int MAX_TILE_EXITS {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWTile_MAX_TILE_EXITS_get();
+      return retVal;
+    }
+
+  }
+
+  public static int GOAL_TILE_EXIT {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWTile_GOAL_TILE_EXIT_get();
+      return retVal;
+    }
+
+  }
+
+  public static int UNKNOWN_TILE_EXIT {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWTile_UNKNOWN_TILE_EXIT_get();
+      return retVal;
+    }
+
+  }
+
+  public static int TIMEUNIT_NODE_EXPANSION {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWTile_TIMEUNIT_NODE_EXPANSION_get();
+      return retVal;
+    }
+
+  }
+
+  public static int TIMEUNIT_NODE_ALTERNATIVE_GENERATION {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWTile_TIMEUNIT_NODE_ALTERNATIVE_GENERATION_get();
+      return retVal;
+    }
+
+  }
+
+  public static float INTRATILE_ESTIMATE_INCREMENT {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWTile_INTRATILE_ESTIMATE_INCREMENT_get();
+      return retVal;
+    }
+
+  }
+
+  public static float INTRATILE_ESTIMATE_MULTIPLIER {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWTile_INTRATILE_ESTIMATE_MULTIPLIER_get();
+      return retVal;
+    }
+
+  }
+
   public CNWTile() : this(NWNXLibPINVOKE.new_CNWTile(), true) {
   }
 

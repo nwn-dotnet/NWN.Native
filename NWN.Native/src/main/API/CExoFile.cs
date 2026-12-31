@@ -188,6 +188,11 @@ public unsafe class CExoFile : global::System.IDisposable {
     return retVal;
   }
 
+  public static int ReadStringLineFromBuffer(byte** pInput, uint* nInputSize, byte* pchBuffer, uint nBufferSize) {
+    int retVal = NWNXLibPINVOKE.CExoFile_ReadStringLineFromBuffer((global::System.IntPtr)pInput, nInputSize, pchBuffer, nBufferSize);
+    return retVal;
+  }
+
   public int IsMMapped() {
     int retVal = NWNXLibPINVOKE.CExoFile_IsMMapped(swigCPtr);
     return retVal;
@@ -198,9 +203,20 @@ public unsafe class CExoFile : global::System.IDisposable {
     return retVal;
   }
 
-  public void* GetFileHandle() {
-    global::System.IntPtr retVal = NWNXLibPINVOKE.CExoFile_GetFileHandle(swigCPtr);
-    return (void*)retVal;
+  public SWIGTYPE_p_FILE GetFileHandle() {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoFile_GetFileHandle(swigCPtr);
+    SWIGTYPE_p_FILE ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_FILE(cPtr, false);
+    return ret;
+  }
+
+  public CExoString GetFileName() {
+    CExoString ret = new CExoString(NWNXLibPINVOKE.CExoFile_GetFileName(swigCPtr), false);
+    return ret;
+  }
+
+  public CExoString GetAliasedFileName() {
+    CExoString ret = new CExoString(NWNXLibPINVOKE.CExoFile_GetAliasedFileName(swigCPtr), false);
+    return ret;
   }
 
   public void _Destructor() {

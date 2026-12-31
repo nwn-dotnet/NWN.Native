@@ -640,7 +640,52 @@ public unsafe class CNWArea : global::System.IDisposable {
 
   }
 
-  public CNWArea() : this(NWNXLibPINVOKE.new_CNWArea(), true) {
+  public static int MAX_INTER_TILE_SUCCESSORS {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWArea_MAX_INTER_TILE_SUCCESSORS_get();
+      return retVal;
+    }
+
+  }
+
+  public static float TILE_SIZE {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWArea_TILE_SIZE_get();
+      return retVal;
+    }
+
+  }
+
+  public static float MAX_TILE_EPSILON {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWArea_MAX_TILE_EPSILON_get();
+      return retVal;
+    }
+
+  }
+
+  public static float MIN_TILE_EPSILON {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWArea_MIN_TILE_EPSILON_get();
+      return retVal;
+    }
+
+  }
+
+  public static float EPSILON {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWArea_EPSILON_get();
+      return retVal;
+    }
+
+  }
+
+  public static float SPLINE_COSINE_LIMIT {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWArea_SPLINE_COSINE_LIMIT_get();
+      return retVal;
+    }
+
   }
 
   public int AddStaticObject(uint oidObject, Vector vOrientation, Vector vPosition, int nVertices, Vector pvVertices, int nTriangles, int* pnTriangles) {

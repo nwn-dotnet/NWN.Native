@@ -80,6 +80,9 @@ public unsafe class CResIFO : CResGFF {
     return !Equals(left, right);
   }
 
+  public CResIFO() : this(NWNXLibPINVOKE.new_CResIFO(), true) {
+  }
+
 }
 
 }

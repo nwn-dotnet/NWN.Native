@@ -135,15 +135,14 @@ public unsafe class CNWSSoundObject : CNWSObject {
 
   }
 
-  public int m_Time {
+  public CNWSSoundObjectTimeOfDay m_Time {
     set {
-      NWNXLibPINVOKE.CNWSSoundObject_m_Time_set(swigCPtr, value);
+      NWNXLibPINVOKE.CNWSSoundObject_m_Time_set(swigCPtr, (int)value);
     } 
     get {
-      int retVal = NWNXLibPINVOKE.CNWSSoundObject_m_Time_get(swigCPtr);
-      return retVal;
-    }
-
+      CNWSSoundObjectTimeOfDay ret = (CNWSSoundObjectTimeOfDay)NWNXLibPINVOKE.CNWSSoundObject_m_Time_get(swigCPtr);
+      return ret;
+    } 
   }
 
   public float m_nPitchVariation {
@@ -354,6 +353,14 @@ public unsafe class CNWSSoundObject : CNWSObject {
   public CExoArrayListUInt32 GetPeopleInSoundRange() {
     CExoArrayListUInt32 ret = new CExoArrayListUInt32(NWNXLibPINVOKE.CNWSSoundObject_GetPeopleInSoundRange(swigCPtr), true);
     return ret;
+  }
+
+  public void SendToAllPlayersInArea() {
+    NWNXLibPINVOKE.CNWSSoundObject_SendToAllPlayersInArea(swigCPtr);
+  }
+
+  public void DestroyForAllPlayersInArea() {
+    NWNXLibPINVOKE.CNWSSoundObject_DestroyForAllPlayersInArea(swigCPtr);
   }
 
   public new void _Destructor() {

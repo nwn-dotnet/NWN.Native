@@ -206,13 +206,13 @@ public unsafe class CNWSArea : CNWArea, ICGameObject {
     } 
   }
 
-  public NWAREAHEADER m_pHeader {
+  public NWAreaHeader_st m_pHeader {
     set {
-      NWNXLibPINVOKE.CNWSArea_m_pHeader_set(swigCPtr, NWAREAHEADER.getCPtr(value));
+      NWNXLibPINVOKE.CNWSArea_m_pHeader_set(swigCPtr, NWAreaHeader_st.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSArea_m_pHeader_get(swigCPtr);
-      NWAREAHEADER ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWAREAHEADER(cPtr, false);
+      NWAreaHeader_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWAreaHeader_st(cPtr, false);
       return ret;
     } 
   }
@@ -560,9 +560,6 @@ public unsafe class CNWSArea : CNWArea, ICGameObject {
   }
 
   public CNWSScriptVarTable m_ScriptVars {
-    set {
-      NWNXLibPINVOKE.CNWSArea_m_ScriptVars_set(swigCPtr, CNWSScriptVarTable.getCPtr(value));
-    } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSArea_m_ScriptVars_get(swigCPtr);
       CNWSScriptVarTable ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNWSScriptVarTable(cPtr, false);
@@ -747,14 +744,67 @@ public unsafe class CNWSArea : CNWArea, ICGameObject {
   }
 
   public CNWSUUID m_pUUID {
-    set {
-      NWNXLibPINVOKE.CNWSArea_m_pUUID_set(swigCPtr, CNWSUUID.getCPtr(value));
-    } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSArea_m_pUUID_get(swigCPtr);
       CNWSUUID ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNWSUUID(cPtr, false);
       return ret;
     } 
+  }
+
+  public static int MAX_X_TILES {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSArea_MAX_X_TILES_get();
+      return retVal;
+    }
+
+  }
+
+  public static int MAX_Y_TILES {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSArea_MAX_Y_TILES_get();
+      return retVal;
+    }
+
+  }
+
+  public static float MAX_OBJECT_VISIBLE_DISTANCE {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWSArea_MAX_OBJECT_VISIBLE_DISTANCE_get();
+      return retVal;
+    }
+
+  }
+
+  public static float MAX_OBJECT_CHATTALK_DISTANCE {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWSArea_MAX_OBJECT_CHATTALK_DISTANCE_get();
+      return retVal;
+    }
+
+  }
+
+  public static float MAX_OBJECT_CHATWHISPER_DISTANCE {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWSArea_MAX_OBJECT_CHATWHISPER_DISTANCE_get();
+      return retVal;
+    }
+
+  }
+
+  public static float MAX_OBJECT_CONVERSATION_DISTANCE {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWSArea_MAX_OBJECT_CONVERSATION_DISTANCE_get();
+      return retVal;
+    }
+
+  }
+
+  public static float MAX_OBJECT_BARTER_DISTANCE {
+    get {
+      float retVal = NWNXLibPINVOKE.CNWSArea_MAX_OBJECT_BARTER_DISTANCE_get();
+      return retVal;
+    }
+
   }
 
   public CNWSArea(CResRef cResRef, int bSetAutoRequest, uint oidId) : this(NWNXLibPINVOKE.new_CNWSArea__SWIG_0(CResRef.getCPtr(cResRef), bSetAutoRequest, oidId), true) {
@@ -1204,6 +1254,25 @@ public unsafe class CNWSArea : CNWArea, ICGameObject {
     NWNXLibPINVOKE.CNWSArea_SetCurrentWeather(swigCPtr, nWeatherType, bWeatherStarted);
   }
 
+  public void SetAreaLightColor(uint nType, uint nColor) {
+    NWNXLibPINVOKE.CNWSArea_SetAreaLightColor(swigCPtr, nType, nColor);
+  }
+
+  public uint GetAreaLightColor(uint nType) {
+    uint retVal = NWNXLibPINVOKE.CNWSArea_GetAreaLightColor(swigCPtr, nType);
+    return retVal;
+  }
+
+  public void SetAreaLightDirection(uint nType, Vector vDirection) {
+    NWNXLibPINVOKE.CNWSArea_SetAreaLightDirection(swigCPtr, nType, Vector.getCPtr(vDirection));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public Vector GetAreaLightDirection(uint nType) {
+    Vector ret = new Vector(NWNXLibPINVOKE.CNWSArea_GetAreaLightDirection(swigCPtr, nType), true);
+    return ret;
+  }
+
   public int RunEventScript(int nScript, CExoString psOverrideScriptName) {
     int retVal = NWNXLibPINVOKE.CNWSArea_RunEventScript__SWIG_0(swigCPtr, nScript, CExoString.getCPtr(psOverrideScriptName));
     return retVal;
@@ -1212,6 +1281,39 @@ public unsafe class CNWSArea : CNWArea, ICGameObject {
   public int RunEventScript(int nScript) {
     int retVal = NWNXLibPINVOKE.CNWSArea_RunEventScript__SWIG_1(swigCPtr, nScript);
     return retVal;
+  }
+
+  public int SetTile(CNWSTile pTile, int nTileID, int nOrientation, int nHeight) {
+    int retVal = NWNXLibPINVOKE.CNWSArea_SetTile(swigCPtr, CNWSTile.getCPtr(pTile), nTileID, nOrientation, nHeight);
+    return retVal;
+  }
+
+  public int SetTileset(CResRef sTileset) {
+    int retVal = NWNXLibPINVOKE.CNWSArea_SetTileset(swigCPtr, CResRef.getCPtr(sTileset));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public void AddGrassOverride(int nMaterialId, CExoString sTexture, float fDensity, float fHeight, Vector vAmbient, Vector vDiffuse) {
+    NWNXLibPINVOKE.CNWSArea_AddGrassOverride(swigCPtr, nMaterialId, CExoString.getCPtr(sTexture), fDensity, fHeight, Vector.getCPtr(vAmbient), Vector.getCPtr(vDiffuse));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public void RemoveGrassOverride(int nMaterialId) {
+    NWNXLibPINVOKE.CNWSArea_RemoveGrassOverride(swigCPtr, nMaterialId);
+  }
+
+  public int GetHasGrassOverrideForMaterial(int nMaterialId) {
+    int retVal = NWNXLibPINVOKE.CNWSArea_GetHasGrassOverrideForMaterial(swigCPtr, nMaterialId);
+    return retVal;
+  }
+
+  public void SaveGrassOverrides(CResGFF pRes, CResStruct pStruct) {
+    NWNXLibPINVOKE.CNWSArea_SaveGrassOverrides(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
+  }
+
+  public void LoadGrassOverrides(CResGFF pRes, CResStruct pStruct) {
+    NWNXLibPINVOKE.CNWSArea_LoadGrassOverrides(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
   }
 
   public int LoadAreaHeader(CResStruct pStruct) {
@@ -1379,6 +1481,134 @@ public unsafe class CNWSArea : CNWArea, ICGameObject {
     get {
         global::System.IntPtr retVal = NWNXLibPINVOKE.CNWSArea_m_pNwnxData_get(swigCPtr);
         return (void*)retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_GUI {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSArea_OBJECT_TYPE_GUI_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_TILE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSArea_OBJECT_TYPE_TILE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_MODULE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSArea_OBJECT_TYPE_MODULE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_AREA {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSArea_OBJECT_TYPE_AREA_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_CREATURE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSArea_OBJECT_TYPE_CREATURE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_ITEM {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSArea_OBJECT_TYPE_ITEM_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_TRIGGER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSArea_OBJECT_TYPE_TRIGGER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_PROJECTILE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSArea_OBJECT_TYPE_PROJECTILE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_PLACEABLE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSArea_OBJECT_TYPE_PLACEABLE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_DOOR {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSArea_OBJECT_TYPE_DOOR_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_AREAOFEFFECTOBJECT {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSArea_OBJECT_TYPE_AREAOFEFFECTOBJECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_WAYPOINT {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSArea_OBJECT_TYPE_WAYPOINT_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_ENCOUNTER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSArea_OBJECT_TYPE_ENCOUNTER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_STORE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSArea_OBJECT_TYPE_STORE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_PORTAL {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSArea_OBJECT_TYPE_PORTAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OBJECT_TYPE_SOUND {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWSArea_OBJECT_TYPE_SOUND_get();
+      return retVal;
     }
 
   }

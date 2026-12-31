@@ -90,11 +90,6 @@ public unsafe class CScriptCompiler : global::System.IDisposable {
     return !Equals(left, right);
   }
 
-  public static CScriptCompilerAPI MakeDefaultAPI() {
-    CScriptCompilerAPI ret = new CScriptCompilerAPI(NWNXLibPINVOKE.CScriptCompiler_MakeDefaultAPI(), true);
-    return ret;
-  }
-
   public CScriptCompilerAPI m_cAPI {
     set {
       NWNXLibPINVOKE.CScriptCompiler_m_cAPI_set(swigCPtr, CScriptCompilerAPI.getCPtr(value));
@@ -1624,6 +1619,11 @@ public unsafe class CScriptCompiler : global::System.IDisposable {
 
   }
 
+  public static CScriptCompilerAPI MakeDefaultAPI() {
+    CScriptCompilerAPI ret = new CScriptCompilerAPI(NWNXLibPINVOKE.CScriptCompiler_MakeDefaultAPI(), true);
+    return ret;
+  }
+
   public CScriptCompiler(ushort nSource, ushort nCompiled, ushort nDebug, CScriptCompilerAPI api) : this(NWNXLibPINVOKE.new_CScriptCompiler__SWIG_0(nSource, nCompiled, nDebug, CScriptCompilerAPI.getCPtr(api)), true) {
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
   }
@@ -1643,6 +1643,10 @@ public unsafe class CScriptCompiler : global::System.IDisposable {
 
   public void SetGenerateDebuggerOutput(int nValue) {
     NWNXLibPINVOKE.CScriptCompiler_SetGenerateDebuggerOutput(swigCPtr, nValue);
+  }
+
+  public void SetOptimizationFlags(uint nFlags) {
+    NWNXLibPINVOKE.CScriptCompiler_SetOptimizationFlags(swigCPtr, nFlags);
   }
 
   public void SetAutomaticCleanUpAfterCompiles(int bValue) {
@@ -1686,6 +1690,18 @@ public unsafe class CScriptCompiler : global::System.IDisposable {
 
   public void ClearCompiledScriptCode() {
     NWNXLibPINVOKE.CScriptCompiler_ClearCompiledScriptCode(swigCPtr);
+  }
+
+  public int WriteFinalCodeToFile(CExoString sFileName) {
+    int retVal = NWNXLibPINVOKE.CScriptCompiler_WriteFinalCodeToFile(swigCPtr, CExoString.getCPtr(sFileName));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public int WriteDebuggerOutputToFile(CExoString sFileName) {
+    int retVal = NWNXLibPINVOKE.CScriptCompiler_WriteDebuggerOutputToFile(swigCPtr, CExoString.getCPtr(sFileName));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
   }
 
   public void Initialize() {
@@ -1992,13 +2008,13 @@ public unsafe class CScriptCompiler : global::System.IDisposable {
     NWNXLibPINVOKE.CScriptCompiler_WriteByteSwap32(swigCPtr, buffer, value);
   }
 
-  public int ReadByteSwap32(byte* buffer) {
-    int retVal = NWNXLibPINVOKE.CScriptCompiler_ReadByteSwap32(swigCPtr, buffer);
+  public short ReadByteSwap16(byte* buffer) {
+    short retVal = NWNXLibPINVOKE.CScriptCompiler_ReadByteSwap16(swigCPtr, buffer);
     return retVal;
   }
 
-  public short ReadByteSwap16(byte* buffer) {
-    short retVal = NWNXLibPINVOKE.CScriptCompiler_ReadByteSwap16(swigCPtr, buffer);
+  public int ReadByteSwap32(byte* buffer) {
+    int retVal = NWNXLibPINVOKE.CScriptCompiler_ReadByteSwap32(swigCPtr, buffer);
     return retVal;
   }
 
@@ -2064,22 +2080,10 @@ public unsafe class CScriptCompiler : global::System.IDisposable {
     return retVal;
   }
 
-  public int WriteFinalCodeToFile(CExoString sFileName) {
-    int retVal = NWNXLibPINVOKE.CScriptCompiler_WriteFinalCodeToFile(swigCPtr, CExoString.getCPtr(sFileName));
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-    return retVal;
-  }
-
   public CExoString GenerateDebuggerTypeAbbreviation(int nType, CExoString sStructureName) {
     CExoString ret = new CExoString(NWNXLibPINVOKE.CScriptCompiler_GenerateDebuggerTypeAbbreviation(swigCPtr, nType, CExoString.getCPtr(sStructureName)), true);
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return ret;
-  }
-
-  public int WriteDebuggerOutputToFile(CExoString sFileName) {
-    int retVal = NWNXLibPINVOKE.CScriptCompiler_WriteDebuggerOutputToFile(swigCPtr, CExoString.getCPtr(sFileName));
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-    return retVal;
   }
 
   public uint HashManagerAdd(uint nType, uint nTypeIndice) {
@@ -2290,15 +2294,6 @@ public unsafe class CScriptCompiler : global::System.IDisposable {
 
   public int WriteResolvedOutput() {
     int retVal = NWNXLibPINVOKE.CScriptCompiler_WriteResolvedOutput(swigCPtr);
-    return retVal;
-  }
-
-  public void SetOptimizationFlags(uint nFlags) {
-    NWNXLibPINVOKE.CScriptCompiler_SetOptimizationFlags(swigCPtr, nFlags);
-  }
-
-  public uint GetOptimizationFlags() {
-    uint retVal = NWNXLibPINVOKE.CScriptCompiler_GetOptimizationFlags(swigCPtr);
     return retVal;
   }
 

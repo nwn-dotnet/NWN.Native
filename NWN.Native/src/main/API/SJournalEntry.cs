@@ -214,6 +214,13 @@ public unsafe class SJournalEntry : global::System.IDisposable {
   public SJournalEntry() : this(NWNXLibPINVOKE.new_SJournalEntry(), true) {
   }
 
+  public SJournalEntry _OpAssign(SJournalEntry sIn) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.SJournalEntry__OpAssign(swigCPtr, SJournalEntry.getCPtr(sIn));
+    SJournalEntry ret = (cPtr == global::System.IntPtr.Zero) ? null : new SJournalEntry(cPtr, false);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
 }
 
 }

@@ -706,6 +706,17 @@ public unsafe class CNWTileSurfaceMesh : global::System.IDisposable {
     } 
   }
 
+  public static long m_nLOSMaterials {
+    set {
+      NWNXLibPINVOKE.CNWTileSurfaceMesh_m_nLOSMaterials_set(value);
+    } 
+    get {
+      long retVal = NWNXLibPINVOKE.CNWTileSurfaceMesh_m_nLOSMaterials_get();
+      return retVal;
+    }
+
+  }
+
   public CNWTileSurfaceMesh() : this(NWNXLibPINVOKE.new_CNWTileSurfaceMesh(), true) {
   }
 
@@ -964,6 +975,11 @@ public unsafe class CNWTileSurfaceMesh : global::System.IDisposable {
 
   public int TestLineForWalkableOnTile(float fSourceX, float fSourceY, float fTargetX, float fTargetY, float* fClipMinZ, float* fClipMaxZ, CPathfindInformation pPathfindInfo, CNWTile pTile) {
     int retVal = NWNXLibPINVOKE.CNWTileSurfaceMesh_TestLineForWalkableOnTile__SWIG_1(swigCPtr, fSourceX, fSourceY, fTargetX, fTargetY, fClipMinZ, fClipMaxZ, CPathfindInformation.getCPtr(pPathfindInfo), CNWTile.getCPtr(pTile));
+    return retVal;
+  }
+
+  public static long GetLOSMaterials() {
+    long retVal = NWNXLibPINVOKE.CNWTileSurfaceMesh_GetLOSMaterials();
     return retVal;
   }
 

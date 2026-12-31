@@ -145,13 +145,13 @@ public unsafe class CExoBase : global::System.IDisposable {
     } 
   }
 
-  public SWIGTYPE_p_CExoIdentity m_pcExoIdentity {
+  public CExoIdentity m_pcExoIdentity {
     set {
-      NWNXLibPINVOKE.CExoBase_m_pcExoIdentity_set(swigCPtr, SWIGTYPE_p_CExoIdentity.getCPtr(value));
+      NWNXLibPINVOKE.CExoBase_m_pcExoIdentity_set(swigCPtr, CExoIdentity.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoBase_m_pcExoIdentity_get(swigCPtr);
-      SWIGTYPE_p_CExoIdentity ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_CExoIdentity(cPtr, false);
+      CExoIdentity ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoIdentity(cPtr, false);
       return ret;
     } 
   }

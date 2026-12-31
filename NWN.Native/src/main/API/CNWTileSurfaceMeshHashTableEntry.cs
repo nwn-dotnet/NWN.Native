@@ -134,6 +134,22 @@ public unsafe class CNWTileSurfaceMeshHashTableEntry : global::System.IDisposabl
 
   }
 
+  public static int HASH_TABLE_SIZE {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWTileSurfaceMeshHashTableEntry_HASH_TABLE_SIZE_get();
+      return retVal;
+    }
+
+  }
+
+  public static int HASH_TABLE_MASK {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWTileSurfaceMeshHashTableEntry_HASH_TABLE_MASK_get();
+      return retVal;
+    }
+
+  }
+
   public CNWTileSurfaceMeshHashTableEntry() : this(NWNXLibPINVOKE.new_CNWTileSurfaceMeshHashTableEntry(), true) {
   }
 

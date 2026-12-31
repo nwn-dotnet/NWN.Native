@@ -101,7 +101,20 @@ public unsafe class ObjectVisualTransformData : global::System.IDisposable {
     } 
   }
 
+  public static ObjectVisualTransformData s_IdentityVisualTransformData {
+    get {
+      global::System.IntPtr cPtr = NWNXLibPINVOKE.ObjectVisualTransformData_s_IdentityVisualTransformData_get();
+      ObjectVisualTransformData ret = (cPtr == global::System.IntPtr.Zero) ? null : new ObjectVisualTransformData(cPtr, false);
+      return ret;
+    } 
+  }
+
   public ObjectVisualTransformData() : this(NWNXLibPINVOKE.new_ObjectVisualTransformData(), true) {
+  }
+
+  public static void Write(CNWSPlayer arg0, CNWMessage arg1, ObjectVisualTransformData arg2) {
+    NWNXLibPINVOKE.ObjectVisualTransformData_Write(CNWSPlayer.getCPtr(arg0), CNWMessage.getCPtr(arg1), ObjectVisualTransformData.getCPtr(arg2));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
   }
 
   public bool Clear() {

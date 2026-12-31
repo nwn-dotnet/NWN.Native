@@ -189,17 +189,6 @@ public unsafe class CAppManager : global::System.IDisposable {
 
   }
 
-  public int m_bLogModelErrors {
-    set {
-      NWNXLibPINVOKE.CAppManager_m_bLogModelErrors_set(swigCPtr, value);
-    } 
-    get {
-      int retVal = NWNXLibPINVOKE.CAppManager_m_bLogModelErrors_get(swigCPtr);
-      return retVal;
-    }
-
-  }
-
   public CAppManager() : this(NWNXLibPINVOKE.new_CAppManager(), true) {
   }
 
@@ -275,6 +264,11 @@ public unsafe class CAppManager : global::System.IDisposable {
 
   public CExoString GetAdvancedVersionString() {
     CExoString ret = new CExoString(NWNXLibPINVOKE.CAppManager_GetAdvancedVersionString(swigCPtr), true);
+    return ret;
+  }
+
+  public CExoString GetCurrentServerAdvancedVersionString() {
+    CExoString ret = new CExoString(NWNXLibPINVOKE.CAppManager_GetCurrentServerAdvancedVersionString(swigCPtr), true);
     return ret;
   }
 

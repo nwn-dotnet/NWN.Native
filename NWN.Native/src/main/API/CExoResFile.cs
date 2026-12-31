@@ -90,24 +90,24 @@ public unsafe class CExoResFile : CExoPackedFile {
     } 
   }
 
-  public BIFFFILE_HEADER m_pBiffHeader {
+  public BiffFileHeader_st m_pBiffHeader {
     set {
-      NWNXLibPINVOKE.CExoResFile_m_pBiffHeader_set(swigCPtr, BIFFFILE_HEADER.getCPtr(value));
+      NWNXLibPINVOKE.CExoResFile_m_pBiffHeader_set(swigCPtr, BiffFileHeader_st.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoResFile_m_pBiffHeader_get(swigCPtr);
-      BIFFFILE_HEADER ret = (cPtr == global::System.IntPtr.Zero) ? null : new BIFFFILE_HEADER(cPtr, false);
+      BiffFileHeader_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new BiffFileHeader_st(cPtr, false);
       return ret;
     } 
   }
 
-  public BIFFFILE_VARRESENTRY_E1 m_pBiffVarResEntry {
+  public BiffFileVarResEntryE1_st m_pBiffVarResEntry {
     set {
-      NWNXLibPINVOKE.CExoResFile_m_pBiffVarResEntry_set(swigCPtr, BIFFFILE_VARRESENTRY_E1.getCPtr(value));
+      NWNXLibPINVOKE.CExoResFile_m_pBiffVarResEntry_set(swigCPtr, BiffFileVarResEntryE1_st.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoResFile_m_pBiffVarResEntry_get(swigCPtr);
-      BIFFFILE_VARRESENTRY_E1 ret = (cPtr == global::System.IntPtr.Zero) ? null : new BIFFFILE_VARRESENTRY_E1(cPtr, false);
+      BiffFileVarResEntryE1_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new BiffFileVarResEntryE1_st(cPtr, false);
       return ret;
     } 
   }

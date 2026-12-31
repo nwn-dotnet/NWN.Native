@@ -102,6 +102,25 @@ public unsafe class CTlkFile : CExoFile {
     } 
   }
 
+  public static uint TLK_FILE_TYPE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CTlkFile_TLK_FILE_TYPE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte* TLK_FILE_VERSION {
+    set {
+      NWNXLibPINVOKE.CTlkFile_TLK_FILE_VERSION_set(value);
+    } 
+    get {
+      byte* retVal = NWNXLibPINVOKE.CTlkFile_TLK_FILE_VERSION_get();
+      return retVal;
+    }
+
+  }
+
   public CTlkFile(CExoString sFileName) : this(NWNXLibPINVOKE.new_CTlkFile__SWIG_0(CExoString.getCPtr(sFileName)), true) {
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
   }

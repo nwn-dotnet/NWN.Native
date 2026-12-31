@@ -90,9 +90,6 @@ public unsafe class CUUID : global::System.IDisposable {
     return !Equals(left, right);
   }
 
-  public CUUID() : this(NWNXLibPINVOKE.new_CUUID(), true) {
-  }
-
   public ulong ab {
     set {
       NWNXLibPINVOKE.CUUID_ab_set(swigCPtr, value);
@@ -113,6 +110,9 @@ public unsafe class CUUID : global::System.IDisposable {
       return retVal;
     }
 
+  }
+
+  public CUUID() : this(NWNXLibPINVOKE.new_CUUID(), true) {
   }
 
   public bool empty() {

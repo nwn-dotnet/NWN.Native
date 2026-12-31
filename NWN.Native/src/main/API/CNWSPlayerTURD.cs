@@ -242,6 +242,16 @@ public unsafe class CNWSPlayerTURD : CNWSObject {
     return retVal;
   }
 
+  public override CExoLocString GetFirstName() {
+    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSPlayerTURD_GetFirstName(swigCPtr), false);
+    return ret;
+  }
+
+  public override CExoLocString GetLastName() {
+    CExoLocString ret = new CExoLocString(NWNXLibPINVOKE.CNWSPlayerTURD_GetLastName(swigCPtr), false);
+    return ret;
+  }
+
   public void SetReputation(CExoArrayListInt32 pRep) {
     NWNXLibPINVOKE.CNWSPlayerTURD_SetReputation(swigCPtr, CExoArrayListInt32.getCPtr(pRep));
   }

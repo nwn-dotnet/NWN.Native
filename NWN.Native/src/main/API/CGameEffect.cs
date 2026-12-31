@@ -349,6 +349,89 @@ public unsafe class CGameEffect : global::System.IDisposable {
 
   }
 
+  public static ushort DURATION_TYPE_INSTANTANEOUS {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CGameEffect_DURATION_TYPE_INSTANTANEOUS_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort DURATION_TYPE_EQUIPPED {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CGameEffect_DURATION_TYPE_EQUIPPED_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort DURATION_TYPE_TEMPORARY {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CGameEffect_DURATION_TYPE_TEMPORARY_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort DURATION_TYPE_PERMANENT {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CGameEffect_DURATION_TYPE_PERMANENT_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort DURATION_TYPE_INNATE {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CGameEffect_DURATION_TYPE_INNATE_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort SUBTYPE_MAGICAL {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CGameEffect_SUBTYPE_MAGICAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort SUBTYPE_SUPERNATURAL {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CGameEffect_SUBTYPE_SUPERNATURAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort SUBTYPE_EXTRAORDINARY {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CGameEffect_SUBTYPE_EXTRAORDINARY_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort SUBTYPE_UNYIELDING {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CGameEffect_SUBTYPE_UNYIELDING_get();
+      return retVal;
+    }
+
+  }
+
+  public static ulong m_nNextID {
+    set {
+      NWNXLibPINVOKE.CGameEffect_m_nNextID_set(value);
+    } 
+    get {
+      ulong retVal = NWNXLibPINVOKE.CGameEffect_m_nNextID_get();
+      return retVal;
+    }
+
+  }
+
   public CGameEffect(int bCreateNewID) : this(NWNXLibPINVOKE.new_CGameEffect__SWIG_0(bCreateNewID), true) {
   }
 
@@ -365,6 +448,24 @@ public unsafe class CGameEffect : global::System.IDisposable {
     CGameEffect ret = new CGameEffect(NWNXLibPINVOKE.CGameEffect__OpAssign(swigCPtr, CGameEffect.getCPtr(effect)), false);
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return ret;
+  }
+
+  public ushort GetDurationType() {
+    ushort retVal = NWNXLibPINVOKE.CGameEffect_GetDurationType(swigCPtr);
+    return retVal;
+  }
+
+  public void SetDurationType(ushort nDurationType) {
+    NWNXLibPINVOKE.CGameEffect_SetDurationType(swigCPtr, nDurationType);
+  }
+
+  public ushort GetSubType() {
+    ushort retVal = NWNXLibPINVOKE.CGameEffect_GetSubType(swigCPtr);
+    return retVal;
+  }
+
+  public void SetSubType_Magical() {
+    NWNXLibPINVOKE.CGameEffect_SetSubType_Magical(swigCPtr);
   }
 
   public int GetScriptEffectType(int bAllTypes) {
@@ -487,60 +588,6 @@ public unsafe class CGameEffect : global::System.IDisposable {
 
   public void LoadGameEffect(CResGFF pRes, CResStruct pStruct) {
     NWNXLibPINVOKE.CGameEffect_LoadGameEffect(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
-  }
-
-  public ushort GetDurationType() {
-    ushort retVal = NWNXLibPINVOKE.CGameEffect_GetDurationType(swigCPtr);
-    return retVal;
-  }
-
-  public void SetDurationType(ushort nDurationType) {
-    NWNXLibPINVOKE.CGameEffect_SetDurationType(swigCPtr, nDurationType);
-  }
-
-  public ushort GetSubType() {
-    ushort retVal = NWNXLibPINVOKE.CGameEffect_GetSubType(swigCPtr);
-    return retVal;
-  }
-
-  public void SetSubType(ushort nType) {
-    NWNXLibPINVOKE.CGameEffect_SetSubType(swigCPtr, nType);
-  }
-
-  public int GetSubType_Magical() {
-    int retVal = NWNXLibPINVOKE.CGameEffect_GetSubType_Magical(swigCPtr);
-    return retVal;
-  }
-
-  public void SetSubType_Magical() {
-    NWNXLibPINVOKE.CGameEffect_SetSubType_Magical(swigCPtr);
-  }
-
-  public int GetSubType_Supernatural() {
-    int retVal = NWNXLibPINVOKE.CGameEffect_GetSubType_Supernatural(swigCPtr);
-    return retVal;
-  }
-
-  public void SetSubType_Supernatural() {
-    NWNXLibPINVOKE.CGameEffect_SetSubType_Supernatural(swigCPtr);
-  }
-
-  public int GetSubType_Extraordinary() {
-    int retVal = NWNXLibPINVOKE.CGameEffect_GetSubType_Extraordinary(swigCPtr);
-    return retVal;
-  }
-
-  public void SetSubType_Extraordinary() {
-    NWNXLibPINVOKE.CGameEffect_SetSubType_Extraordinary(swigCPtr);
-  }
-
-  public int GetSubType_Unyielding() {
-    int retVal = NWNXLibPINVOKE.CGameEffect_GetSubType_Unyielding(swigCPtr);
-    return retVal;
-  }
-
-  public void SetSubType_Unyielding() {
-    NWNXLibPINVOKE.CGameEffect_SetSubType_Unyielding(swigCPtr);
   }
 
   public void _Destructor() {

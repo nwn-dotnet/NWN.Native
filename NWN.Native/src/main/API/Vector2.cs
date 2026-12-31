@@ -115,7 +115,15 @@ public unsafe class Vector2 : global::System.IDisposable {
   public Vector2() : this(NWNXLibPINVOKE.new_Vector2__SWIG_0(), true) {
   }
 
-  public Vector2(float xx, float yy) : this(NWNXLibPINVOKE.new_Vector2__SWIG_1(xx, yy), true) {
+  public Vector2(float _x, float _y) : this(NWNXLibPINVOKE.new_Vector2__SWIG_1(_x, _y), true) {
+  }
+
+  public Vector2(Vector v) : this(NWNXLibPINVOKE.new_Vector2__SWIG_2(Vector.getCPtr(v)), true) {
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public void Normalize() {
+    NWNXLibPINVOKE.Vector2_Normalize(swigCPtr);
   }
 
 }

@@ -137,7 +137,22 @@ public unsafe class Vector4 : global::System.IDisposable {
   public Vector4() : this(NWNXLibPINVOKE.new_Vector4__SWIG_0(), true) {
   }
 
-  public Vector4(float xx, float yy, float zz, float ww) : this(NWNXLibPINVOKE.new_Vector4__SWIG_1(xx, yy, zz, ww), true) {
+  public Vector4(float _x, float _y, float _z, float _w) : this(NWNXLibPINVOKE.new_Vector4__SWIG_1(_x, _y, _z, _w), true) {
+  }
+
+  public Vector4(Vector v, float _w) : this(NWNXLibPINVOKE.new_Vector4__SWIG_2(Vector.getCPtr(v), _w), true) {
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public Vector4(Vector v) : this(NWNXLibPINVOKE.new_Vector4__SWIG_3(Vector.getCPtr(v)), true) {
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public Vector4(float* f) : this(NWNXLibPINVOKE.new_Vector4__SWIG_4(f), true) {
+  }
+
+  public void Normalize() {
+    NWNXLibPINVOKE.Vector4_Normalize(swigCPtr);
   }
 
 }

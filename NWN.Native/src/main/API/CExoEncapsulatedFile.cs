@@ -91,24 +91,24 @@ public unsafe class CExoEncapsulatedFile : CExoPackedFile {
     } 
   }
 
-  public ENCAPSULATED_HEADER m_pEncapsulatedHeader {
+  public EncapsulatedHeader_st m_pEncapsulatedHeader {
     set {
-      NWNXLibPINVOKE.CExoEncapsulatedFile_m_pEncapsulatedHeader_set(swigCPtr, ENCAPSULATED_HEADER.getCPtr(value));
+      NWNXLibPINVOKE.CExoEncapsulatedFile_m_pEncapsulatedHeader_set(swigCPtr, EncapsulatedHeader_st.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoEncapsulatedFile_m_pEncapsulatedHeader_get(swigCPtr);
-      ENCAPSULATED_HEADER ret = (cPtr == global::System.IntPtr.Zero) ? null : new ENCAPSULATED_HEADER(cPtr, false);
+      EncapsulatedHeader_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new EncapsulatedHeader_st(cPtr, false);
       return ret;
     } 
   }
 
-  public ENCAPSULATED_RESLISTENTRY_E1 m_pResListEntry {
+  public EncapsulatedResListEntryE1_st m_pResListEntry {
     set {
-      NWNXLibPINVOKE.CExoEncapsulatedFile_m_pResListEntry_set(swigCPtr, ENCAPSULATED_RESLISTENTRY_E1.getCPtr(value));
+      NWNXLibPINVOKE.CExoEncapsulatedFile_m_pResListEntry_set(swigCPtr, EncapsulatedResListEntryE1_st.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoEncapsulatedFile_m_pResListEntry_get(swigCPtr);
-      ENCAPSULATED_RESLISTENTRY_E1 ret = (cPtr == global::System.IntPtr.Zero) ? null : new ENCAPSULATED_RESLISTENTRY_E1(cPtr, false);
+      EncapsulatedResListEntryE1_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new EncapsulatedResListEntryE1_st(cPtr, false);
       return ret;
     } 
   }

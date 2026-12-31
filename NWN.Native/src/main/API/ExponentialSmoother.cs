@@ -132,7 +132,10 @@ public unsafe class ExponentialSmoother : global::System.IDisposable {
     } 
   }
 
-  public ExponentialSmoother() : this(NWNXLibPINVOKE.new_ExponentialSmoother(), true) {
+  public ExponentialSmoother(double span) : this(NWNXLibPINVOKE.new_ExponentialSmoother__SWIG_0(span), true) {
+  }
+
+  public ExponentialSmoother() : this(NWNXLibPINVOKE.new_ExponentialSmoother__SWIG_1(), true) {
   }
 
 }

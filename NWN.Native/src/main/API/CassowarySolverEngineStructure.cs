@@ -93,6 +93,11 @@ public unsafe class CassowarySolverEngineStructure : global::System.IDisposable 
   public CassowarySolverEngineStructure() : this(NWNXLibPINVOKE.new_CassowarySolverEngineStructure(), true) {
   }
 
+  public static ulong* GetNextIdPtr() {
+    global::System.IntPtr retVal = NWNXLibPINVOKE.CassowarySolverEngineStructure_GetNextIdPtr();
+    return (ulong*)retVal;
+  }
+
   public ulong GetId() {
     ulong retVal = NWNXLibPINVOKE.CassowarySolverEngineStructure_GetId(swigCPtr);
     return retVal;
@@ -111,12 +116,22 @@ public unsafe class CassowarySolverEngineStructure : global::System.IDisposable 
     NWNXLibPINVOKE.CassowarySolverEngineStructure_Unlink(swigCPtr);
   }
 
-  public void SaveToGFF(CResGFF pRes, CResStruct pStruct) {
-    NWNXLibPINVOKE.CassowarySolverEngineStructure_SaveToGFF(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
+  public CExoString GetDebugString() {
+    CExoString ret = new CExoString(NWNXLibPINVOKE.CassowarySolverEngineStructure_GetDebugString(swigCPtr), true);
+    return ret;
   }
 
-  public void LoadFromGff(CResGFF pRes, CResStruct pStruct) {
-    NWNXLibPINVOKE.CassowarySolverEngineStructure_LoadFromGff(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct));
+  public SWIGTYPE_p_std__vectorT_std__pairT_CExoString_float_t_t GetDebugVariables() {
+    SWIGTYPE_p_std__vectorT_std__pairT_CExoString_float_t_t ret = new SWIGTYPE_p_std__vectorT_std__pairT_CExoString_float_t_t(NWNXLibPINVOKE.CassowarySolverEngineStructure_GetDebugVariables(swigCPtr), true);
+    return ret;
+  }
+
+  public void SaveToGFF(CResGFF g, CResStruct s) {
+    NWNXLibPINVOKE.CassowarySolverEngineStructure_SaveToGFF(swigCPtr, CResGFF.getCPtr(g), CResStruct.getCPtr(s));
+  }
+
+  public void LoadFromGff(CResGFF g, CResStruct s) {
+    NWNXLibPINVOKE.CassowarySolverEngineStructure_LoadFromGff(swigCPtr, CResGFF.getCPtr(g), CResStruct.getCPtr(s));
   }
 
   public void _Destructor() {

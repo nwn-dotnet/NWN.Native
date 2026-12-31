@@ -96,9 +96,9 @@ public unsafe class CNWSTagNode : global::System.IDisposable {
     } 
     get {
       global::System.IntPtr arrayPtr = NWNXLibPINVOKE.CNWSTagNode_m_szTag_get(swigCPtr);
-      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 64+1);
+      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 65);
 
-      return retVal; // byte[64+1]
+      return retVal; // byte[65]
     }
 
   }

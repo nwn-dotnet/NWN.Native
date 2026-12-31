@@ -262,6 +262,16 @@ public unsafe class CExoResMan : global::System.IDisposable {
 
   }
 
+  public static double g_fMaxMemoryFraction {
+    set {
+      NWNXLibPINVOKE.CExoResMan_g_fMaxMemoryFraction_set(value);
+    } 
+    get {
+      double ret = NWNXLibPINVOKE.CExoResMan_g_fMaxMemoryFraction_get();
+      return ret;
+    } 
+  }
+
   public CExoResMan() : this(NWNXLibPINVOKE.new_CExoResMan(), true) {
   }
 
@@ -287,8 +297,8 @@ public unsafe class CExoResMan : global::System.IDisposable {
     return retVal;
   }
 
-  public int AddResourceDirectory(CExoString sName, uint nPriority, int bDetectChanges, SWIGTYPE_p_f_p_CExoKeyTable_r_q_const__CResRef_unsigned_short__bool accessCheck) {
-    int retVal = NWNXLibPINVOKE.CExoResMan_AddResourceDirectory__SWIG_0(swigCPtr, CExoString.getCPtr(sName), nPriority, bDetectChanges, SWIGTYPE_p_f_p_CExoKeyTable_r_q_const__CResRef_unsigned_short__bool.getCPtr(accessCheck));
+  public int AddResourceDirectory(CExoString sName, uint nPriority, int bDetectChanges, SWIGTYPE_p_f_p_CExoKeyTable_r_q_const__CResRef_unsigned_short__bool arg3) {
+    int retVal = NWNXLibPINVOKE.CExoResMan_AddResourceDirectory__SWIG_0(swigCPtr, CExoString.getCPtr(sName), nPriority, bDetectChanges, SWIGTYPE_p_f_p_CExoKeyTable_r_q_const__CResRef_unsigned_short__bool.getCPtr(arg3));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return retVal;
   }
@@ -588,8 +598,8 @@ public unsafe class CExoResMan : global::System.IDisposable {
     NWNXLibPINVOKE.CExoResMan_RemoveFromToBeFreedList(swigCPtr, CRes.getCPtr(pRes));
   }
 
-  public int AddKeyTable(uint nPriority, CExoString sName, uint nTableType, int bDetectChanges, SWIGTYPE_p_f_p_CExoKeyTable_r_q_const__CResRef_unsigned_short__bool accessCheck) {
-    int retVal = NWNXLibPINVOKE.CExoResMan_AddKeyTable__SWIG_0(swigCPtr, nPriority, CExoString.getCPtr(sName), nTableType, bDetectChanges, SWIGTYPE_p_f_p_CExoKeyTable_r_q_const__CResRef_unsigned_short__bool.getCPtr(accessCheck));
+  public int AddKeyTable(uint nPriority, CExoString sName, uint nTableType, int bDetectChanges, SWIGTYPE_p_f_p_CExoKeyTable_r_q_const__CResRef_unsigned_short__bool arg4) {
+    int retVal = NWNXLibPINVOKE.CExoResMan_AddKeyTable__SWIG_0(swigCPtr, nPriority, CExoString.getCPtr(sName), nTableType, bDetectChanges, SWIGTYPE_p_f_p_CExoKeyTable_r_q_const__CResRef_unsigned_short__bool.getCPtr(arg4));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return retVal;
   }

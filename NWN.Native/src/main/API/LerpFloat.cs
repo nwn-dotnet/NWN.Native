@@ -90,93 +90,6 @@ public unsafe class LerpFloat : global::System.IDisposable {
     return !Equals(left, right);
   }
 
-  public LerpTimerType m_timer_type {
-    set {
-      NWNXLibPINVOKE.LerpFloat_m_timer_type_set(swigCPtr, (int)value);
-    } 
-    get {
-      LerpTimerType ret = (LerpTimerType)NWNXLibPINVOKE.LerpFloat_m_timer_type_get(swigCPtr);
-      return ret;
-    } 
-  }
-
-  public float m_value_to {
-    set {
-      NWNXLibPINVOKE.LerpFloat_m_value_to_set(swigCPtr, value);
-    } 
-    get {
-      float retVal = NWNXLibPINVOKE.LerpFloat_m_value_to_get(swigCPtr);
-      return retVal;
-    }
-
-  }
-
-  public float m_value_from {
-    set {
-      NWNXLibPINVOKE.LerpFloat_m_value_from_set(swigCPtr, value);
-    } 
-    get {
-      float retVal = NWNXLibPINVOKE.LerpFloat_m_value_from_get(swigCPtr);
-      return retVal;
-    }
-
-  }
-
-  public int m_lerp_type {
-    set {
-      NWNXLibPINVOKE.LerpFloat_m_lerp_type_set(swigCPtr, value);
-    } 
-    get {
-      int retVal = NWNXLibPINVOKE.LerpFloat_m_lerp_type_get(swigCPtr);
-      return retVal;
-    }
-
-  }
-
-  public float m_lerp_duration {
-    set {
-      NWNXLibPINVOKE.LerpFloat_m_lerp_duration_set(swigCPtr, value);
-    } 
-    get {
-      float retVal = NWNXLibPINVOKE.LerpFloat_m_lerp_duration_get(swigCPtr);
-      return retVal;
-    }
-
-  }
-
-  public float m_lerp_existing_progress {
-    set {
-      NWNXLibPINVOKE.LerpFloat_m_lerp_existing_progress_set(swigCPtr, value);
-    } 
-    get {
-      float retVal = NWNXLibPINVOKE.LerpFloat_m_lerp_existing_progress_get(swigCPtr);
-      return retVal;
-    }
-
-  }
-
-  public int m_behavior_flags {
-    set {
-      NWNXLibPINVOKE.LerpFloat_m_behavior_flags_set(swigCPtr, value);
-    } 
-    get {
-      int retVal = NWNXLibPINVOKE.LerpFloat_m_behavior_flags_get(swigCPtr);
-      return retVal;
-    }
-
-  }
-
-  public int m_repeats_remaining {
-    set {
-      NWNXLibPINVOKE.LerpFloat_m_repeats_remaining_set(swigCPtr, value);
-    } 
-    get {
-      int retVal = NWNXLibPINVOKE.LerpFloat_m_repeats_remaining_get(swigCPtr);
-      return retVal;
-    }
-
-  }
-
   public unsafe class TimeType : global::System.IDisposable {
     private global::System.Runtime.InteropServices.HandleRef swigCPtr;
     protected bool swigCMemOwn;
@@ -362,18 +275,6 @@ public unsafe class LerpFloat : global::System.IDisposable {
         public World() : this(NWNXLibPINVOKE.new_LerpFloat_TimeType_World(), true) {
         }
       
-        public bool _OpLessThan(LerpFloat.TimeType.World rhs) {
-          bool ret = NWNXLibPINVOKE.LerpFloat_TimeType_World__OpLessThan(swigCPtr, LerpFloat.TimeType.World.getCPtr(rhs));
-          if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-          return ret;
-        }
-      
-        public bool _OpEquals(LerpFloat.TimeType.World rhs) {
-          bool ret = NWNXLibPINVOKE.LerpFloat_TimeType_World__OpEquals(swigCPtr, LerpFloat.TimeType.World.getCPtr(rhs));
-          if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-          return ret;
-        }
-      
       }
   
     public ulong m_real {
@@ -401,6 +302,93 @@ public unsafe class LerpFloat : global::System.IDisposable {
     public TimeType() : this(NWNXLibPINVOKE.new_LerpFloat_TimeType(), true) {
     }
   
+  }
+
+  public LerpTimerType m_timer_type {
+    set {
+      NWNXLibPINVOKE.LerpFloat_m_timer_type_set(swigCPtr, (int)value);
+    } 
+    get {
+      LerpTimerType ret = (LerpTimerType)NWNXLibPINVOKE.LerpFloat_m_timer_type_get(swigCPtr);
+      return ret;
+    } 
+  }
+
+  public float m_value_to {
+    set {
+      NWNXLibPINVOKE.LerpFloat_m_value_to_set(swigCPtr, value);
+    } 
+    get {
+      float retVal = NWNXLibPINVOKE.LerpFloat_m_value_to_get(swigCPtr);
+      return retVal;
+    }
+
+  }
+
+  public float m_value_from {
+    set {
+      NWNXLibPINVOKE.LerpFloat_m_value_from_set(swigCPtr, value);
+    } 
+    get {
+      float retVal = NWNXLibPINVOKE.LerpFloat_m_value_from_get(swigCPtr);
+      return retVal;
+    }
+
+  }
+
+  public int m_lerp_type {
+    set {
+      NWNXLibPINVOKE.LerpFloat_m_lerp_type_set(swigCPtr, value);
+    } 
+    get {
+      int retVal = NWNXLibPINVOKE.LerpFloat_m_lerp_type_get(swigCPtr);
+      return retVal;
+    }
+
+  }
+
+  public float m_lerp_duration {
+    set {
+      NWNXLibPINVOKE.LerpFloat_m_lerp_duration_set(swigCPtr, value);
+    } 
+    get {
+      float retVal = NWNXLibPINVOKE.LerpFloat_m_lerp_duration_get(swigCPtr);
+      return retVal;
+    }
+
+  }
+
+  public float m_lerp_existing_progress {
+    set {
+      NWNXLibPINVOKE.LerpFloat_m_lerp_existing_progress_set(swigCPtr, value);
+    } 
+    get {
+      float retVal = NWNXLibPINVOKE.LerpFloat_m_lerp_existing_progress_get(swigCPtr);
+      return retVal;
+    }
+
+  }
+
+  public int m_behavior_flags {
+    set {
+      NWNXLibPINVOKE.LerpFloat_m_behavior_flags_set(swigCPtr, value);
+    } 
+    get {
+      int retVal = NWNXLibPINVOKE.LerpFloat_m_behavior_flags_get(swigCPtr);
+      return retVal;
+    }
+
+  }
+
+  public int m_repeats_remaining {
+    set {
+      NWNXLibPINVOKE.LerpFloat_m_repeats_remaining_set(swigCPtr, value);
+    } 
+    get {
+      int retVal = NWNXLibPINVOKE.LerpFloat_m_repeats_remaining_get(swigCPtr);
+      return retVal;
+    }
+
   }
 
   public LerpFloat.TimeType m_lerp_start {
@@ -464,28 +452,13 @@ public unsafe class LerpFloat : global::System.IDisposable {
     return ret;
   }
 
-  public LerpTimerType TimerType() {
-    LerpTimerType ret = (LerpTimerType)NWNXLibPINVOKE.LerpFloat_TimerType(swigCPtr);
+  public bool IsIdentity() {
+    bool ret = NWNXLibPINVOKE.LerpFloat_IsIdentity(swigCPtr);
     return ret;
-  }
-
-  public int LerpType() {
-    int retVal = NWNXLibPINVOKE.LerpFloat_LerpType(swigCPtr);
-    return retVal;
-  }
-
-  public float LerpDuration() {
-    float retVal = NWNXLibPINVOKE.LerpFloat_LerpDuration(swigCPtr);
-    return retVal;
   }
 
   public float Value() {
     float retVal = NWNXLibPINVOKE.LerpFloat_Value(swigCPtr);
-    return retVal;
-  }
-
-  public float ValueFrom() {
-    float retVal = NWNXLibPINVOKE.LerpFloat_ValueFrom(swigCPtr);
     return retVal;
   }
 
@@ -501,6 +474,15 @@ public unsafe class LerpFloat : global::System.IDisposable {
 
   public void WriteGFF(CResGFF pRes, CResStruct pStruct, byte* szLabel) {
     NWNXLibPINVOKE.LerpFloat_WriteGFF(swigCPtr, CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct), szLabel);
+  }
+
+  public static LerpFloat ReadGFF(CResGFF pRes, CResStruct pStruct, byte* szLabel, int* bSuccess, float fDefault) {
+    LerpFloat ret = new LerpFloat(NWNXLibPINVOKE.LerpFloat_ReadGFF(CResGFF.getCPtr(pRes), CResStruct.getCPtr(pStruct), szLabel, (global::System.IntPtr)bSuccess, fDefault), true);
+    return ret;
+  }
+
+  public void RefreshInternally() {
+    NWNXLibPINVOKE.LerpFloat_RefreshInternally(swigCPtr);
   }
 
   public void AssignStatic(float to) {

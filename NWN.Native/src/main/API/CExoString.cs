@@ -134,6 +134,50 @@ public unsafe class CExoString : global::System.IDisposable {
 
   }
 
+  public static byte* Whitespace {
+    set {
+      NWNXLibPINVOKE.CExoString_Whitespace_set(value);
+    } 
+    get {
+      byte* retVal = NWNXLibPINVOKE.CExoString_Whitespace_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte* Letters {
+    set {
+      NWNXLibPINVOKE.CExoString_Letters_set(value);
+    } 
+    get {
+      byte* retVal = NWNXLibPINVOKE.CExoString_Letters_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte* Numbers {
+    set {
+      NWNXLibPINVOKE.CExoString_Numbers_set(value);
+    } 
+    get {
+      byte* retVal = NWNXLibPINVOKE.CExoString_Numbers_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte* Alphanumeric {
+    set {
+      NWNXLibPINVOKE.CExoString_Alphanumeric_set(value);
+    } 
+    get {
+      byte* retVal = NWNXLibPINVOKE.CExoString_Alphanumeric_get();
+      return retVal;
+    }
+
+  }
+
   public CExoString() : this(NWNXLibPINVOKE.new_CExoString__SWIG_0(), true) {
   }
 
@@ -311,6 +355,10 @@ public unsafe class CExoString : global::System.IDisposable {
     NWNXLibPINVOKE.CExoString_Format(swigCPtr, format);
   }
 
+  public void DummyFormat(byte* format) {
+    NWNXLibPINVOKE.CExoString_DummyFormat(swigCPtr, format);
+  }
+
   public uint GetLength() {
     uint retVal = NWNXLibPINVOKE.CExoString_GetLength(swigCPtr);
     return retVal;
@@ -418,12 +466,6 @@ public unsafe class CExoString : global::System.IDisposable {
     return retVal;
   }
 
-  public VectorCExoString Split(CExoString delimiter) {
-    VectorCExoString ret = new VectorCExoString(NWNXLibPINVOKE.CExoString_Split(swigCPtr, CExoString.getCPtr(delimiter)), true);
-    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
-    return ret;
-  }
-
   public static CExoString FormatBytes(ulong bytes) {
     CExoString ret = new CExoString(NWNXLibPINVOKE.CExoString_FormatBytes(bytes), true);
     return ret;
@@ -451,6 +493,28 @@ public unsafe class CExoString : global::System.IDisposable {
 
   public static CExoString FormatDuration(ulong span) {
     CExoString ret = new CExoString(NWNXLibPINVOKE.CExoString_FormatDuration__SWIG_4(span), true);
+    return ret;
+  }
+
+  public static CExoString FormatUnixTimestamp(ulong ts, byte* format) {
+    CExoString ret = new CExoString(NWNXLibPINVOKE.CExoString_FormatUnixTimestamp__SWIG_0(ts, format), true);
+    return ret;
+  }
+
+  public static CExoString FormatUnixTimestamp(ulong ts) {
+    CExoString ret = new CExoString(NWNXLibPINVOKE.CExoString_FormatUnixTimestamp__SWIG_1(ts), true);
+    return ret;
+  }
+
+  public static VectorCExoString Split(CExoString str, CExoString delimiter) {
+    VectorCExoString ret = new VectorCExoString(NWNXLibPINVOKE.CExoString_Split__SWIG_0(CExoString.getCPtr(str), CExoString.getCPtr(delimiter)), true);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
+  public static CExoString Join(VectorCExoString ary, CExoString delimiter) {
+    CExoString ret = new CExoString(NWNXLibPINVOKE.CExoString_Join(VectorCExoString.getCPtr(ary), CExoString.getCPtr(delimiter)), true);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return ret;
   }
 

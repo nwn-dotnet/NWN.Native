@@ -90,6 +90,113 @@ public unsafe class CNWClass : global::System.IDisposable {
     return !Equals(left, right);
   }
 
+  public unsafe class CNWClass_Skill : global::System.IDisposable {
+    private global::System.Runtime.InteropServices.HandleRef swigCPtr;
+    protected bool swigCMemOwn;
+  
+    internal CNWClass_Skill(global::System.IntPtr cPtr, bool cMemoryOwn) {
+      swigCMemOwn = cMemoryOwn;
+      swigCPtr = new global::System.Runtime.InteropServices.HandleRef(this, cPtr);
+    }
+  
+    internal static global::System.Runtime.InteropServices.HandleRef getCPtr(CNWClass_Skill obj) {
+      return (obj == null) ? new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero) : obj.swigCPtr;
+    }
+  
+    ~CNWClass_Skill() {
+      Dispose(false);
+    }
+  
+    public void Dispose() {
+      Dispose(true);
+      global::System.GC.SuppressFinalize(this);
+    }
+  
+    protected virtual void Dispose(bool disposing) {
+      lock(this) {
+        if (swigCPtr.Handle != global::System.IntPtr.Zero) {
+          if (swigCMemOwn) {
+            swigCMemOwn = false;
+            NWNXLibPINVOKE.delete_CNWClass_CNWClass_Skill(swigCPtr);
+          }
+          swigCPtr = new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero);
+        }
+      }
+    }
+  
+    public global::System.IntPtr Pointer {
+      get {
+        return swigCPtr.Handle;
+      }
+    }
+  
+    public static unsafe implicit operator void*(CNWClass_Skill self) {
+      return (void*)self.swigCPtr.Handle;
+    }
+  
+    public static unsafe CNWClass_Skill FromPointer(void* pointer, bool memoryOwn = false) {
+      return pointer != null ? new CNWClass_Skill((global::System.IntPtr)pointer, memoryOwn) : null;
+    }
+  
+    public static CNWClass_Skill FromPointer(global::System.IntPtr pointer, bool memoryOwn = false) {
+      return pointer != global::System.IntPtr.Zero ? new CNWClass_Skill(pointer, memoryOwn) : null;
+    }
+  
+    public bool Equals(CNWClass_Skill other) {
+      if (ReferenceEquals(null, other)) {
+        return false;
+      }
+  
+      if (ReferenceEquals(this, other)) {
+        return true;
+      }
+  
+      return Pointer.Equals(other.Pointer);
+    }
+  
+    public override bool Equals(object obj) {
+      return ReferenceEquals(this, obj) || obj is CNWClass_Skill other && Equals(other);
+    }
+  
+    public override int GetHashCode() {
+      return swigCPtr.Handle.GetHashCode();
+    }
+  
+    public static bool operator ==(CNWClass_Skill left, CNWClass_Skill right) {
+      return Equals(left, right);
+    }
+  
+    public static bool operator !=(CNWClass_Skill left, CNWClass_Skill right) {
+      return !Equals(left, right);
+    }
+  
+    public ushort nSkill {
+      set {
+        NWNXLibPINVOKE.CNWClass_CNWClass_Skill_nSkill_set(swigCPtr, value);
+      } 
+      get {
+        ushort retVal = NWNXLibPINVOKE.CNWClass_CNWClass_Skill_nSkill_get(swigCPtr);
+        return retVal;
+      }
+  
+    }
+  
+    public int bClassSkill {
+      set {
+        NWNXLibPINVOKE.CNWClass_CNWClass_Skill_bClassSkill_set(swigCPtr, value);
+      } 
+      get {
+        int retVal = NWNXLibPINVOKE.CNWClass_CNWClass_Skill_bClassSkill_get(swigCPtr);
+        return retVal;
+      }
+  
+    }
+  
+    public CNWClass_Skill() : this(NWNXLibPINVOKE.new_CNWClass_CNWClass_Skill(), true) {
+    }
+  
+  }
+
   public uint m_nName {
     set {
       NWNXLibPINVOKE.CNWClass_m_nName_set(swigCPtr, value);
@@ -278,13 +385,13 @@ public unsafe class CNWClass : global::System.IDisposable {
 
   }
 
-  public CNWClass_Skill m_lstSkillTable {
+  public CNWClass.CNWClass_Skill m_lstSkillTable {
     set {
-      NWNXLibPINVOKE.CNWClass_m_lstSkillTable_set(swigCPtr, CNWClass_Skill.getCPtr(value));
+      NWNXLibPINVOKE.CNWClass_m_lstSkillTable_set(swigCPtr, CNWClass.CNWClass_Skill.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWClass_m_lstSkillTable_get(swigCPtr);
-      CNWClass_Skill ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNWClass_Skill(cPtr, false);
+      CNWClass.CNWClass_Skill ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNWClass.CNWClass_Skill(cPtr, false);
       return ret;
     } 
   }
@@ -424,9 +531,9 @@ public unsafe class CNWClass : global::System.IDisposable {
     } 
     get {
       global::System.IntPtr arrayPtr = NWNXLibPINVOKE.CNWClass_m_pnEffectiveCRForLevel_get(swigCPtr);
-      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 40+1);
+      NativeArray<byte> retVal = new NativeArray<byte>(arrayPtr, 41);
 
-      return retVal; // byte[40+1]
+      return retVal; // byte[41]
     }
 
   }
@@ -668,6 +775,342 @@ public unsafe class CNWClass : global::System.IDisposable {
     } 
     get {
       int retVal = NWNXLibPINVOKE.CNWClass_m_bSkipSpellSelection_get(swigCPtr);
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_BARBARIAN {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_BARBARIAN_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_BARD {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_BARD_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_CLERIC {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_CLERIC_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_DRUID {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_DRUID_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_FIGHTER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_FIGHTER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_MONK {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_MONK_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_PALADIN {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_PALADIN_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_RANGER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_RANGER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_ROGUE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_ROGUE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_SORCERER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_SORCERER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_WIZARD {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_WIZARD_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_ABERRATION {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_ABERRATION_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_ANIMAL {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_ANIMAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_CONSTRUCT {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_CONSTRUCT_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_HUMANOID {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_HUMANOID_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_MONSTROUS {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_MONSTROUS_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_ELEMENTAL {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_ELEMENTAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_FEY {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_FEY_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_DRAGON {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_DRAGON_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_UNDEAD {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_UNDEAD_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_COMMONER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_COMMONER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_BEAST {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_BEAST_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_GIANT {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_GIANT_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_MAGICBEAST {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_MAGICBEAST_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_OUTSIDER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_OUTSIDER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_SHAPECHANGER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_SHAPECHANGER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_VERMIN {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_VERMIN_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_SHADOWDANCER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_SHADOWDANCER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_HARPER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_HARPER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_ARCANEARCHER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_ARCANEARCHER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_ASSASSIN {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_ASSASSIN_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_BLACKGUARD {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_BLACKGUARD_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_DIVINECHAMPION {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_DIVINECHAMPION_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_KENSEI {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_KENSEI_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_PALEMASTER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_PALEMASTER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_SHIFTER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_SHIFTER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_DWARVENDEFENDER {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_DWARVENDEFENDER_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_DRAGONDISCIPLE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_DRAGONDISCIPLE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_OOZE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_OOZE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_EYE_OF_GRUUMSH {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_EYE_OF_GRUUMSH_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_SHOU_DISCIPLE {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_SHOU_DISCIPLE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte CCLASS_MAX {
+    get {
+      byte retVal = NWNXLibPINVOKE.CNWClass_CCLASS_MAX_get();
       return retVal;
     }
 

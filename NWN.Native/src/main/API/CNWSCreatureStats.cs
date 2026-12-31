@@ -2519,6 +2519,15 @@ public unsafe class CNWSCreatureStats : global::System.IDisposable {
     return retVal;
   }
 
+  public byte GetMaxSpellsPerDayLeft(byte nMultiClass, byte nSpellLevel) {
+    byte retVal = NWNXLibPINVOKE.CNWSCreatureStats_GetMaxSpellsPerDayLeft(swigCPtr, nMultiClass, nSpellLevel);
+    return retVal;
+  }
+
+  public void SetSpellsPerDayLeft(byte nMultiClass, byte nSpellLevel, byte nNumSpells) {
+    NWNXLibPINVOKE.CNWSCreatureStats_SetSpellsPerDayLeft(swigCPtr, nMultiClass, nSpellLevel, nNumSpells);
+  }
+
   public int GetHasSilencedSpell(uint nSpellID) {
     int retVal = NWNXLibPINVOKE.CNWSCreatureStats_GetHasSilencedSpell(swigCPtr, nSpellID);
     return retVal;

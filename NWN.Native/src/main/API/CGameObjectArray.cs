@@ -171,6 +171,142 @@ public unsafe class CGameObjectArray : global::System.IDisposable {
 
   }
 
+  public static uint INVALIDOBJID {
+    get {
+      uint retVal = NWNXLibPINVOKE.CGameObjectArray_INVALIDOBJID_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MINCHAROBJID {
+    get {
+      uint retVal = NWNXLibPINVOKE.CGameObjectArray_MINCHAROBJID_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MAXCHAROBJID {
+    get {
+      uint retVal = NWNXLibPINVOKE.CGameObjectArray_MAXCHAROBJID_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MINOBJECTID {
+    get {
+      uint retVal = NWNXLibPINVOKE.CGameObjectArray_MINOBJECTID_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MAXOBJECTID {
+    get {
+      uint retVal = NWNXLibPINVOKE.CGameObjectArray_MAXOBJECTID_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint CHAROBJECT_MASK {
+    get {
+      uint retVal = NWNXLibPINVOKE.CGameObjectArray_CHAROBJECT_MASK_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint LISTTYPE_MASK {
+    get {
+      uint retVal = NWNXLibPINVOKE.CGameObjectArray_LISTTYPE_MASK_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MIN_LOG_GAME_OBJECT_CACHE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CGameObjectArray_MIN_LOG_GAME_OBJECT_CACHE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DEFAULT_LOG_GAME_OBJECT_CACHE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CGameObjectArray_DEFAULT_LOG_GAME_OBJECT_CACHE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MAX_LOG_GAME_OBJECT_CACHE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CGameObjectArray_MAX_LOG_GAME_OBJECT_CACHE_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte SUCCESS {
+    get {
+      byte retVal = NWNXLibPINVOKE.CGameObjectArray_SUCCESS_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte BAD_ID {
+    get {
+      byte retVal = NWNXLibPINVOKE.CGameObjectArray_BAD_ID_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte OUT_OF_MEMORY {
+    get {
+      byte retVal = NWNXLibPINVOKE.CGameObjectArray_OUT_OF_MEMORY_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte INVALIDLIST {
+    get {
+      byte retVal = NWNXLibPINVOKE.CGameObjectArray_INVALIDLIST_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte NULL_GAMEOBJECT {
+    get {
+      byte retVal = NWNXLibPINVOKE.CGameObjectArray_NULL_GAMEOBJECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte INTERNALOBJECT {
+    get {
+      byte retVal = NWNXLibPINVOKE.CGameObjectArray_INTERNALOBJECT_get();
+      return retVal;
+    }
+
+  }
+
+  public static byte EXTERNALOBJECT {
+    get {
+      byte retVal = NWNXLibPINVOKE.CGameObjectArray_EXTERNALOBJECT_get();
+      return retVal;
+    }
+
+  }
+
   public CGameObjectArray(int clientMode) : this(NWNXLibPINVOKE.new_CGameObjectArray__SWIG_0(clientMode), true) {
   }
 

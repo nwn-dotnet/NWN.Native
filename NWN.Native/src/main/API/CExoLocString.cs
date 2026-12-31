@@ -130,6 +130,14 @@ public unsafe class CExoLocString : global::System.IDisposable {
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
   }
 
+  public CExoLocString(string simple, int lang) : this(NWNXLibPINVOKE.new_CExoLocString__SWIG_5(simple, lang), true) {
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public CExoLocString(string simple) : this(NWNXLibPINVOKE.new_CExoLocString__SWIG_6(simple), true) {
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
   public int _OpEquals(CExoLocString LocString) {
     int retVal = NWNXLibPINVOKE.CExoLocString__OpEquals(swigCPtr, CExoLocString.getCPtr(LocString));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();

@@ -101,24 +101,25 @@ public unsafe class Event : global::System.IDisposable {
 
   }
 
-  public int m_token {
+  public SWIGTYPE_p_WindowToken m_token {
     set {
-      NWNXLibPINVOKE.Event_m_token_set(swigCPtr, value);
-    } 
-    get {
-      int retVal = NWNXLibPINVOKE.Event_m_token_get(swigCPtr);
-      return retVal;
-    }
-
-  }
-
-  public string m_event {
-    set {
-      NWNXLibPINVOKE.Event_m_event_set(swigCPtr, value);
+      NWNXLibPINVOKE.Event_m_token_set(swigCPtr, SWIGTYPE_p_WindowToken.getCPtr(value));
       if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     } 
     get {
-      string ret = NWNXLibPINVOKE.Event_m_event_get(swigCPtr);
+      SWIGTYPE_p_WindowToken ret = new SWIGTYPE_p_WindowToken(NWNXLibPINVOKE.Event_m_token_get(swigCPtr), true);
+      if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+      return ret;
+    } 
+  }
+
+  public SWIGTYPE_p_EventType m_event {
+    set {
+      NWNXLibPINVOKE.Event_m_event_set(swigCPtr, SWIGTYPE_p_EventType.getCPtr(value));
+      if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    } 
+    get {
+      SWIGTYPE_p_EventType ret = new SWIGTYPE_p_EventType(NWNXLibPINVOKE.Event_m_event_get(swigCPtr), true);
       if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
       return ret;
     } 
@@ -147,21 +148,16 @@ public unsafe class Event : global::System.IDisposable {
 
   }
 
-  public SWIGTYPE_p_nlohmann__json m_payload {
+  public SWIGTYPE_p_EventPayload m_payload {
     set {
-      NWNXLibPINVOKE.Event_m_payload_set(swigCPtr, SWIGTYPE_p_nlohmann__json.getCPtr(value));
+      NWNXLibPINVOKE.Event_m_payload_set(swigCPtr, SWIGTYPE_p_EventPayload.getCPtr(value));
       if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     } 
     get {
-      SWIGTYPE_p_nlohmann__json ret = new SWIGTYPE_p_nlohmann__json(NWNXLibPINVOKE.Event_m_payload_get(swigCPtr), true);
+      SWIGTYPE_p_EventPayload ret = new SWIGTYPE_p_EventPayload(NWNXLibPINVOKE.Event_m_payload_get(swigCPtr), true);
       if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
       return ret;
     } 
-  }
-
-  public bool IsValid() {
-    bool ret = NWNXLibPINVOKE.Event_IsValid(swigCPtr);
-    return ret;
   }
 
   public Event() : this(NWNXLibPINVOKE.new_Event(), true) {

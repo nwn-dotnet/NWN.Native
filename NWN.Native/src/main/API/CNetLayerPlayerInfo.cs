@@ -376,6 +376,22 @@ public unsafe class CNetLayerPlayerInfo : global::System.IDisposable {
     } 
   }
 
+  public static int MAX_BUFFER_LENGTH {
+    get {
+      int retVal = NWNXLibPINVOKE.CNetLayerPlayerInfo_MAX_BUFFER_LENGTH_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MASTER_SERVER_TIMEOUT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CNetLayerPlayerInfo_MASTER_SERVER_TIMEOUT_get();
+      return retVal;
+    }
+
+  }
+
   public CNetLayerPlayerInfo() : this(NWNXLibPINVOKE.new_CNetLayerPlayerInfo(), true) {
   }
 

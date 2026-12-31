@@ -104,26 +104,26 @@ public unsafe class CExoLinkedListNWPlayerListItem : global::System.IDisposable 
   public CExoLinkedListNWPlayerListItem() : this(NWNXLibPINVOKE.new_CExoLinkedListNWPlayerListItem(), true) {
   }
 
-  public CExoLinkedListNode AddHead(NWPLAYERLISTITEM Object) {
-    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWPlayerListItem_AddHead(swigCPtr, NWPLAYERLISTITEM.getCPtr(Object));
+  public CExoLinkedListNode AddHead(NWPlayerListItem_st Object) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWPlayerListItem_AddHead(swigCPtr, NWPlayerListItem_st.getCPtr(Object));
     CExoLinkedListNode ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoLinkedListNode(cPtr, false);
     return ret;
   }
 
-  public CExoLinkedListNode AddTail(NWPLAYERLISTITEM Object) {
-    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWPlayerListItem_AddTail(swigCPtr, NWPLAYERLISTITEM.getCPtr(Object));
+  public CExoLinkedListNode AddTail(NWPlayerListItem_st Object) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWPlayerListItem_AddTail(swigCPtr, NWPlayerListItem_st.getCPtr(Object));
     CExoLinkedListNode ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoLinkedListNode(cPtr, false);
     return ret;
   }
 
-  public CExoLinkedListNode AddAfter(NWPLAYERLISTITEM Object, CExoLinkedListNode Position) {
-    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWPlayerListItem_AddAfter(swigCPtr, NWPLAYERLISTITEM.getCPtr(Object), CExoLinkedListNode.getCPtr(Position));
+  public CExoLinkedListNode AddAfter(NWPlayerListItem_st Object, CExoLinkedListNode Position) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWPlayerListItem_AddAfter(swigCPtr, NWPlayerListItem_st.getCPtr(Object), CExoLinkedListNode.getCPtr(Position));
     CExoLinkedListNode ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoLinkedListNode(cPtr, false);
     return ret;
   }
 
-  public CExoLinkedListNode AddBefore(NWPLAYERLISTITEM Object, CExoLinkedListNode Position) {
-    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWPlayerListItem_AddBefore(swigCPtr, NWPLAYERLISTITEM.getCPtr(Object), CExoLinkedListNode.getCPtr(Position));
+  public CExoLinkedListNode AddBefore(NWPlayerListItem_st Object, CExoLinkedListNode Position) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWPlayerListItem_AddBefore(swigCPtr, NWPlayerListItem_st.getCPtr(Object), CExoLinkedListNode.getCPtr(Position));
     CExoLinkedListNode ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoLinkedListNode(cPtr, false);
     return ret;
   }
@@ -133,15 +133,15 @@ public unsafe class CExoLinkedListNWPlayerListItem : global::System.IDisposable 
     return retVal;
   }
 
-  public NWPLAYERLISTITEM GetAtPos(CExoLinkedListNode Position) {
+  public NWPlayerListItem_st GetAtPos(CExoLinkedListNode Position) {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWPlayerListItem_GetAtPos(swigCPtr, CExoLinkedListNode.getCPtr(Position));
-    NWPLAYERLISTITEM ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWPLAYERLISTITEM(cPtr, false);
+    NWPlayerListItem_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWPlayerListItem_st(cPtr, false);
     return ret;
   }
 
-  public NWPLAYERLISTITEM GetHead() {
+  public NWPlayerListItem_st GetHead() {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWPlayerListItem_GetHead(swigCPtr);
-    NWPLAYERLISTITEM ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWPLAYERLISTITEM(cPtr, false);
+    NWPlayerListItem_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWPlayerListItem_st(cPtr, false);
     return ret;
   }
 
@@ -151,21 +151,21 @@ public unsafe class CExoLinkedListNWPlayerListItem : global::System.IDisposable 
     return ret;
   }
 
-  public NWPLAYERLISTITEM GetNext(void** Position) {
+  public NWPlayerListItem_st GetNext(void** Position) {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWPlayerListItem_GetNext(swigCPtr, (global::System.IntPtr)Position);
-    NWPLAYERLISTITEM ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWPLAYERLISTITEM(cPtr, false);
+    NWPlayerListItem_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWPlayerListItem_st(cPtr, false);
     return ret;
   }
 
-  public NWPLAYERLISTITEM GetPrev(void** Position) {
+  public NWPlayerListItem_st GetPrev(void** Position) {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWPlayerListItem_GetPrev(swigCPtr, (global::System.IntPtr)Position);
-    NWPLAYERLISTITEM ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWPLAYERLISTITEM(cPtr, false);
+    NWPlayerListItem_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWPlayerListItem_st(cPtr, false);
     return ret;
   }
 
-  public NWPLAYERLISTITEM GetTail() {
+  public NWPlayerListItem_st GetTail() {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWPlayerListItem_GetTail(swigCPtr);
-    NWPLAYERLISTITEM ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWPLAYERLISTITEM(cPtr, false);
+    NWPlayerListItem_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWPlayerListItem_st(cPtr, false);
     return ret;
   }
 
@@ -180,21 +180,21 @@ public unsafe class CExoLinkedListNWPlayerListItem : global::System.IDisposable 
     return retVal;
   }
 
-  public NWPLAYERLISTITEM RemoveHead() {
+  public NWPlayerListItem_st RemoveHead() {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWPlayerListItem_RemoveHead(swigCPtr);
-    NWPLAYERLISTITEM ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWPLAYERLISTITEM(cPtr, false);
+    NWPlayerListItem_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWPlayerListItem_st(cPtr, false);
     return ret;
   }
 
-  public NWPLAYERLISTITEM RemoveTail() {
+  public NWPlayerListItem_st RemoveTail() {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWPlayerListItem_RemoveTail(swigCPtr);
-    NWPLAYERLISTITEM ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWPLAYERLISTITEM(cPtr, false);
+    NWPlayerListItem_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWPlayerListItem_st(cPtr, false);
     return ret;
   }
 
-  public NWPLAYERLISTITEM Remove(CExoLinkedListNode Position) {
+  public NWPlayerListItem_st Remove(CExoLinkedListNode Position) {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CExoLinkedListNWPlayerListItem_Remove(swigCPtr, CExoLinkedListNode.getCPtr(Position));
-    NWPLAYERLISTITEM ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWPLAYERLISTITEM(cPtr, false);
+    NWPlayerListItem_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new NWPlayerListItem_st(cPtr, false);
     return ret;
   }
 

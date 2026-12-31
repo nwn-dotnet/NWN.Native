@@ -269,6 +269,54 @@ public unsafe class CNWSStore : CNWSObject {
     } 
   }
 
+  public static int INVENTORY_ARMOUR_LIST {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSStore_INVENTORY_ARMOUR_LIST_get();
+      return retVal;
+    }
+
+  }
+
+  public static int INVENTORY_MISC_LIST {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSStore_INVENTORY_MISC_LIST_get();
+      return retVal;
+    }
+
+  }
+
+  public static int INVENTORY_POTIONS_LIST {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSStore_INVENTORY_POTIONS_LIST_get();
+      return retVal;
+    }
+
+  }
+
+  public static int INVENTORY_RINGS_LIST {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSStore_INVENTORY_RINGS_LIST_get();
+      return retVal;
+    }
+
+  }
+
+  public static int INVENTORY_WEAPONS_LIST {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSStore_INVENTORY_WEAPONS_LIST_get();
+      return retVal;
+    }
+
+  }
+
+  public static int INVENTORY_MAX_LISTS {
+    get {
+      int retVal = NWNXLibPINVOKE.CNWSStore_INVENTORY_MAX_LISTS_get();
+      return retVal;
+    }
+
+  }
+
   public CNWSStore(uint oidId) : this(NWNXLibPINVOKE.new_CNWSStore__SWIG_0(oidId), true) {
   }
 
@@ -326,6 +374,12 @@ public unsafe class CNWSStore : CNWSObject {
 
   public override void EventHandler(uint nEventId, uint nCallerObjectId, void* pScript, uint nCalendarDay, uint nTimeOfDay) {
     NWNXLibPINVOKE.CNWSStore_EventHandler(swigCPtr, nEventId, nCallerObjectId, (global::System.IntPtr)pScript, nCalendarDay, nTimeOfDay);
+  }
+
+  public override CExoString GetScriptName(int nScript) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSStore_GetScriptName(swigCPtr, nScript);
+    CExoString ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoString(cPtr, false);
+    return ret;
   }
 
   public int GetIsRestrictedBuyItem(int nBaseItemID) {

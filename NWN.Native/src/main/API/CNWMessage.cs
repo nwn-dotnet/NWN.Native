@@ -313,6 +313,16 @@ public unsafe class CNWMessage : global::System.IDisposable {
   public CNWMessage() : this(NWNXLibPINVOKE.new_CNWMessage(), true) {
   }
 
+  public static bool GetMajorMinorExists(byte nMajor, byte nMinor) {
+    bool ret = NWNXLibPINVOKE.CNWMessage_GetMajorMinorExists(nMajor, nMinor);
+    return ret;
+  }
+
+  public static byte* LookupMajorMinorName(byte nMajor, byte nMinor) {
+    byte* retVal = NWNXLibPINVOKE.CNWMessage_LookupMajorMinorName(nMajor, nMinor);
+    return retVal;
+  }
+
   public int SetReadMessage(byte* pMessage, uint dwSize, uint dwPlayerID, int bHighPriority) {
     int retVal = NWNXLibPINVOKE.CNWMessage_SetReadMessage__SWIG_0(swigCPtr, pMessage, dwSize, dwPlayerID, bHighPriority);
     return retVal;
@@ -326,14 +336,6 @@ public unsafe class CNWMessage : global::System.IDisposable {
   public int SetReadMessage(byte* pMessage, uint dwSize) {
     int retVal = NWNXLibPINVOKE.CNWMessage_SetReadMessage__SWIG_2(swigCPtr, pMessage, dwSize);
     return retVal;
-  }
-
-  public void HandleExpectedTypeMismatch(CNWMessage.MessageType expect, CNWMessage.MessageType got) {
-    NWNXLibPINVOKE.CNWMessage_HandleExpectedTypeMismatch(swigCPtr, (int)expect, (int)got);
-  }
-
-  public void ExpectType(CNWMessage.MessageType t) {
-    NWNXLibPINVOKE.CNWMessage_ExpectType(swigCPtr, (int)t);
   }
 
   public int ReadBOOL() {
@@ -496,6 +498,11 @@ public unsafe class CNWMessage : global::System.IDisposable {
     return ret;
   }
 
+  public SHA1 ReadSHA1() {
+    SHA1 ret = new SHA1(NWNXLibPINVOKE.CNWMessage_ReadSHA1(swigCPtr), true);
+    return ret;
+  }
+
   public int MessageReadOverflow() {
     int retVal = NWNXLibPINVOKE.CNWMessage_MessageReadOverflow(swigCPtr);
     return retVal;
@@ -503,11 +510,6 @@ public unsafe class CNWMessage : global::System.IDisposable {
 
   public int MessageReadUnderflow() {
     int retVal = NWNXLibPINVOKE.CNWMessage_MessageReadUnderflow(swigCPtr);
-    return retVal;
-  }
-
-  public int MessageMoreDataToRead() {
-    int retVal = NWNXLibPINVOKE.CNWMessage_MessageMoreDataToRead(swigCPtr);
     return retVal;
   }
 
@@ -525,10 +527,6 @@ public unsafe class CNWMessage : global::System.IDisposable {
 
   public void CreateWriteMessage() {
     NWNXLibPINVOKE.CNWMessage_CreateWriteMessage__SWIG_3(swigCPtr);
-  }
-
-  public void WriteType(CNWMessage.MessageType t) {
-    NWNXLibPINVOKE.CNWMessage_WriteType(swigCPtr, (int)t);
   }
 
   public void WriteBOOL(int nBool) {
@@ -664,6 +662,11 @@ public unsafe class CNWMessage : global::System.IDisposable {
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
   }
 
+  public void WriteSHA1(SHA1 sha1) {
+    NWNXLibPINVOKE.CNWMessage_WriteSHA1(swigCPtr, SHA1.getCPtr(sha1));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+  }
+
   public uint PeekAtWriteMessageSize() {
     uint retVal = NWNXLibPINVOKE.CNWMessage_PeekAtWriteMessageSize(swigCPtr);
     return retVal;
@@ -671,6 +674,23 @@ public unsafe class CNWMessage : global::System.IDisposable {
 
   public int GetWriteMessage(byte** pMessage, uint* dwSize) {
     int retVal = NWNXLibPINVOKE.CNWMessage_GetWriteMessage(swigCPtr, (global::System.IntPtr)pMessage, dwSize);
+    return retVal;
+  }
+
+  public void HandleExpectedTypeMismatch(CNWMessage.MessageType expect, CNWMessage.MessageType got) {
+    NWNXLibPINVOKE.CNWMessage_HandleExpectedTypeMismatch(swigCPtr, (int)expect, (int)got);
+  }
+
+  public void ExpectType(CNWMessage.MessageType t) {
+    NWNXLibPINVOKE.CNWMessage_ExpectType(swigCPtr, (int)t);
+  }
+
+  public void WriteType(CNWMessage.MessageType t) {
+    NWNXLibPINVOKE.CNWMessage_WriteType(swigCPtr, (int)t);
+  }
+
+  public int MessageMoreDataToRead() {
+    int retVal = NWNXLibPINVOKE.CNWMessage_MessageMoreDataToRead(swigCPtr);
     return retVal;
   }
 

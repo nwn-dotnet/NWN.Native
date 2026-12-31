@@ -316,6 +316,12 @@ public unsafe class CNWSAreaOfEffectObject : CNWSObject {
     NWNXLibPINVOKE.CNWSAreaOfEffectObject_RemoveFromArea(swigCPtr);
   }
 
+  public override CNWSAreaOfEffectObject AsNWSAreaOfEffectObject() {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSAreaOfEffectObject_AsNWSAreaOfEffectObject(swigCPtr);
+    CNWSAreaOfEffectObject ret = (cPtr == global::System.IntPtr.Zero) ? null : new CNWSAreaOfEffectObject(cPtr, false);
+    return ret;
+  }
+
   public int LineSegmentIntersectAreaOfEffect(Vector vStartLine, Vector vEndLine) {
     int retVal = NWNXLibPINVOKE.CNWSAreaOfEffectObject_LineSegmentIntersectAreaOfEffect(swigCPtr, Vector.getCPtr(vStartLine), Vector.getCPtr(vEndLine));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
@@ -352,6 +358,12 @@ public unsafe class CNWSAreaOfEffectObject : CNWSObject {
 
   public void SetDuration(byte nDurationType) {
     NWNXLibPINVOKE.CNWSAreaOfEffectObject_SetDuration__SWIG_1(swigCPtr, nDurationType);
+  }
+
+  public override CExoString GetScriptName(int nScript) {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWSAreaOfEffectObject_GetScriptName(swigCPtr, nScript);
+    CExoString ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoString(cPtr, false);
+    return ret;
   }
 
   public Vector GetPosition() {

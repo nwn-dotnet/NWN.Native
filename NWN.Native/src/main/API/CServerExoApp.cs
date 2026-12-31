@@ -153,7 +153,7 @@ public unsafe class CServerExoApp : CBaseExoApp {
   }
 
   public override void GetExtendedServerInfo(CExtendedServerInfo pInfo) {
-    NWNXLibPINVOKE.CServerExoApp_GetExtendedServerInfo(swigCPtr, CExtendedServerInfo.getCPtr(pInfo));
+    NWNXLibPINVOKE.CServerExoApp_GetExtendedServerInfo__SWIG_0(swigCPtr, CExtendedServerInfo.getCPtr(pInfo));
   }
 
   public CNWSModule GetModule() {
@@ -165,6 +165,12 @@ public unsafe class CServerExoApp : CBaseExoApp {
   public CExoString GetModuleName() {
     CExoString ret = new CExoString(NWNXLibPINVOKE.CServerExoApp_GetModuleName(swigCPtr), true);
     return ret;
+  }
+
+  public int SaveGame(uint nSlot, CExoString sSaveName, CExoString sModuleName, CNWSPlayer pPlayer, int bAutoSave, CExoString sOverwriteName) {
+    int retVal = NWNXLibPINVOKE.CServerExoApp_SaveGame(swigCPtr, nSlot, CExoString.getCPtr(sSaveName), CExoString.getCPtr(sModuleName), CNWSPlayer.getCPtr(pPlayer), bAutoSave, CExoString.getCPtr(sOverwriteName));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
   }
 
   public int LoadGame(uint nSlot, CExoString sSaveName, CExoString sModuleName, CNWSPlayer pPlayer) {
@@ -491,8 +497,32 @@ public unsafe class CServerExoApp : CBaseExoApp {
     return retVal;
   }
 
-  public int LoadModule(CExoString moduleResRef, CUUID uuidOverride, int bIsSaveGame, CNWSPlayer pPlayer, int sourceType, Advertisement nwsyncModuleSourceAdvert) {
-    int retVal = NWNXLibPINVOKE.CServerExoApp_LoadModule(swigCPtr, CExoString.getCPtr(moduleResRef), CUUID.getCPtr(uuidOverride), bIsSaveGame, CNWSPlayer.getCPtr(pPlayer), sourceType, Advertisement.getCPtr(nwsyncModuleSourceAdvert));
+  public int LoadModule(CExoString moduleResRef, CUUID uuidOverride, int bIsSaveGame, CNWSPlayer pPlayer, int sourceType, Advertisement ad) {
+    int retVal = NWNXLibPINVOKE.CServerExoApp_LoadModule__SWIG_0(swigCPtr, CExoString.getCPtr(moduleResRef), CUUID.getCPtr(uuidOverride), bIsSaveGame, CNWSPlayer.getCPtr(pPlayer), sourceType, Advertisement.getCPtr(ad));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public int LoadModule(CExoString moduleResRef, CUUID uuidOverride, int bIsSaveGame, CNWSPlayer pPlayer, int sourceType) {
+    int retVal = NWNXLibPINVOKE.CServerExoApp_LoadModule__SWIG_1(swigCPtr, CExoString.getCPtr(moduleResRef), CUUID.getCPtr(uuidOverride), bIsSaveGame, CNWSPlayer.getCPtr(pPlayer), sourceType);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public int LoadModule(CExoString moduleResRef, CUUID uuidOverride, int bIsSaveGame, CNWSPlayer pPlayer) {
+    int retVal = NWNXLibPINVOKE.CServerExoApp_LoadModule__SWIG_2(swigCPtr, CExoString.getCPtr(moduleResRef), CUUID.getCPtr(uuidOverride), bIsSaveGame, CNWSPlayer.getCPtr(pPlayer));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public int LoadModule(CExoString moduleResRef, CUUID uuidOverride, int bIsSaveGame) {
+    int retVal = NWNXLibPINVOKE.CServerExoApp_LoadModule__SWIG_3(swigCPtr, CExoString.getCPtr(moduleResRef), CUUID.getCPtr(uuidOverride), bIsSaveGame);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public int LoadModule(CExoString moduleResRef, CUUID uuidOverride) {
+    int retVal = NWNXLibPINVOKE.CServerExoApp_LoadModule__SWIG_4(swigCPtr, CExoString.getCPtr(moduleResRef), CUUID.getCPtr(uuidOverride));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return retVal;
   }
@@ -595,9 +625,9 @@ public unsafe class CServerExoApp : CBaseExoApp {
     NWNXLibPINVOKE.CServerExoApp_SetPauseState(swigCPtr, nState, bPause);
   }
 
-  public CExoArrayListUInt32 GetActiveExclusionList() {
+  public SWIGTYPE_p_ListT_unsigned_int_t GetActiveExclusionList() {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CServerExoApp_GetActiveExclusionList(swigCPtr);
-    CExoArrayListUInt32 ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoArrayListUInt32(cPtr, false);
+    SWIGTYPE_p_ListT_unsigned_int_t ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_ListT_unsigned_int_t(cPtr, false);
     return ret;
   }
 
@@ -638,6 +668,16 @@ public unsafe class CServerExoApp : CBaseExoApp {
     NWNXLibPINVOKE.CServerExoApp_InitiateModuleForPlayer(swigCPtr, (global::System.IntPtr)pPlayer);
   }
 
+  public override void ShutDownToMainMenu() {
+    NWNXLibPINVOKE.CServerExoApp_ShutDownToMainMenu(swigCPtr);
+  }
+
+  public override CExtendedServerInfo GetExtendedServerInfo() {
+    global::System.IntPtr cPtr = NWNXLibPINVOKE.CServerExoApp_GetExtendedServerInfo__SWIG_1(swigCPtr);
+    CExtendedServerInfo ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExtendedServerInfo(cPtr, false);
+    return ret;
+  }
+
   public override SWIGTYPE_p_CConnectionLib GetConnectionLib() {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CServerExoApp_GetConnectionLib(swigCPtr);
     SWIGTYPE_p_CConnectionLib ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_CConnectionLib(cPtr, false);
@@ -648,6 +688,17 @@ public unsafe class CServerExoApp : CBaseExoApp {
     global::System.IntPtr cPtr = NWNXLibPINVOKE.CServerExoApp_GetCampaignDB(swigCPtr);
     SWIGTYPE_p_CCampaignDB ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_CCampaignDB(cPtr, false);
     return ret;
+  }
+
+  public CNetPeer GetPlayerAddressData(CNetConnectionId nConnectionId) {
+    CNetPeer ret = new CNetPeer(NWNXLibPINVOKE.CServerExoApp_GetPlayerAddressData(swigCPtr, CNetConnectionId.getCPtr(nConnectionId)), true);
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
+  public override float GetFPS() {
+    float retVal = NWNXLibPINVOKE.CServerExoApp_GetFPS(swigCPtr);
+    return retVal;
   }
 
   public int GetFactionOfObject(uint oObject, int* nFaction) {
@@ -687,6 +738,10 @@ public unsafe class CServerExoApp : CBaseExoApp {
   public override uint GetApplicationId() {
     uint retVal = NWNXLibPINVOKE.CServerExoApp_GetApplicationId(swigCPtr);
     return retVal;
+  }
+
+  public override void SetApplicationIdsMatch(int b) {
+    NWNXLibPINVOKE.CServerExoApp_SetApplicationIdsMatch(swigCPtr, b);
   }
 
   public int IsOnExclusionList(uint oidTarget) {
@@ -777,6 +832,11 @@ public unsafe class CServerExoApp : CBaseExoApp {
     return retVal;
   }
 
+  public override CExoString GetCDKey() {
+    CExoString ret = new CExoString(NWNXLibPINVOKE.CServerExoApp_GetCDKey(swigCPtr), true);
+    return ret;
+  }
+
   public void SetGamePostedToInternet(int b) {
     NWNXLibPINVOKE.CServerExoApp_SetGamePostedToInternet(swigCPtr, b);
   }
@@ -790,6 +850,10 @@ public unsafe class CServerExoApp : CBaseExoApp {
     int retVal = NWNXLibPINVOKE.CServerExoApp_StripColorTokens(swigCPtr, CExoString.getCPtr(sInput));
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return retVal;
+  }
+
+  public override void SetWeGotDisconnected() {
+    NWNXLibPINVOKE.CServerExoApp_SetWeGotDisconnected(swigCPtr);
   }
 
   public int GetCreatureDeathLogging() {

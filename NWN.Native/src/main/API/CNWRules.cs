@@ -90,6 +90,124 @@ public unsafe class CNWRules : global::System.IDisposable {
     return !Equals(left, right);
   }
 
+  public unsafe class CachedRulesetEntry : global::System.IDisposable {
+    private global::System.Runtime.InteropServices.HandleRef swigCPtr;
+    protected bool swigCMemOwn;
+  
+    internal CachedRulesetEntry(global::System.IntPtr cPtr, bool cMemoryOwn) {
+      swigCMemOwn = cMemoryOwn;
+      swigCPtr = new global::System.Runtime.InteropServices.HandleRef(this, cPtr);
+    }
+  
+    internal static global::System.Runtime.InteropServices.HandleRef getCPtr(CachedRulesetEntry obj) {
+      return (obj == null) ? new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero) : obj.swigCPtr;
+    }
+  
+    ~CachedRulesetEntry() {
+      Dispose(false);
+    }
+  
+    public void Dispose() {
+      Dispose(true);
+      global::System.GC.SuppressFinalize(this);
+    }
+  
+    protected virtual void Dispose(bool disposing) {
+      lock(this) {
+        if (swigCPtr.Handle != global::System.IntPtr.Zero) {
+          if (swigCMemOwn) {
+            swigCMemOwn = false;
+            NWNXLibPINVOKE.delete_CNWRules_CachedRulesetEntry(swigCPtr);
+          }
+          swigCPtr = new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero);
+        }
+      }
+    }
+  
+    public global::System.IntPtr Pointer {
+      get {
+        return swigCPtr.Handle;
+      }
+    }
+  
+    public static unsafe implicit operator void*(CachedRulesetEntry self) {
+      return (void*)self.swigCPtr.Handle;
+    }
+  
+    public static unsafe CachedRulesetEntry FromPointer(void* pointer, bool memoryOwn = false) {
+      return pointer != null ? new CachedRulesetEntry((global::System.IntPtr)pointer, memoryOwn) : null;
+    }
+  
+    public static CachedRulesetEntry FromPointer(global::System.IntPtr pointer, bool memoryOwn = false) {
+      return pointer != global::System.IntPtr.Zero ? new CachedRulesetEntry(pointer, memoryOwn) : null;
+    }
+  
+    public bool Equals(CachedRulesetEntry other) {
+      if (ReferenceEquals(null, other)) {
+        return false;
+      }
+  
+      if (ReferenceEquals(this, other)) {
+        return true;
+      }
+  
+      return Pointer.Equals(other.Pointer);
+    }
+  
+    public override bool Equals(object obj) {
+      return ReferenceEquals(this, obj) || obj is CachedRulesetEntry other && Equals(other);
+    }
+  
+    public override int GetHashCode() {
+      return swigCPtr.Handle.GetHashCode();
+    }
+  
+    public static bool operator ==(CachedRulesetEntry left, CachedRulesetEntry right) {
+      return Equals(left, right);
+    }
+  
+    public static bool operator !=(CachedRulesetEntry left, CachedRulesetEntry right) {
+      return !Equals(left, right);
+    }
+  
+    public CExoString s {
+      set {
+        NWNXLibPINVOKE.CNWRules_CachedRulesetEntry_s_set(swigCPtr, CExoString.getCPtr(value));
+      } 
+      get {
+        global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWRules_CachedRulesetEntry_s_get(swigCPtr);
+        CExoString ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoString(cPtr, false);
+        return ret;
+      } 
+    }
+  
+    public int i {
+      set {
+        NWNXLibPINVOKE.CNWRules_CachedRulesetEntry_i_set(swigCPtr, value);
+      } 
+      get {
+        int retVal = NWNXLibPINVOKE.CNWRules_CachedRulesetEntry_i_get(swigCPtr);
+        return retVal;
+      }
+  
+    }
+  
+    public float f {
+      set {
+        NWNXLibPINVOKE.CNWRules_CachedRulesetEntry_f_set(swigCPtr, value);
+      } 
+      get {
+        float retVal = NWNXLibPINVOKE.CNWRules_CachedRulesetEntry_f_get(swigCPtr);
+        return retVal;
+      }
+  
+    }
+  
+    public CachedRulesetEntry() : this(NWNXLibPINVOKE.new_CNWRules_CachedRulesetEntry(), true) {
+    }
+  
+  }
+
   public NativeArray<float> m_fRangeTypes {
     set {
       NWNXLibPINVOKE.CNWRules_m_fRangeTypes_set(swigCPtr, value);
@@ -120,9 +238,9 @@ public unsafe class CNWRules : global::System.IDisposable {
     } 
     get {
       global::System.IntPtr arrayPtr = NWNXLibPINVOKE.CNWRules_m_nExperienceTable_get(swigCPtr);
-      NativeArray<uint> retVal = new NativeArray<uint>(arrayPtr, 40+1);
+      NativeArray<uint> retVal = new NativeArray<uint>(arrayPtr, 41);
 
-      return retVal; // uint[40+1]
+      return retVal; // uint[41]
     }
 
   }
@@ -338,13 +456,13 @@ public unsafe class CNWRules : global::System.IDisposable {
 
   }
 
-  public SWIGTYPE_p_std__unordered_mapT_unsigned_long_CachedRulesetEntry_t m_ruleset_2da_cache {
+  public SWIGTYPE_p_std__unordered_mapT_unsigned_long_CNWRules__CachedRulesetEntry_t m_ruleset_2da_cache {
     set {
-      NWNXLibPINVOKE.CNWRules_m_ruleset_2da_cache_set(swigCPtr, SWIGTYPE_p_std__unordered_mapT_unsigned_long_CachedRulesetEntry_t.getCPtr(value));
+      NWNXLibPINVOKE.CNWRules_m_ruleset_2da_cache_set(swigCPtr, SWIGTYPE_p_std__unordered_mapT_unsigned_long_CNWRules__CachedRulesetEntry_t.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CNWRules_m_ruleset_2da_cache_get(swigCPtr);
-      SWIGTYPE_p_std__unordered_mapT_unsigned_long_CachedRulesetEntry_t ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_std__unordered_mapT_unsigned_long_CachedRulesetEntry_t(cPtr, false);
+      SWIGTYPE_p_std__unordered_mapT_unsigned_long_CNWRules__CachedRulesetEntry_t ret = (cPtr == global::System.IntPtr.Zero) ? null : new SWIGTYPE_p_std__unordered_mapT_unsigned_long_CNWRules__CachedRulesetEntry_t(cPtr, false);
       return ret;
     } 
   }
@@ -431,6 +549,16 @@ public unsafe class CNWRules : global::System.IDisposable {
     return retVal;
   }
 
+  public static ulong fnv1a(byte* s, uint l, ulong partial) {
+    ulong retVal = NWNXLibPINVOKE.CNWRules_fnv1a__SWIG_0(s, l, partial);
+    return retVal;
+  }
+
+  public static ulong fnv1a(byte* s, uint l) {
+    ulong retVal = NWNXLibPINVOKE.CNWRules_fnv1a__SWIG_1(s, l);
+    return retVal;
+  }
+
   public CExoString GetRulesetStringEntry(ulong hashedLabel, byte* whenMissing) {
     CExoString ret = new CExoString(NWNXLibPINVOKE.CNWRules_GetRulesetStringEntry(swigCPtr, hashedLabel, whenMissing), true);
     return ret;
@@ -466,6 +594,11 @@ public unsafe class CNWRules : global::System.IDisposable {
     NWNXLibPINVOKE.CNWRules_LoadDomainInfo(swigCPtr);
   }
 
+  public static int CompareFeatName(void* elem1, void* elem2) {
+    int retVal = NWNXLibPINVOKE.CNWRules_CompareFeatName((global::System.IntPtr)elem1, (global::System.IntPtr)elem2);
+    return retVal;
+  }
+
   public void InitLegacyClassDefaults(byte nClass) {
     NWNXLibPINVOKE.CNWRules_InitLegacyClassDefaults(swigCPtr, nClass);
   }
@@ -484,16 +617,6 @@ public unsafe class CNWRules : global::System.IDisposable {
 
   public void LoadRulesetInfo() {
     NWNXLibPINVOKE.CNWRules_LoadRulesetInfo(swigCPtr);
-  }
-
-  public static ulong fnv1a(byte* s, uint l, ulong partial) {
-    ulong retVal = NWNXLibPINVOKE.CNWRules_fnv1a__SWIG_0(s, l, partial);
-    return retVal;
-  }
-
-  public static ulong fnv1a(byte* s, uint l) {
-    ulong retVal = NWNXLibPINVOKE.CNWRules_fnv1a__SWIG_1(s, l);
-    return retVal;
   }
 
   public void _Destructor() {

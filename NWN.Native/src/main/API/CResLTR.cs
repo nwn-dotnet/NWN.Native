@@ -179,13 +179,13 @@ public unsafe class CResLTR : CRes {
 
   }
 
-  public EXOLTRHEADER m_pLTRHeader {
+  public ExoLTRHeader_st m_pLTRHeader {
     set {
-      NWNXLibPINVOKE.CResLTR_m_pLTRHeader_set(swigCPtr, EXOLTRHEADER.getCPtr(value));
+      NWNXLibPINVOKE.CResLTR_m_pLTRHeader_set(swigCPtr, ExoLTRHeader_st.getCPtr(value));
     } 
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.CResLTR_m_pLTRHeader_get(swigCPtr);
-      EXOLTRHEADER ret = (cPtr == global::System.IntPtr.Zero) ? null : new EXOLTRHEADER(cPtr, false);
+      ExoLTRHeader_st ret = (cPtr == global::System.IntPtr.Zero) ? null : new ExoLTRHeader_st(cPtr, false);
       return ret;
     } 
   }

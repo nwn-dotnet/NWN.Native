@@ -398,6 +398,214 @@ public unsafe class CNWRace : global::System.IDisposable {
 
   }
 
+  public static ushort CRACE_DWARF {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_DWARF_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_ELF {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_ELF_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_GNOME {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_GNOME_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_HALFELF {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_HALFELF_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_HALFLING {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_HALFLING_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_HALFORC {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_HALFORC_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_HUMAN {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_HUMAN_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_ABERRATION {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_ABERRATION_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_ANIMAL {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_ANIMAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_BEAST {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_BEAST_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_CONSTRUCT {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_CONSTRUCT_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_DRAGON {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_DRAGON_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_HUMANOID_GOBLINOID {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_HUMANOID_GOBLINOID_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_HUMANOID_MONSTROUS {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_HUMANOID_MONSTROUS_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_HUMANOID_ORC {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_HUMANOID_ORC_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_HUMANOID_REPTILIAN {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_HUMANOID_REPTILIAN_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_ELEMENTAL {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_ELEMENTAL_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_FEY {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_FEY_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_GIANT {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_GIANT_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_MAGICAL_BEAST {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_MAGICAL_BEAST_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_OUTSIDER {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_OUTSIDER_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_SHAPECHANGER {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_SHAPECHANGER_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_UNDEAD {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_UNDEAD_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_VERMIN {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_VERMIN_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_INVALID_RACE {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_INVALID_RACE_get();
+      return retVal;
+    }
+
+  }
+
+  public static ushort CRACE_OOZE {
+    get {
+      ushort retVal = NWNXLibPINVOKE.CNWRace_CRACE_OOZE_get();
+      return retVal;
+    }
+
+  }
+
   public CNWRace() : this(NWNXLibPINVOKE.new_CNWRace(), true) {
   }
 

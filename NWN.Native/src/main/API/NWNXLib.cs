@@ -11,6 +11,41 @@
 namespace NWN.Native.API {
 
 public static unsafe class NWNXLib {
+  public static SWIGTYPE_p_time_t GetUnixTimestamp() {
+    SWIGTYPE_p_time_t ret = new SWIGTYPE_p_time_t(NWNXLibPINVOKE.GetUnixTimestamp(), true);
+    return ret;
+  }
+
+  public static int NWSYNC_STATE_DISCOVERY {
+    get {
+      int retVal = NWNXLibPINVOKE.NWSYNC_STATE_DISCOVERY_get();
+      return retVal;
+    }
+
+  }
+
+  public static CExoBase g_pExoBase {
+    set {
+      NWNXLibPINVOKE.g_pExoBase_set(CExoBase.getCPtr(value));
+    } 
+    get {
+      global::System.IntPtr cPtr = NWNXLibPINVOKE.g_pExoBase_get();
+      CExoBase ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoBase(cPtr, false);
+      return ret;
+    } 
+  }
+
+  public static CExoResMan g_pExoResMan {
+    set {
+      NWNXLibPINVOKE.g_pExoResMan_set(CExoResMan.getCPtr(value));
+    } 
+    get {
+      global::System.IntPtr cPtr = NWNXLibPINVOKE.g_pExoResMan_get();
+      CExoResMan ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoResMan(cPtr, false);
+      return ret;
+    } 
+  }
+
   public static int hydro_hex2bin(byte* bin, uint bin_maxlen, byte* hex, uint hex_len, byte* ignore, byte** hex_end_p) {
     int retVal = NWNXLibPINVOKE.hydro_hex2bin(bin, bin_maxlen, hex, hex_len, ignore, (global::System.IntPtr)hex_end_p);
     return retVal;
@@ -25,14 +60,20 @@ public static unsafe class NWNXLib {
     NWNXLibPINVOKE.sha1(hval, data, len);
   }
 
-  public static Vector _OpAdd(Vector v1, Vector v2) {
-    Vector ret = new Vector(NWNXLibPINVOKE._OpAdd(Vector.getCPtr(v1), Vector.getCPtr(v2)), true);
+  public static float magnitudeSquared(Vector v) {
+    float retVal = NWNXLibPINVOKE.magnitudeSquared(Vector.getCPtr(v));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public static Vector _OpAdd(Vector a, Vector b) {
+    Vector ret = new Vector(NWNXLibPINVOKE._OpAdd(Vector.getCPtr(a), Vector.getCPtr(b)), true);
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return ret;
   }
 
-  public static Vector _OpSubtract(Vector v1, Vector v2) {
-    Vector ret = new Vector(NWNXLibPINVOKE._OpSubtract__SWIG_0(Vector.getCPtr(v1), Vector.getCPtr(v2)), true);
+  public static Vector _OpSubtract(Vector a, Vector b) {
+    Vector ret = new Vector(NWNXLibPINVOKE._OpSubtract__SWIG_0(Vector.getCPtr(a), Vector.getCPtr(b)), true);
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return ret;
   }
@@ -41,6 +82,24 @@ public static unsafe class NWNXLib {
     Vector ret = new Vector(NWNXLibPINVOKE._OpSubtract__SWIG_1(Vector.getCPtr(v)), true);
     if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
     return ret;
+  }
+
+  public static int equal(Vector a, Vector b) {
+    int retVal = NWNXLibPINVOKE.equal(Vector.getCPtr(a), Vector.getCPtr(b));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public static int _OpEquals(Vector a, Vector b) {
+    int retVal = NWNXLibPINVOKE._OpEquals(Vector.getCPtr(a), Vector.getCPtr(b));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
+  }
+
+  public static int _OpNotEquals(Vector a, Vector b) {
+    int retVal = NWNXLibPINVOKE._OpNotEquals(Vector.getCPtr(a), Vector.getCPtr(b));
+    if (NWNXLibPINVOKE.SWIGPendingException.Pending) throw NWNXLibPINVOKE.SWIGPendingException.Retrieve();
+    return retVal;
   }
 
   public static uint OBJECT_INVALID {
@@ -160,28 +219,6 @@ public static unsafe class NWNXLib {
     get {
       global::System.IntPtr cPtr = NWNXLibPINVOKE.g_sBuildPostfix_get();
       CExoString ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoString(cPtr, false);
-      return ret;
-    } 
-  }
-
-  public static CExoBase g_pExoBase {
-    set {
-      NWNXLibPINVOKE.g_pExoBase_set(CExoBase.getCPtr(value));
-    } 
-    get {
-      global::System.IntPtr cPtr = NWNXLibPINVOKE.g_pExoBase_get();
-      CExoBase ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoBase(cPtr, false);
-      return ret;
-    } 
-  }
-
-  public static CExoResMan g_pExoResMan {
-    set {
-      NWNXLibPINVOKE.g_pExoResMan_set(CExoResMan.getCPtr(value));
-    } 
-    get {
-      global::System.IntPtr cPtr = NWNXLibPINVOKE.g_pExoResMan_get();
-      CExoResMan ret = (cPtr == global::System.IntPtr.Zero) ? null : new CExoResMan(cPtr, false);
       return ret;
     } 
   }
@@ -398,6 +435,7 @@ public static unsafe class NWNXLib {
     return retVal;
   }
 
+  public static readonly int SHA1_DIGEST_SIZE = NWNXLibPINVOKE.SHA1_DIGEST_SIZE_get();
   public static readonly int CSCRIPTCOMPILER_OPTIMIZE_DEAD_FUNCTIONS = NWNXLibPINVOKE.CSCRIPTCOMPILER_OPTIMIZE_DEAD_FUNCTIONS_get();
   public static readonly int CSCRIPTCOMPILER_OPTIMIZE_MELD_INSTRUCTIONS = NWNXLibPINVOKE.CSCRIPTCOMPILER_OPTIMIZE_MELD_INSTRUCTIONS_get();
   public static readonly int CSCRIPTCOMPILER_OPTIMIZE_DEAD_BRANCHES = NWNXLibPINVOKE.CSCRIPTCOMPILER_OPTIMIZE_DEAD_BRANCHES_get();
@@ -405,7 +443,6 @@ public static unsafe class NWNXLib {
   public static readonly int CSCRIPTCOMPILER_OPTIMIZE_SAFE = NWNXLibPINVOKE.CSCRIPTCOMPILER_OPTIMIZE_SAFE_get();
   public static readonly int CSCRIPTCOMPILER_OPTIMIZE_AGGRESSIVE = NWNXLibPINVOKE.CSCRIPTCOMPILER_OPTIMIZE_AGGRESSIVE_get();
   public static readonly int CSCRIPTCOMPILER_OPTIMIZE_EXPERIMENTAL = NWNXLibPINVOKE.CSCRIPTCOMPILER_OPTIMIZE_EXPERIMENTAL_get();
-  public static readonly int SHA1_DIGEST_SIZE = NWNXLibPINVOKE.SHA1_DIGEST_SIZE_get();
 }
 
 }

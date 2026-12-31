@@ -222,6 +222,254 @@ public unsafe class CWorldTimer : global::System.IDisposable {
 
   }
 
+  public static uint MIN_YEAR {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MIN_YEAR_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DEFAULT_YEAR {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_DEFAULT_YEAR_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MAX_YEAR {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MAX_YEAR_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MAX_YEAR_LIMIT {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MAX_YEAR_LIMIT_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MIN_MONTH {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MIN_MONTH_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DEFAULT_MONTH {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_DEFAULT_MONTH_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MAX_MONTH {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MAX_MONTH_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MIN_DAY {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MIN_DAY_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DEFAULT_DAY {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_DEFAULT_DAY_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MAX_DAY {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MAX_DAY_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MIN_HOUR {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MIN_HOUR_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DEFAULT_HOUR {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_DEFAULT_HOUR_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MAX_HOUR {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MAX_HOUR_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MIN_MINUTE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MIN_MINUTE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DEFAULT_MINUTE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_DEFAULT_MINUTE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MAX_MINUTE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MAX_MINUTE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MIN_SECOND {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MIN_SECOND_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DEFAULT_SECOND {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_DEFAULT_SECOND_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MAX_SECOND {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MAX_SECOND_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MIN_MILLISECOND {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MIN_MILLISECOND_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DEFAULT_MILLISECOND {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_DEFAULT_MILLISECOND_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MAX_MILLISECOND {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MAX_MILLISECOND_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MONTHS_IN_YEAR {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MONTHS_IN_YEAR_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DAYS_IN_MONTH {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_DAYS_IN_MONTH_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint DAYS_IN_YEAR {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_DAYS_IN_YEAR_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint HOURS_IN_DAY {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_HOURS_IN_DAY_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint SECONDS_IN_MINUTE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_SECONDS_IN_MINUTE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MILLISECONDS_IN_SECOND {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MILLISECONDS_IN_SECOND_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MILLISECONDS_IN_MINUTE {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MILLISECONDS_IN_MINUTE_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint MICROSECONDS_IN_MILLISECOND {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_MICROSECONDS_IN_MILLISECOND_get();
+      return retVal;
+    }
+
+  }
+
+  public static uint WORLD_TIME_INVALID {
+    get {
+      uint retVal = NWNXLibPINVOKE.CWorldTimer_WORLD_TIME_INVALID_get();
+      return retVal;
+    }
+
+  }
+
   public CWorldTimer() : this(NWNXLibPINVOKE.new_CWorldTimer(), true) {
   }
 
